@@ -1,0 +1,13 @@
+U3W1-TIME: probe started
+U3W1-TIME: world built in  110 s
+U3W1-TIME: PASS  fresh start is 10:00 hour=10.0
+U3W1-TIME: [ night 22:00 ] live hour at save= 22.0053929666667  (set  22.0 )
+U3W1-TIME: PASS  night 22:00 saved hour on disk == live hour at save disk=22.0053929666667 want=22.0053929666667
+U3W1-TIME: PASS  night 22:00 resumed hour == saved hour restored=22.0053929666667 saved=22.0053929666667
+U3W1-TIME: [ night 22:00 ] restored clock= 22:00
+U3W1-TIME: [ early morning 03:30 ] live hour at save= 3.50042201749955  (set  3.5 )
+U3W1-TIME: PASS  early morning 03:30 saved hour on disk == live hour at save disk=3.50042201749955 want=3.50042201749955
+U3W1-TIME: PASS  early morning 03:30 resumed hour == saved hour restored=3.50042201749955 saved=3.50042201749955
+U3W1-TIME: [ early morning 03:30 ] restored clock= 03:30
+U3W1-TIME: SUMMARY pass= 5  fail= 0   PASS
+U3W1-TIME: DONE

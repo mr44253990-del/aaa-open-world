@@ -1,0 +1,18 @@
+# Godot
+.godot/
+*.tmp
+
+# Export output
+exports/
+
+# Local screenshots / video (deliverables, not source)
+screenshots/
+video/
+
+# Test evidence that is too large for the repo
+tests/assets.tres.bak-*
+
+# OS / editor leftovers
+.DS_Store
+Thumbs.db
+/*.log

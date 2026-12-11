@@ -1,0 +1,36 @@
+V090: verifier run started (Update 2, Medium, full build) mode= shots
+V090: world built in  91 s
+V090: elapsed at build done:  91 s
+V090: viewport= (1280.0, 720.0)  day_night= true  defs= 300
+V090: PASS  300 mission defs got=300
+V090: PASS  day/night node exists
+V090: PASS  start hour is morning (10:00) hour=10.0025316533333
+V090: mode= shots
+V090: shot  v090_town_beauty  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_town_beauty err=0 size=(1920, 1080)
+V090: shot  v090_meadow_beauty  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_meadow_beauty err=0 size=(1920, 1080)
+V090: shot  v090_peak_beauty  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_peak_beauty err=0 size=(1920, 1080)
+V090: shot  v090_jungle_beauty  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_jungle_beauty err=0 size=(1920, 1080)
+V090: shot  v090_water_closeup  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_water_closeup err=0 size=(1920, 1080)
+V090: beauty shots done, HUD restored
+V090: shot  v090_town  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_town err=0 size=(1920, 1080)
+V090: shot  v090_meadow  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_meadow err=0 size=(1920, 1080)
+V090: shot  v090_peak  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_peak err=0 size=(1920, 1080)
+V090: shot  v090_jungle  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_jungle err=0 size=(1920, 1080)
+V090: shot  v090_beach_day  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_beach_day err=0 size=(1920, 1080)
+V090: shot  v090_hud_beacon  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_hud_beacon err=0 size=(1920, 1080)
+V090: PASS  fullscreen map node found
+V090: shot  v090_map_fullscreen  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_map_fullscreen err=0 size=(1920, 1080)
+V090: SUMMARY pass= 16  fail= 0  gold= 0  active_idx= 0
+V090: DONE fails=  0

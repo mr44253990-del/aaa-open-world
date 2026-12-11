@@ -1,0 +1,78 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+GEN: starting terrain generation (4096x4096)...
+GEN: pass 1 heights...
+GEN: heights row 0/4096 (0s)
+GEN: heights row 512/4096 (9s)
+GEN: heights row 1024/4096 (20s)
+GEN: heights row 1536/4096 (28s)
+GEN: heights row 2048/4096 (35s)
+GEN: heights row 2560/4096 (42s)
+GEN: heights row 3072/4096 (49s)
+GEN: heights row 3584/4096 (56s)
+GEN: pass 1 done in 63s
+GEN: trail carve starting...
+GEN: blur bbox 2001x1201 done
+GEN: trail segment 0/8 (66s)
+GEN: trail segment 2/8 (66s)
+GEN: trail segment 4/8 (67s)
+GEN: trail segment 6/8 (67s)
+GEN: trail length=6922 m climb=557 m avg_grade=8.1%
+GEN: trail wp 0 (500.0, 0.0, -1450.0) blur=12 prof=13
+GEN: trail wp 1 (-600.0, 0.0, -1850.0) blur=67 prof=80
+GEN: trail wp 2 (600.0, 0.0, -2050.0) blur=148 prof=165
+GEN: trail wp 3 (-600.0, 0.0, -2325.0) blur=284 prof=253
+GEN: trail wp 4 (-900.0, 0.0, -2550.0) blur=430 prof=309
+GEN: trail wp 5 (-200.0, 0.0, -2750.0) blur=531 prof=414
+GEN: trail wp 6 (-900.0, 0.0, -2950.0) blur=445 prof=481
+GEN: trail wp 7 (0.0, 0.0, -3200.0) blur=550 prof=530
+GEN: trail wp 8 (500.0, 0.0, -3400.0) blur=521 prof=570
+GEN: trail cut mean=30.8 m max=234.0 at (-684.0, 0.0, -2608.0) fill mean=11.2 m max=171.2 at (376.0, 0.0, -3344.0)
+GEN: trail samples=693 file=tests/trail_waypoints.txt
+GEN: trail carve done in 67s
+GEN: pass 2 height image...
+GEN: pass 2 done in 69s
+GEN: pass 3 control image (packed FORMAT_RF)...
+GEN: control row 0/4096
+GEN: control row 1024/4096
+GEN: control row 2048/4096
+GEN: control row 3072/4096
+GEN: pass 3 done in 142s
+GEN: minimap...
+GEN: foam mask...
+GEN: importing into Terrain3D...
+WARNING: instance_reset_physics_interpolation() is deprecated.
+     at: _instance_reset_physics_interpolation_bind_compat_104269 (servers/rendering/rendering_server.compat.inc:62)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/generate_terrain.gd:213)
+ERROR: Terrain3D#7577:_grab_camera:155: Cannot find the active camera. Set it manually with Terrain3D.set_camera(). Stopping _physics_process()
+   at: push_error (core/variant/variant_utility.cpp:1023)
+Terrain3DRegion#6360:save:226: Writing region (-1, -1) to res://terrain/terrain3d-01-01.res
+Terrain3DRegion#0892:save:226: Writing region (-1, -2) to res://terrain/terrain3d-01-02.res
+Terrain3DRegion#1828:save:226: Writing region (-1, 0) to res://terrain/terrain3d-01_00.res
+Terrain3DRegion#7296:save:226: Writing region (-1, 1) to res://terrain/terrain3d-01_01.res
+Terrain3DRegion#7493:save:226: Writing region (-2, -1) to res://terrain/terrain3d-02-01.res
+Terrain3DRegion#1953:save:226: Writing region (-2, -2) to res://terrain/terrain3d-02-02.res
+Terrain3DRegion#2961:save:226: Writing region (-2, 0) to res://terrain/terrain3d-02_00.res
+Terrain3DRegion#8429:save:226: Writing region (-2, 1) to res://terrain/terrain3d-02_01.res
+Terrain3DRegion#5227:save:226: Writing region (0, -1) to res://terrain/terrain3d_00-01.res
+Terrain3DRegion#9759:save:226: Writing region (0, -2) to res://terrain/terrain3d_00-02.res
+Terrain3DRegion#0695:save:226: Writing region (0, 0) to res://terrain/terrain3d_00_00.res
+Terrain3DRegion#6163:save:226: Writing region (0, 1) to res://terrain/terrain3d_00_01.res
+Terrain3DRegion#4094:save:226: Writing region (1, -1) to res://terrain/terrain3d_01-01.res
+Terrain3DRegion#8626:save:226: Writing region (1, -2) to res://terrain/terrain3d_01-02.res
+Terrain3DRegion#9562:save:226: Writing region (1, 0) to res://terrain/terrain3d_01_00.res
+Terrain3DRegion#5030:save:226: Writing region (1, 1) to res://terrain/terrain3d_01_01.res
+GEN: import done, regions: 16 range: (-8.1875, 620.0)
+GEN: check city plaza = 12.0 expect 6.0..20.0 PASS
+GEN: check city = 11.7265625 expect 6.0..20.0 PASS
+GEN: check village = 14.0 expect 8.0..60.0 PASS
+GEN: check jungle = 24.265625 expect 10.0..120.0 PASS
+GEN: check mountain = 256.5 expect 250.0..650.0 PASS
+GEN: check sea south = -7.24609375 expect -12.0..1.0 PASS
+GEN: check coast sw = -6.99609375 expect -12.0..3.0 PASS
+GEN: check river = -3.611328125 expect -8.0..4.0 PASS
+GEN: trail worst_grade=15.7107543945313% summit=570.0 trailhead=12.765625 cut_max=233.963879185915 fill_max=171.230658010991 PASS
+GEN: assets.tres + material.tres saved (8 textures + normal maps)
+GEN: total time 163s  OVERALL: PASS
+REGEN_EXIT=0

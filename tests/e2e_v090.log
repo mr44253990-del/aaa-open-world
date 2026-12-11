@@ -1,0 +1,169 @@
+=== v0.9.0 Update 2 verifier E2E log (consolidated) ===
+Runner: tests/verify_v090.gd + tests/verify_v090.tscn (Medium quality).
+Four runs (see note on splitting in TEST_REPORT): missions (lite build),
+daynight (full build), nightjump (full build, corrected re-run), shots (full build).
+
+=== RUN 1: missions (V090_MODE=missions, lite build) ===
+V090: verifier run started (Update 2, Medium, full build) mode= missions
+V090: world built in  59 s
+V090: elapsed at build done:  59 s
+V090: viewport= (1280.0, 720.0)  day_night= true  defs= 300
+V090: PASS  300 mission defs got=300
+V090: PASS  day/night node exists
+V090: PASS  start hour is morning (10:00) hour=10.0
+V090: mode= missions
+V090: PASS  start: mission 0 is Welcome
+V090: PASS  orig 0 welcome (talk Rahim)
+V090: PASS  orig 1 delivery parcel picked up
+V090: PASS  orig 1 delivery (Karim->Jamal)
+V090: PASS  orig 2 herbs 5/5
+V090: PASS  orig 3 peak NOT done at 40 m (radius 25)
+V090: PASS  orig 3 peak
+V090: PASS  orig 4 lighthouse
+V090: PASS  orig 5 market stall step
+V090: PASS  orig 5 market done, gen 06 active
+V090: original 6 done, gold= 0
+V090: elapsed after orig6:  210 s
+V090: PASS  gen 06 Hear Rahim's Story (talk, City) gold=10
+V090: PASS  gen 07 Parcel: Karim → Amina (deliver, City) gold=50
+V090: PASS  gen 08 Collect 3 Coins in the City (collect, City) gold=80
+V090: PASS  gen 09 Visit North Square (reach, City) gold=95
+V090: PASS  gen 10 Tour: City Plaza & City Park (visit2, City) gold=120
+V090: PASS  gen 11 Help Karim: find the lost basket (help, City) gold=155
+V090: PASS  gen 12 Hear Sakib's Story (talk, Village) gold=165
+V090: PASS  gen 13 Parcel: Dadi → Arif (deliver, Village) gold=205
+V090: PASS  gen 14 Collect 3 Wheat in the Village (collect, Village) gold=235
+V090: PASS  gen 15 Visit Village Pond (reach, Village) gold=250
+V090: generated 6-15 done, active_idx= 16  gold= 250
+V090: elapsed after gen seq:  461 s
+V090: PASS  jump-play new 115 Moonlight at High Pass (night, Mountain) gold=270
+V090: PASS  jump-play new 101 Shell Hunt: West Beach (beach, Coast) gold=305
+V090: PASS  jump-play new 102 Chain: Rahim → Amina → Arif (chain, City) gold=365
+V090: PASS  jump-play new 108 Help Dadi: find the lost basket (2 stops) (help2, Village) gold=410
+V090: PASS  jump-play new 114 Collect 5 Herbs in the Jungle (collect2, Jungle) gold=450
+V090: elapsed after new templates:  765 s
+V090: pedestrians count= 14  sample= [{ "pos": (-892.0, 11.85938, 2385.152), "speed": 1.4308173441962, "wp": 1, "wait": 0.0, "file": "low-poly_cartoon_boy_character.glb", "respawns": 56, "repaths": 0 }, { "pos": (-892.0, 11.85684, 2386.721), "speed": 1.10294648740379, "wp": 1, "wait": -0.00707415773535, "file": "low_poly_farmer_man.glb", "respawns": 56, "repaths": 0 }, { "pos": (-892.0, 11.86374, 2384.141), "speed": 1.64165148745145, "wp": 1, "wait": -0.05215507253281, "file": "low-poly_cartoon_boy_character.glb", "respawns": 56, "repaths": 0 }]
+V090: pedestrians moved  14 / 14  in 5 s
+V090: PASS  pedestrians walk (moved in 5 s) moved=14/14
+V090: PASS  beach people present (day) beach_count=7
+V090: beach debug= [{ "name": "Maya", "behaviour": "walk", "pos": (-1787.398, 1.005571, 2692.248) }, { "name": "Arman", "behaviour": "walk", "pos": (-1531.078, 2.773059, 2885.656) }, { "name": "Nusrat", "behaviour": "walk", "pos": (-1824.714, 1.430327, 2815.803) }, { "name": "Tanvir", "behaviour": "run", "pos": (-1709.416, 4.090178, 2780.389) }, { "name": "Kalam", "behaviour": "sit", "pos": (-1836.0, 1.082892, 2800.8) }, { "name": "Volley_-1", "behaviour": "volley", "pos": (-1755.0, 2.100978, 2880.0) }, { "name": "Volley_1", "behaviour": "volley", "pos": (-1745.0, 2.266228, 2880.0) }]
+V090: beacon target= (-1000.0, 0.0, -2800.0)  active= 115
+V090: beacon visible= true  label=' ◆ ' pixel= 0.00600000005215  beam_h= 8.0
+V090: PASS  beacon beam tamed to 8 m (was 40) beam_h=8.0
+V090: PASS  beacon label small (pixel_size 0.006) pixel=0.00600000005215
+V090: beacon label est width= 0.25344001227379  m (text len  1 )
+V090: PASS  beacon label est width < 12 m (never cut off) est=0.25344001227379
+V090: beacon label screen pos= (637.5784, 4416.633)  viewport= (1280.0, 720.0)
+V090: FAIL  beacon label on screen (not cut off) scr=(637.5784, 4416.633)
+V090: PASS  beacon label NOT over FPS/quality text (top-left) scr=(637.5784, 4416.633)
+V090: beauty mode beacon visible= false  label alpha= 0.0
+V090: PASS  beauty mode hides beacon visible=false
+V090: HUD restored after beauty check
+V090: PASS  save_game ok
+V090: PASS  save file keeps gold file gold=450 live=450
+V090: PASS  save file keeps active mission file=115 live=115
+V090: SUMMARY pass= 38  fail= 1  gold= 450  active_idx= 115
+V090: DONE fails=  1
+
+=== RUN 2: daynight (V090_MODE=daynight, full build) ===
+NOTE: this run's 3 FAILs are VERIFIER-PROBE artifacts, superseded by RUN 3:
+- natural day->night watch: VM engine clock runs ~60x slower than wall
+  (measured: delta_sum 0.54 s in 32.3 s wall, 4 frames); 90 s wall moved
+  the hour only 19.00 -> 19.05.
+- beach empties: checked beach_count() (array size, always 7); the beach
+  empties by hiding _beach_root (W4's check). Also the 3 s wall wait was
+  less than one frame at full-build VM fps (~8 s/frame).
+- dawn: jumped to 05:00, which is still night (NIGHT_END is 5.5).
+V090: verifier run started (Update 2, Medium, full build) mode= daynight
+V090: world built in  91 s
+V090: elapsed at build done:  91 s
+V090: viewport= (1280.0, 720.0)  day_night= true  defs= 300
+V090: PASS  300 mission defs got=300
+V090: PASS  day/night node exists
+V090: PASS  start hour is morning (10:00) hour=10.00241272
+V090: mode= daynight
+V090: CLOCK RATE wall= 32.294 s frames= 4  delta_sum= 0.535917 s
+V090: CLOCK RATE hour  10.00241272  ->  10.01313106  observed= 0.00033189880473  h/s
+V090: set 19:00, hour= 19.0  is_night= false
+V090: dusk watch t+ 5 s hour= 19.0028610266667  night= false  nf= 0.74328022368945
+V090: dusk watch t+ 10 s hour= 19.0053559066667  night= false  nf= 0.74548870640575
+V090: dusk watch t+ 15 s hour= 19.0080119133333  night= false  nf= 0.74783360749202
+V090: dusk watch t+ 20 s hour= 19.0109063533333  night= false  nf= 0.7503816422506
+V090: dusk watch t+ 25 s hour= 19.0134662666667  night= false  nf= 0.75262871275212
+V090: dusk watch t+ 30 s hour= 19.0160128933333  night= false  nf= 0.7548580293483
+V090: FAIL  day->night transition happens (19:00 -> night) hour=19.0160128933333
+V090: jumped to 20:00, is_night= true  nf= 1.0  hour= 20.0026556866667
+V090: PASS  night state via set_time jump (20:00 = night) hour=20.0026556866667
+V090: at night beach_count= 7  night_factor= 1.0
+V090: FAIL  beach empties at night beach=7
+V090: PASS  night is dark (night_factor high) nf=1.0
+V090: PASS  flashlight toggles on (energy > 0) on=true
+V090: shot  v090_night_flashlight  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_night_flashlight err=0 size=(1920, 1080)
+V090: night danger seen within 45 s wall:  false  danger_active= false  (timer runs on engine delta; W4 probe proved the trigger)
+V090: jumped to 05:00, is_night= true  hour= 5.00283036
+V090: FAIL  night->day transition happens (05:00 -> day) hour=5.00283036
+V090: back to day, hour= 10.0
+V090: SUMMARY pass= 7  fail= 3  gold= 0  active_idx= 0
+V090: DONE fails=  3
+
+=== RUN 3: nightjump (V090_MODE=nightjump, full build, corrected) ===
+V090: verifier run started (Update 2, Medium, full build) mode= nightjump
+V090: world built in  90 s
+V090: elapsed at build done:  90 s
+V090: viewport= (1280.0, 720.0)  day_night= true  defs= 300
+V090: PASS  300 mission defs got=300
+V090: PASS  day/night node exists
+V090: PASS  start hour is morning (10:00) hour=10.0023333333333
+V090: mode= nightjump
+V090: jumped to 20:00, is_night= true  nf= 1.0  hour= 20.0083249466667
+V090: PASS  night state via set_time jump (20:00 = night) hour=20.0083249466667
+V090: PASS  beach empties at night (root hidden) visible=false
+V090: PASS  night is dark (night_factor high) nf=1.0
+V090: PASS  flashlight toggles on (energy > 0) on=true
+V090: shot  v090_night_flashlight  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_night_flashlight err=0 size=(1920, 1080)
+V090: jumped to 07:00, is_night= false  hour= 7.00766666666667
+V090: PASS  night->day via jump (07:00 = day) hour=7.00766666666667
+V090: PASS  beach people back at dawn (root visible) visible=true
+V090: back to day, hour= 10.0
+V090: SUMMARY pass= 10  fail= 0  gold= 0  active_idx= 0
+V090: DONE fails=  0
+
+=== RUN 4: shots (V090_MODE=shots, full build) ===
+V090: verifier run started (Update 2, Medium, full build) mode= shots
+V090: world built in  91 s
+V090: elapsed at build done:  91 s
+V090: viewport= (1280.0, 720.0)  day_night= true  defs= 300
+V090: PASS  300 mission defs got=300
+V090: PASS  day/night node exists
+V090: PASS  start hour is morning (10:00) hour=10.0025316533333
+V090: mode= shots
+V090: shot  v090_town_beauty  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_town_beauty err=0 size=(1920, 1080)
+V090: shot  v090_meadow_beauty  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_meadow_beauty err=0 size=(1920, 1080)
+V090: shot  v090_peak_beauty  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_peak_beauty err=0 size=(1920, 1080)
+V090: shot  v090_jungle_beauty  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_jungle_beauty err=0 size=(1920, 1080)
+V090: shot  v090_water_closeup  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_water_closeup err=0 size=(1920, 1080)
+V090: beauty shots done, HUD restored
+V090: shot  v090_town  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_town err=0 size=(1920, 1080)
+V090: shot  v090_meadow  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_meadow err=0 size=(1920, 1080)
+V090: shot  v090_peak  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_peak err=0 size=(1920, 1080)
+V090: shot  v090_jungle  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_jungle err=0 size=(1920, 1080)
+V090: shot  v090_beach_day  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_beach_day err=0 size=(1920, 1080)
+V090: shot  v090_hud_beacon  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_hud_beacon err=0 size=(1920, 1080)
+V090: PASS  fullscreen map node found
+V090: shot  v090_map_fullscreen  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_map_fullscreen err=0 size=(1920, 1080)
+V090: SUMMARY pass= 16  fail= 0  gold= 0  active_idx= 0
+V090: DONE fails=  0

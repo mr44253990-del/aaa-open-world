@@ -1,0 +1,14 @@
+RAKIB OPEN WORLD terrain stats
+city plaza at (0.0, 0.0, 1200.0) = 12.0 (expect 6..20) PASS
+city at (0.0, 0.0, 600.0) = 11.7 (expect 6..20) PASS
+village at (2500.0, 0.0, 1000.0) = 14.0 (expect 8..60) PASS
+jungle at (-2500.0, 0.0, -1000.0) = 24.3 (expect 10..120) PASS
+mountain at (-2000.0, 0.0, -3200.0) = 256.5 (expect 250..650) PASS
+sea south at (3000.0, 0.0, 3600.0) = -7.2 (expect -12..1) PASS
+coast sw at (-3000.0, 0.0, 3000.0) = -7.0 (expect -12..3) PASS
+river at (-1713.0, 0.0, 1200.0) = -3.6 (expect -8..4) PASS
+viewpoint 0 ground=252.9 profile=252.9
+viewpoint 1 ground=480.8 profile=481.0
+trail: samples=693 worst_grade=15.7% at (-897.4963, 0.0, -2548.122) summit=570.0 trailhead=12.8 cut_max=234.0 at (-684.0, 0.0, -2608.0) fill_max=171.2 at (376.0, 0.0, -3344.0) PASS
+regions: 16
+height range: (-8.1875, 620.0)

@@ -1,0 +1,94 @@
+M090: runner started (v0.9.0 Update 2 missions)
+M090: world built in  98 s
+M090: PASS  total missions == 300 got=300
+M090: PASS  generated (v0.7.0) == 94 got=94
+M090: PASS  new (v0.9.0 U2) == 200 got=200
+M090: PASS  original 6 ids/order untouched
+M090: PASS  all 294 generated defs valid (ids/text/types/zones/npcs/land) bad=0
+M090: per-zone  { "City": 54, "Village": 50, "Jungle": 50, "Mountain": 50, "Coast": 90 }  per-type  { "talk": 16, "deliver": 16, "collect": 16, "reach": 16, "visit2": 15, "help": 15, "night": 40, "beach": 40, "chain": 40, "help2": 40, "collect2": 40 }
+M090: PASS  all 5 zones covered { "City": 54, "Village": 50, "Jungle": 50, "Mountain": 50, "Coast": 90 }
+M090: PASS  all 11 templates used { "talk": 16, "deliver": 16, "collect": 16, "reach": 16, "visit2": 15, "help": 15, "night": 40, "beach": 40, "chain": 40, "help2": 40, "collect2": 40 }
+M090: PASS  new templates: 40 each { "talk": 16, "deliver": 16, "collect": 16, "reach": 16, "visit2": 15, "help": 15, "night": 40, "beach": 40, "chain": 40, "help2": 40, "collect2": 40 }
+M090: PASS  generated data deterministic on rebuild
+M090: PASS  missions has no second chime player (single source)
+M090: PASS  effects node exists
+M090: PASS  effects MissionChime player exists
+M090: PASS  MissionChime NOT muted (-80 dB hack gone) vol=-14.0
+M090: PASS  accept chime is the real OGG (not synth WAV)
+M090: PASS  progress chime is the real OGG (not synth WAV)
+M090: PASS  complete chime is the real OGG (not synth WAV)
+M090: PASS  accept/progress/complete share one recording
+M090: duck before= zone=City night=false primary='city' playing=true vol=-79.7 dB layer='' layer_playing=false crossfading=true music_playing=true muted=false duck=1.0 steps grass=-80.0/road=-80.0 dB clicks=0 water_dist=1000000000m waves_att=-45.0dB danger=false drone=-80.0dB  after= zone=City night=false primary='city' playing=true vol=-22.0 dB layer='' layer_playing=false crossfading=true music_playing=true muted=false duck=1.0 steps grass=-80.0/road=-80.0 dB clicks=0 water_dist=1000000000m waves_att=-45.0dB danger=false drone=-80.0dB
+M090: PASS  duck_brief() called from missions ducks sound zone=City night=false primary='city' playing=true vol=-22.0 dB layer='' layer_playing=false crossfading=true music_playing=true muted=false duck=1.0 steps grass=-80.0/road=-80.0 dB clicks=0 water_dist=1000000000m waves_att=-45.0dB danger=false drone=-80.0dB
+M090: PASS  real chime plays on accept
+M090: PASS  start: mission 0 is Welcome
+M090: shot saved  mission_board_start_v090
+M090: PASS  board opens/closes on original mission 0
+M090: dialogue open= true  active= 1
+M090: PASS  orig 0 welcome (talk Rahim)
+M090: delivery parcel= true  progress= 1
+M090: PASS  orig 1 delivery parcel picked up
+M090: PASS  orig 1 delivery (Karim->Jamal)
+M090: herbs collected= 5 /5
+M090: PASS  orig 2 herbs 5/5
+M090: shot saved  mission_herbs_v090
+M090: PASS  orig 3 peak NOT done at 40 m (radius 25)
+M090: PASS  orig 3 peak
+M090: PASS  orig 4 lighthouse
+M090: PASS  orig 5 market stall step
+M090: PASS  orig 5 market done, gen 06 active
+M090: PASS  gen 06 Hear Rahim's Story (talk, City) gold=10
+M090: PASS  gen 07 Parcel: Karim → Amina (deliver, City) gold=50
+M090: PASS  gen 08 Collect 3 Coins in the City (collect, City) gold=80
+M090: PASS  gen 09 Visit North Square (reach, City) gold=95
+M090: PASS  gen 10 Tour: City Plaza & City Park (visit2, City) gold=120
+M090: PASS  gen 11 Help Karim: find the lost basket (help, City) gold=155
+M090: PASS  gen 12 Hear Sakib's Story (talk, Village) gold=165
+M090: PASS  gen 13 Parcel: Dadi → Arif (deliver, Village) gold=205
+M090: PASS  gen 14 Collect 3 Wheat in the Village (collect, Village) gold=235
+M090: PASS  gen 15 Visit Village Pond (reach, Village) gold=250
+M090: sequence done, active_idx= 16  gold= 250
+M090: FAIL  jump-play new 115 Moonlight at High Pass (night, Mountain) gold=250
+M090: PASS  jump-play new 101 Shell Hunt: West Beach (beach, Coast) gold=285
+M090: PASS  jump-play new 102 Chain: Rahim → Amina → Arif (chain, City) gold=345
+M090: PASS  jump-play new 108 Help Dadi: find the lost basket (2 stops) (help2, Village) gold=390
+M090: PASS  jump-play new 114 Collect 5 Herbs in the Jungle (collect2, Jungle) gold=430
+M090: PASS  mid-chain test: chain mission found
+M090: PASS  mid-chain: stop 1 done (chain_step==1, parcel) step=1 parcel=true
+M090: PASS  mid-chain: SaveSystem.save_game ok
+M090: PASS  mid-chain: save file keeps gold file gold=430
+M090: PASS  mid-chain: save file keeps chain_step==1 file step=1
+M090: PASS  mid-chain: save file keeps parcel
+M090: PASS  mid-chain load: chain_step==1 + parcel step=1
+M090: PASS  mid-chain load: progress==1 progress=1
+M090: PASS  mid-chain mission completes after load
+M090: PASS  mid-collect2 test: collect2 mission found
+M090: PASS  mid-collect2: 5 orbs built got=5
+M090: PASS  mid-collect2: 1 orb picked got=1
+M090: PASS  mid-collect2: save file keeps gen_collected==1 file=1
+M090: PASS  mid-collect2: save file keeps gen_taken (1 taken) [true, false, false, false, false]
+M090: PASS  mid-collect2 load: gen_collected==1 got=1
+M090: PASS  mid-collect2 load: 1 orb hidden got=1
+M090: PASS  mid-collect2 mission completes after load
+M090: PASS  save has 300 completed entries got=300
+M090: PASS  save has gold > 0 gold=530
+M090: PASS  load restores active_idx got=105
+M090: PASS  load restores gold got=530
+M090: PASS  board exists
+M090: board panel rect= [P: (208.0, 40.0), S: (720.0, 640.0)]  minimap rect= [P: (901.209, -70.79102), S: (360.0, 360.0)]
+M090: PASS  board panel is exactly 720x640 size=(720.0, 640.0)
+M090: FAIL  board panel does NOT cover minimap
+M090: PASS  board panel does NOT cover INTERACT/JUMP/SPRINT
+M090: PASS  board header shows /300 22/300 • সম্পন্ন
+M090: PASS  board open button visible
+M090: shot saved  mission_board_v090
+M090: PASS  board closes cleanly
+M090: board stress panel rect= [P: (208.0, 40.0), S: (720.0, 640.0)]  done label= DONE • সম্পন্ন (299)
+M090: PASS  board panel still 720x640 with 299 done size=(720.0, 640.0)
+M090: PASS  board done label shows 299 DONE • সম্পন্ন (299)
+M090: shot saved  mission_board_299done
+M090: PASS  board stress state restored
+M090: FAIL  one more mission completes for banner shot active was 105
+M090: shot saved  mission_complete_v090
+M090: SUMMARY pass= 74  fail= 3  gold= 530  active_idx= 105
+M090: DONE

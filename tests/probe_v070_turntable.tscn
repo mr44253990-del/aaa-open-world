@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://aaa_v070_turntable"]
+
+[ext_resource type="Script" path="res://tests/probe_v070_turntable.gd" id="1"]
+
+[node name="ProbeV070Turntable" type="Node"]
+script = ExtResource("1")

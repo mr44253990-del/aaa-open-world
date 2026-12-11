@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://aaa_probe_u2_heights"]
+
+[ext_resource type="Script" path="res://tests/probe_u2_heights.gd" id="1"]
+
+[node name="ProbeU2Heights" type="Node"]
+script = ExtResource("1")

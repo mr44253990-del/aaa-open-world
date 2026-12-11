@@ -1,0 +1,11 @@
+FOLLOWUP: started (pedestrians-long + beacon-restore)
+FOLLOWUP: world built in  188 s
+FOLLOWUP: pedestrians count= 14
+FOLLOWUP: pedestrians moved  13 / 14  in 30 s wall
+FOLLOWUP: PASS  pedestrians walk (moved in 30 s wall)   moved=13/14
+FOLLOWUP: PASS  beauty effects node found
+FOLLOWUP: beacon alpha hidden= 0.0
+FOLLOWUP: PASS  beauty hides beacon (beam alpha 0)   alpha=0.0
+FOLLOWUP: beacon alpha after HUD restore + 3 s= 0.21999999880791
+FOLLOWUP: PASS  beacon returns after beauty ends (alpha 0.22 tamed)   alpha=0.21999999880791
+FOLLOWUP: SUMMARY pass= 4  fail= 0   PASS

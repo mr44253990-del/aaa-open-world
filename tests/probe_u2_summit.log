@@ -1,0 +1,9 @@
+U2SUM: DIAG started
+U2SUM: world built in  140 s
+U2SUM: A summit right after spawn player=(500.0, 571.5, -3400.0) ground_at_player=569.5 above_ground=2.0 on_floor=false cam=(500.0, 573.12, -3400.0) yaw=3.14159265358979
+U2SUM: A summit after 3 s player=(500.0, 571.26, -3400.0) ground_at_player=569.5 above_ground=1.760009765625 on_floor=false cam=(500.0, 572.88, -3400.0) yaw=3.14159265358979
+U2SUM: shot  v100_u2d_diag_summit  err= 0
+U2SUM: B north-ridge right after spawn player=(500.0, 622.0, -3420.0) ground_at_player=620.0 above_ground=2.0 on_floor=false cam=(500.0, 623.62, -3420.0) yaw=3.14159265358979
+U2SUM: B north-ridge after 3 s player=(500.0, 621.76, -3420.0) ground_at_player=620.0 above_ground=1.760009765625 on_floor=false cam=(500.0, 623.38, -3420.0) yaw=3.14159265358979
+U2SUM: shot  v100_u2d_diag_north  err= 0
+U2SUM: DONE

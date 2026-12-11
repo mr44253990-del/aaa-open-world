@@ -1,0 +1,14 @@
+PHONE-C: probe started
+PHONE-C: [PASS] paused 
+PHONE-C: [PASS] pause panel visible 
+PHONE-C: [PASS] Resume found 
+PHONE-C: [PASS] X found 
+PHONE-C: frame 0 Resume rect=[P: (620.0, 107.0), S: (356.0, 42.0)]
+PHONE-C: [PASS] layout lands while paused 
+PHONE-C: stretch=(1.500311, 1.5)
+PHONE-C: Resume rect=[P: (620.0, 107.0), S: (356.0, 42.0)] viewport pos=(1197.249, 192.0)
+PHONE-C: X rect=[P: (932.0, 53.0), S: (52.0, 44.0)] viewport pos=(1437.298, 112.5)
+PHONE-C: [PASS] A push_input Resume resumes paused=false
+PHONE-C: [PASS] re-paused for X test 
+PHONE-C: [PASS] B parse_input X resumes paused=false
+PHONE-C: DONE passes=8 fails=0

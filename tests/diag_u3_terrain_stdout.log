@@ -1,0 +1,90 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Resource file not found: res:// (expected type: unknown)
+   at: _load (core/io/resource_loader.cpp:325)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://tests/diag_u3_terrain.gd:40)
+ERROR: Error loading resource: ''.
+   at: load (core/core_bind.cpp:82)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://tests/diag_u3_terrain.gd:40)
+WARNING: instance_reset_physics_interpolation() is deprecated.
+     at: _instance_reset_physics_interpolation_bind_compat_104269 (servers/rendering/rendering_server.compat.inc:62)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/diag_u3_terrain.gd:40)
+ERROR: Terrain3D#5346:_grab_camera:155: Cannot find the active camera. Set it manually with Terrain3D.set_camera(). Stopping _physics_process()
+   at: push_error (core/variant/variant_utility.cpp:1023)
+DIAG: regions=16 range=(-8.1875, 620.0)
+DIAG: control methods: ["get_control_maps", "get_control_maps_rid", "set_control", "get_control", "set_control_base_id", "get_control_base_id", "set_control_overlay_id", "get_control_overlay_id", "set_control_blend", "get_control_blend", "set_control_angle", "get_control_angle", "set_control_scale", "get_control_scale", "set_control_hole", "get_control_hole", "set_control_navigation", "get_control_navigation", "set_control_auto", "get_control_auto", "get_texture_id"]
+DIAG: --- sightline south from viewpoint 2 (x=-900) ---
+DIAG: VP2-S z=-2950 h=480.8 tex=-1 grade_to_next=83.5%
+DIAG: VP2-S z=-2925 h=501.6 tex=-1 grade_to_next=163.5%
+DIAG: VP2-S z=-2900 h=542.5 tex=-1 grade_to_next=198.0%
+DIAG: VP2-S z=-2875 h=592.0 tex=-1 grade_to_next=4.0%
+DIAG: VP2-S z=-2850 h=593.0 tex=-1 grade_to_next=55.0%
+DIAG: VP2-S z=-2825 h=606.8 tex=-1 grade_to_next=-25.0%
+DIAG: VP2-S z=-2800 h=600.5 tex=-1 grade_to_next=-48.0%
+DIAG: VP2-S z=-2775 h=588.5 tex=-1 grade_to_next=-6.0%
+DIAG: VP2-S z=-2750 h=587.0 tex=-1 grade_to_next=-89.0%
+DIAG: VP2-S z=-2725 h=564.8 tex=-1 grade_to_next=69.0%
+DIAG: VP2-S z=-2700 h=582.0 tex=-1 grade_to_next=-230.0%
+DIAG: VP2-S z=-2675 h=524.5 tex=-1 grade_to_next=-84.0%
+DIAG: VP2-S z=-2650 h=503.5 tex=-1 grade_to_next=-201.0%
+DIAG: VP2-S z=-2625 h=453.2 tex=-1 grade_to_next=-199.0%
+DIAG: VP2-S z=-2600 h=403.5 tex=-1 grade_to_next=-167.5%
+DIAG: VP2-S z=-2575 h=361.6 tex=-1 grade_to_next=-210.5%
+DIAG: VP2-S z=-2550 h=309.0 tex=-1 grade_to_next=-75.5%
+DIAG: VP2-S z=-2525 h=290.1 tex=-1 grade_to_next=-134.5%
+DIAG: VP2-S z=-2500 h=256.5 tex=-1 grade_to_next=-59.5%
+DIAG: VP2-S z=-2475 h=241.6 tex=-1 grade_to_next=-14.0%
+DIAG: VP2-S z=-2450 h=238.1 tex=-1 grade_to_next=46.8%
+DIAG: VP2-S z=-2425 h=249.8 tex=-1 grade_to_next=97.8%
+DIAG: VP2-S z=-2400 h=274.2 tex=-1 grade_to_next=50.5%
+DIAG: VP2-S z=-2375 h=286.9 tex=-1 grade_to_next=-100.5%
+DIAG: VP2-S z=-2350 h=261.8 tex=-1 grade_to_next=-120.8%
+DIAG: --- summit grid (x 440..560, z -3460..-3340, step 20) h/tex ---
+DIAG: SUMMIT z=-3460 -1:588 -1:570 -1:568 -1:564 -1:554 -1:544 -1:522
+DIAG: SUMMIT z=-3440 -1:596 -1:584 -1:588 -1:591 -1:588 -1:582 -1:577
+DIAG: SUMMIT z=-3420 -1:584 -1:588 -1:590 -1:582 -1:592 -1:596 -1:602
+DIAG: SUMMIT z=-3400 -1:549 -1:562 -1:568 -1:570 -1:572 -1:588 -1:592
+DIAG: SUMMIT z=-3380 -1:565 -1:566 -1:558 -1:550 -1:539 -1:546 -1:552
+DIAG: SUMMIT z=-3360 -1:516 -1:477 -1:482 -1:490 -1:496 -1:500 -1:501
+DIAG: SUMMIT z=-3340 -1:425 -1:426 -1:436 -1:449 -1:454 -1:454 -1:451
+DIAG: --- view1 line z=-2325, x -1000..-400 ---
+DIAG: V1 x=-1000 h=410.2 tex=-1
+DIAG: V1 x=-975 h=355.2 tex=-1
+DIAG: V1 x=-950 h=313.0 tex=-1
+DIAG: V1 x=-925 h=275.5 tex=-1
+DIAG: V1 x=-900 h=231.6 tex=-1
+DIAG: V1 x=-875 h=218.3 tex=-1
+DIAG: V1 x=-850 h=206.4 tex=-1
+DIAG: V1 x=-825 h=236.6 tex=-1
+DIAG: V1 x=-800 h=267.5 tex=-1
+DIAG: V1 x=-775 h=271.8 tex=-1
+DIAG: V1 x=-750 h=294.4 tex=-1
+DIAG: V1 x=-725 h=307.4 tex=-1
+DIAG: V1 x=-700 h=317.6 tex=-1
+DIAG: V1 x=-675 h=319.3 tex=-1
+DIAG: V1 x=-650 h=298.8 tex=-1
+DIAG: V1 x=-625 h=270.1 tex=-1
+DIAG: V1 x=-600 h=252.9 tex=-1
+DIAG: V1 x=-575 h=250.9 tex=-1
+DIAG: V1 x=-550 h=237.3 tex=-1
+DIAG: V1 x=-525 h=202.6 tex=-1
+DIAG: V1 x=-500 h=167.0 tex=-1
+DIAG: V1 x=-475 h=153.7 tex=-1
+DIAG: V1 x=-450 h=152.4 tex=-1
+DIAG: V1 x=-425 h=159.0 tex=-1
+DIAG: V1 x=-400 h=173.2 tex=-1
+DIAG: --- viewpoint 2 grid (x -1000..-800, z -3050..-2850) h/tex ---
+DIAG: VP2 z=-3050 -1:479 -1:468 -1:454 -1:442 -1:470 -1:478 -1:476 -1:484 -1:476
+DIAG: VP2 z=-3025 -1:395 -1:444 -1:450 -1:456 -1:450 -1:466 -1:469 -1:484 -1:492
+DIAG: VP2 z=-3000 -1:380 -1:421 -1:432 -1:443 -1:434 -1:443 -1:457 -1:478 -1:502
+DIAG: VP2 z=-2975 -1:394 -1:416 -1:436 -1:446 -1:445 -1:465 -1:481 -1:485 -1:486
+DIAG: VP2 z=-2950 -1:418 -1:435 -1:456 -1:468 -1:481 -1:482 -1:489 -1:510 -1:536
+DIAG: VP2 z=-2925 -1:430 -1:467 -1:493 -1:504 -1:502 -1:504 -1:486 -1:474 -1:471
+DIAG: VP2 z=-2900 -1:464 -1:513 -1:540 -1:545 -1:542 -1:556 -1:562 -1:557 -1:543
+DIAG: VP2 z=-2875 -1:526 -1:560 -1:577 -1:589 -1:592 -1:567 -1:560 -1:549 -1:540
+DIAG: VP2 z=-2850 -1:599 -1:581 -1:604 -1:601 -1:593 -1:539 -1:526 -1:523 -1:513
+DIAG: DONE
+DIAG_EXIT=0

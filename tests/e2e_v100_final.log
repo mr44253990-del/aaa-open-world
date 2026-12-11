@@ -1,0 +1,189 @@
+F100: FINAL E2E started (v0.9.0 Update 4, Medium, full build, one run)
+F100: PASS  home menu visible at boot
+F100: PASS  home PLAY is a TextureButton
+F100: PASS  home PLAY has artwork
+F100: shot  v100_final_home  err= 0  size= (1920, 1080)
+F100: PASS  screenshot saved v100_final_home err=0 size=(1920, 1080)
+F100: world built in  188 s
+F100: viewport= (1280.0, 720.0)  day_night= true  defs= 300  cars= 4
+F100: PASS  300 mission defs got=300
+F100: PASS  day/night node exists
+F100: PASS  4 cars spawned n=4
+F100: PASS  start hour is morning (10:00) hour=10.0027801266667
+F100: PASS  start: mission 0 is Welcome
+F100: PASS  orig 0 welcome (talk Rahim)
+F100: PASS  orig 1 delivery parcel picked up
+F100: PASS  orig 1 delivery (Karim->Jamal)
+F100: PASS  orig 2 herbs 5/5
+F100: PASS  orig 3 peak NOT done at 40 m (radius 25)
+F100: PASS  orig 3 peak
+F100: PASS  orig 4 lighthouse
+F100: PASS  orig 5 market stall step
+F100: PASS  orig 5 market done, gen 06 active
+F100: original 6 done, gold= 0
+F100: elapsed after orig6:  246 s
+F100: PASS  gen 06 Hear Rahim's Story (talk, City) gold=10
+F100: PASS  gen 07 Parcel: Karim → Amina (deliver, City) gold=50
+F100: PASS  gen 08 Collect 3 Coins in the City (collect, City) gold=80
+F100: PASS  gen 09 Visit North Square (reach, City) gold=95
+F100: PASS  gen 10 Tour: City Plaza & City Park (visit2, City) gold=120
+F100: PASS  gen 11 Help Karim: find the lost basket (help, City) gold=155
+F100: PASS  gen 12 Hear Sakib's Story (talk, Village) gold=165
+F100: PASS  gen 13 Parcel: Dadi → Arif (deliver, Village) gold=205
+F100: PASS  gen 14 Collect 3 Wheat in the Village (collect, Village) gold=235
+F100: PASS  gen 15 Visit Village Pond (reach, Village) gold=250
+F100: generated 6-15 done, active_idx= 16  gold= 250
+F100: elapsed after gen seq:  648 s
+F100: PASS  night mission played AT NIGHT (21:00 is night) hour=21.008 nf=1.0
+F100: PASS  night is dark during night mission nf=1.0
+F100: PASS  night mission completed while night hour=21.0214011533333
+F100: back to day after night mission, hour= 10.00793218
+F100: PASS  jump-play new 101 Shell Hunt: West Beach (beach, Coast) gold=305
+F100: PASS  jump-play new 102 Chain: Rahim → Amina → Arif (chain, City) gold=365
+F100: PASS  jump-play new 108 Help Dadi: find the lost basket (2 stops) (help2, Village) gold=410
+F100: PASS  jump-play new 114 Collect 5 Herbs in the Jungle (collect2, Jungle) gold=450
+F100: elapsed after new templates:  1106 s
+F100: pedestrians count= 14  sample= [{ "pos": (10.88029, 12.11452, 908.0), "speed": 1.28077688018212, "wp": 1, "wait": -0.13265287778312, "file": "low-poly_cartoon_boy_character.glb", "respawns": 15, "repaths": 0 }, { "pos": (16.82874, 11.97764, 1208.0), "speed": 1.7504660978519, "wp": 1, "wait": 0.0, "file": "low-poly_cartoon_boy_character.glb", "respawns": 15, "repaths": 0 }, { "pos": (8.0, 12.12121, 891.4699), "speed": 1.95385219860998, "wp": 1, "wait": -0.0777132751744, "file": "low-poly_cartoon_boy_character.glb", "respawns": 15, "repaths": 0 }]
+F100: pedestrians moved  0 / 14  in 5 s
+F100: FAIL  pedestrians walk (moved in 5 s) moved=0/14
+F100: PASS  beach people present (day) beach_count=7
+F100: PASS  beacon beam tamed to 8 m (was 40) beam_h=8.0
+F100: PASS  beacon label small (pixel_size 0.006) pixel=0.00600000005215
+F100: PASS  beacon label on screen (not cut off) scr=(637.5801, 422.5348)
+F100: PASS  beauty effects node found
+F100: beauty explicit: beacon visible= false  beam alpha= 0.0
+F100: PASS  beauty mode hides beacon (beam alpha 0) visible=false alpha=0.0
+F100: FAIL  beacon returns after beauty ends (alpha 1) alpha=0.21999999880791
+F100: PASS  board panel is exactly 720x640 size=(720.0, 640.0)
+F100: board rect= [P: (200.0, 40.0), S: (720.0, 640.0)]  minimap rect= [P: (992.0, 65.0), S: (180.0, 180.0)]
+F100: PASS  board panel does NOT cover minimap board=[P: (200.0, 40.0), S: (720.0, 640.0)] minimap=[P: (992.0, 65.0), S: (180.0, 180.0)]
+F100: PASS  minimap on screen rect=[P: (992.0, 65.0), S: (180.0, 180.0)]
+F100: PASS  mid-collect2 test: collect2 mission found
+F100: PASS  mid-collect2: 5 orbs built got=5
+F100: PASS  mid-collect2: 1 orb picked got=1
+F100: PASS  mid-collect2: save file keeps gen_collected==1 file=1
+F100: PASS  mid-collect2: save file keeps gen_taken (1 taken) [true, false, false, false, false]
+F100: PASS  mid-collect2 load: gen_collected==1 got=1
+F100: PASS  mid-collect2 load: 1 orb hidden got=1
+F100: PASS  mid-collect2 mission completes after load
+F100: PASS  save_game ok
+F100: PASS  save file keeps gold file gold=490 live=490
+F100: PASS  save file keeps active mission file=105 live=105
+F100: PASS  save has 300 completed entries got=300
+F100: PASS  load restores active_idx got=105
+F100: PASS  load restores gold got=490
+F100: jumped to 20:00, is_night= true  nf= 1.0  hour= 20.008
+F100: PASS  night state via set_time jump (20:00 = night) hour=20.008
+F100: PASS  beach empties at night (root hidden) visible=false
+F100: PASS  night is dark (night_factor high) nf=1.0
+F100: PASS  flashlight toggles on (energy > 0) on=true
+F100: shot  v100_final_night_flashlight  err= 0  size= (1920, 1080)
+F100: PASS  screenshot saved v100_final_night_flashlight err=0 size=(1920, 1080)
+F100: jumped to 07:00, is_night= false  hour= 7.00766666666667
+F100: PASS  night->day via jump (07:00 = day) hour=7.00766666666667
+F100: PASS  beach people back at dawn (root visible) visible=true
+F100: back to day, hour= 10.0
+F100: elapsed after missions+night:  1475 s
+F100: === car  goblin  ===
+F100: shot  v100_final_goblin_parked  err= 0  size= (1920, 1080)
+F100: PASS  screenshot saved v100_final_goblin_parked err=0 size=(1920, 1080)
+F100: PASS  goblin enter active=true
+F100: PASS  goblin engine_started pitch=0.85
+F100: PASS  goblin drive_forward speed=48.5 m/s (175 km/h) dist=117.0 m
+F100: PASS  goblin top_speed_near speed=48.5 top=62.0
+F100: PASS  goblin wheel_spin spin_delta=-313.9 rad dist=117.0
+F100: PASS  goblin engine_pitch_rises idle=0.85 now=1.76
+F100: PASS  goblin road_no_sink dy range -0.03..-0.03
+F100: shot  v100_final_car_driving  err= 0  size= (1920, 1080)
+F100: PASS  screenshot saved v100_final_car_driving err=0 size=(1920, 1080)
+F100: shot  v100_final_goblin_interior  err= 0  size= (1920, 1080)
+F100: PASS  screenshot saved v100_final_goblin_interior err=0 size=(1920, 1080)
+F100: PASS  goblin steer_left dyaw=0.37 rad
+F100: PASS  goblin steer_right dyaw=-0.31 rad
+F100: PASS  goblin brake_to_zero speed=0.09 m/s
+F100: PASS  goblin reverse speed=-7.46 m/s gear=R
+F100: PASS  goblin handbrake before=4.1 after=0.3
+F100: PASS  goblin door_open angle=1.00
+F100: PASS  goblin door_close angle=0.00
+F100: PASS  goblin camera_chase mode=chase
+F100: PASS  goblin camera_hood mode=hood
+F100: PASS  goblin camera_interior mode=interior
+F100: PASS  goblin camera_orbit mode=orbit
+F100: PASS  goblin horn_on
+F100: PASS  goblin horn_off
+F100: PASS  goblin exit driving=false
+F100: === car  jeep  ===
+F100: shot  v100_final_jeep_parked  err= 0  size= (1920, 1080)
+F100: PASS  screenshot saved v100_final_jeep_parked err=0 size=(1920, 1080)
+F100: PASS  jeep enter active=true
+F100: PASS  jeep engine_started pitch=1.60
+F100: PASS  jeep drive_forward speed=35.9 m/s (129 km/h) dist=105.5 m
+F100: PASS  jeep top_speed_near speed=35.9 top=36.0
+F100: PASS  jeep wheel_spin spin_delta=-209.8 rad dist=105.5
+F100: PASS  jeep engine_pitch_rises idle=1.60 now=2.00
+F100: PASS  jeep road_no_sink dy range -0.03..-0.02
+F100: shot  v100_final_jeep_interior  err= 0  size= (1920, 1080)
+F100: PASS  screenshot saved v100_final_jeep_interior err=0 size=(1920, 1080)
+F100: PASS  jeep steer_left dyaw=0.79 rad
+F100: PASS  jeep steer_right dyaw=-0.50 rad
+F100: PASS  jeep brake_to_zero speed=-0.06 m/s
+F100: PASS  jeep reverse speed=-8.07 m/s gear=R
+F100: PASS  jeep handbrake before=5.0 after=0.6
+F100: PASS  jeep door_open angle=1.00
+F100: PASS  jeep door_close angle=0.00
+F100: PASS  jeep camera_chase mode=chase
+F100: PASS  jeep camera_hood mode=hood
+F100: PASS  jeep camera_interior mode=interior
+F100: PASS  jeep camera_orbit mode=orbit
+F100: PASS  jeep horn_on
+F100: PASS  jeep horn_off
+F100: PASS  jeep exit driving=false
+F100: elapsed after cars:  3573 s
+F100: === bridge (jeep) ===
+F100: PASS  jeep bridge_enter
+F100: bridge t=0.00s x=-1582.7 y=11.31 z=1200.00 yaw=-1.57 speed=3.1 dy=0.00
+F100: bridge t=1.00s x=-1596.1 y=11.16 z=1199.99 yaw=-1.57 speed=21.8 dy=0.00
+F100: bridge t=2.00s x=-1623.1 y=13.59 z=1200.00 yaw=-1.57 speed=31.4 dy=0.00
+F100: bridge t=3.00s x=-1655.5 y=16.89 z=1200.02 yaw=-1.57 speed=31.5 dy=0.39
+F100: bridge t=4.00s x=-1684.7 y=11.87 z=1200.04 yaw=-1.57 speed=28.7 dy=2.02
+F100: bridge t=5.00s x=-1706.1 y=6.94 z=1200.06 yaw=-1.57 speed=18.0 dy=0.13
+F100: shot  v100_final_bridge_drive  err= 0  size= (1920, 1080)
+F100: PASS  screenshot saved v100_final_bridge_drive err=0 size=(1920, 1080)
+F100: bridge t=6.00s x=-1728.1 y=7.67 z=1200.07 yaw=-1.57 speed=20.0 dy=0.11
+F100: bridge t=7.00s x=-1746.3 y=11.27 z=1200.07 yaw=-1.57 speed=18.0 dy=0.06
+F100: bridge t=8.00s x=-1766.4 y=15.66 z=1200.08 yaw=-1.57 speed=22.2 dy=-0.01
+F100: bridge t=9.00s x=-1787.9 y=18.37 z=1200.10 yaw=-1.57 speed=20.3 dy=0.00
+F100: bridge t=10.00s x=-1806.5 y=12.03 z=1200.11 yaw=-1.57 speed=19.1 dy=0.00
+F100: bridge t=11.00s x=-1824.2 y=8.31 z=1200.12 yaw=-1.57 speed=20.2 dy=0.00
+F100: PASS  jeep bridge_crossed min_x=-1841.7 (west deck end -1770.9)
+F100: PASS  jeep bridge_on_deck dy vs deck profile -0.16..2.82
+F100: PASS  jeep bridge_never_in_river lowest y above riverbed 9.23 m
+F100: elapsed after bridge:  4166 s
+F100: shot  v100_final_town_beauty  err= 0  size= (1920, 1080)
+F100: PASS  screenshot saved v100_final_town_beauty err=0 size=(1920, 1080)
+F100: shot  v100_final_meadow_beauty  err= 0  size= (1920, 1080)
+F100: PASS  screenshot saved v100_final_meadow_beauty err=0 size=(1920, 1080)
+F100: shot  v100_final_peak_beauty  err= 0  size= (1920, 1080)
+F100: PASS  screenshot saved v100_final_peak_beauty err=0 size=(1920, 1080)
+F100: shot  v100_final_jungle_beauty  err= 0  size= (1920, 1080)
+F100: PASS  screenshot saved v100_final_jungle_beauty err=0 size=(1920, 1080)
+F100: shot  v100_final_water_closeup  err= 0  size= (1920, 1080)
+F100: PASS  screenshot saved v100_final_water_closeup err=0 size=(1920, 1080)
+F100: beauty shots done, HUD restored
+F100: shot  v100_final_town  err= 0  size= (1920, 1080)
+F100: PASS  screenshot saved v100_final_town err=0 size=(1920, 1080)
+F100: shot  v100_final_meadow  err= 0  size= (1920, 1080)
+F100: PASS  screenshot saved v100_final_meadow err=0 size=(1920, 1080)
+F100: shot  v100_final_peak  err= 0  size= (1920, 1080)
+F100: PASS  screenshot saved v100_final_peak err=0 size=(1920, 1080)
+F100: shot  v100_final_jungle  err= 0  size= (1920, 1080)
+F100: PASS  screenshot saved v100_final_jungle err=0 size=(1920, 1080)
+F100: shot  v100_final_beach_day  err= 0  size= (1920, 1080)
+F100: PASS  screenshot saved v100_final_beach_day err=0 size=(1920, 1080)
+F100: shot  v100_final_hud_beacon  err= 0  size= (1920, 1080)
+F100: PASS  screenshot saved v100_final_hud_beacon err=0 size=(1920, 1080)
+F100: PASS  fullscreen map node found
+F100: shot  v100_final_map_fullscreen  err= 0  size= (1920, 1080)
+F100: PASS  screenshot saved v100_final_map_fullscreen err=0 size=(1920, 1080)
+F100: SUMMARY pass=130 fail=2 gold=490 active_idx=105 wall=4727 s
+F100: DONE fails=  2

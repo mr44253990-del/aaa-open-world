@@ -1,0 +1,14 @@
+U3W2AFTER: AFTER run started (v1.0.0 Update 3 W2, Medium)
+U3W2AFTER: world built in  96 s
+U3W2AFTER: template min-vertex-y check done
+U3W2AFTER: RECENSUS total= 10643  floating>0.5m= 0  buried<-1m= 0
+U3W2AFTER: shot  v100_u3_veg_pine_after  err= 0  size= (1920, 1080)
+U3W2AFTER: shot  v100_u3_veg_pine_after_b  err= 0  size= (1920, 1080)
+U3W2AFTER: shot  v100_u3_veg_willow_after  err= 0  size= (1920, 1080)
+U3W2AFTER: shot  v100_u3_veg_meadow_old_after  err= 0  size= (1920, 1080)
+U3W2AFTER: shot  compare_v100_u3_meadow  err= 0  size= (1920, 1080)
+U3W2AFTER: shot  v100_u3_veg_meadow_after  err= 0  size= (1920, 1080)
+U3W2AFTER: shot  compare_v100_u3_jungle  err= 0  size= (1920, 1080)
+U3W2AFTER: shot  v100_u3_veg_jungle_after  err= 0  size= (1920, 1080)
+U3W2AFTER: shot  v100_u3_veg_jungle_topdown_after  err= 0  size= (1920, 1080)
+U3W2AFTER: AFTER done pass= 9  fail= 0

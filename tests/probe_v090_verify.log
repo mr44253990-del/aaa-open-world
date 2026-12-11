@@ -1,0 +1,300 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+WARNING: instance_reset_physics_interpolation() is deprecated.
+     at: _instance_reset_physics_interpolation_bind_compat_104269 (servers/rendering/rendering_server.compat.inc:62)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/probe_v090_verify.gd:21)
+ERROR: Terrain3D#4177:_grab_camera:155: Cannot find the active camera. Set it manually with Terrain3D.set_camera(). Stopping _physics_process()
+   at: push_error (core/variant/variant_utility.cpp:1023)
+VERIFY_V090: terrain regions=16
+PROPS: autumn_house.glb -> 1 template(s), tris=7761
+PROPS: simple_low_poly_village_buildings.glb -> 3 template(s), tris=36052
+PROPS: low_poly_-_soviet__apartment_building_8k.glb -> 1 template(s), tris=10392
+PROPS: low_poly_night_city_building_skyline.glb -> 1 template(s), tris=6076
+PROPS: asian_shop_pack_free_gameready.glb -> 1 template(s), tris=38870
+PROPS: low_poly__school_building.glb -> 1 template(s), tris=4284
+PROPS: mosque_low_poly.glb -> 1 template(s), tris=7610
+PROPS: bridge.glb -> 1 template(s), tris=9934
+PROPS: stylized_rowboat__wooden_dock.glb -> 1 template(s), tris=22170
+PROPS: boat.glb -> 1 template(s), tris=939
+PROPS: fountain.glb -> 1 template(s), tris=2984
+PROPS: low_poly_waterfall_diorama.glb -> 1 template(s), tris=8280
+PROPS: the_lighthouse.glb -> 1 template(s), tris=13300
+PROPS: mountain_low_poly_for_distant_mountains.glb -> 1 template(s), tris=5000
+PROPS: cliff.glb -> 1 template(s), tris=5746
+PROPS: low_poly_stone_cave.glb -> 1 template(s), tris=4994
+PROPS: handpainted_pine_tree.glb -> 1 template(s), tris=219
+PROPS: palm_trees.glb -> 4 template(s), tris=2857
+PROPS: free_pack_-_stylized_hay_bale.glb -> 1 template(s), tris=4362
+PROPS: banana_tree_low_poly.glb -> 1 template(s), tris=9300
+PROPS: bamboo_bush.glb -> 1 template(s), tris=1098
+PROPS: jungle_tree.glb -> 1 template(s), tris=13724
+PROPS: stylized_bush.glb -> 1 template(s), tris=988
+PROPS: fern_grass_02.glb -> 1 template(s), tris=2128
+PROPS: old_well_with_hanging_bucket.glb -> 1 template(s), tris=7286
+PROPS: low_poly_wooden_cart.glb -> 1 template(s), tris=16520
+PROPS: fence_pack_-_low_poly_game_ready.glb -> 72 template(s), tris=13384
+PROPS: low_poly_traditional_market_stall.glb -> 1 template(s), tris=8373
+PROPS: birch_tree.glb -> 1 template(s), tris=2352
+PROPS: cypress_tree.glb -> 1 template(s), tris=1765
+PROPS: oak_tree.glb -> 1 template(s), tris=936
+PROPS: sakura_tree.glb -> 1 template(s), tris=7007
+PROPS: maple_tree.glb -> 1 template(s), tris=12533
+PROPS: tree_unknown.glb -> 1 template(s), tris=3201
+PROPS: pine_small.glb -> 1 template(s), tris=708
+PROPS: pine_tree.glb -> 1 template(s), tris=334
+PROPS: grass_pack_9_vars.glb -> 1 template(s), tris=92
+PROPS: grass_pack_4pcs.glb -> 4 template(s), tris=130
+PROPS: grass_patches.glb -> 1 template(s), tris=1910
+PROPS: flowers_daisies.glb -> 1 template(s), tris=176
+PROPS: flowers_bunch.glb -> 1 template(s), tris=1681
+PROPS: flower_single.glb -> 1 template(s), tris=896
+PROPS: houses_free.glb -> 6 template(s), tris=11206
+PROPS: house_single.glb -> 1 template(s), tris=796
+PROPS: house_pack_8.glb -> 20 template(s), tris=68575
+PROPS: city_buildings.glb -> 1 template(s), tris=7150
+PROPS: bush_simple.glb -> 1 template(s), tris=176
+PROPS: bush_buxus.glb -> 1 template(s), tris=1080
+PROPS: rocks_lowpoly.glb -> 1 template(s), tris=650
+PROPS: street_lights.glb -> 8 template(s), tris=10931
+PROPS: tuft_of_grass.glb -> 1 template(s), tris=28688
+PROPS: stylized_grass_tuft.glb -> 1 template(s), tris=224
+PROPS: spring_lungwort.glb -> 1 template(s), tris=35096
+PROPS: stylized_flowers_dandelions.glb -> 1 template(s), tris=1816
+PROPS: coconut_tree.glb -> 1 template(s), tris=1412
+PROPS: mango_tree.glb -> 1 template(s), tris=1476
+PROPS: medieval_house.glb -> 1 template(s), tris=693
+PROPS: farmhouse.glb -> 1 template(s), tris=2479
+PROPS: log_cabin.glb -> 1 template(s), tris=8776
+PROPS: barn.glb -> 1 template(s), tris=253
+PROPS: windmill.glb -> 1 template(s), tris=704
+PROPS: stone_lantern.glb -> 1 template(s), tris=3140
+PROPS: park_bench.glb -> 1 template(s), tris=4796
+PROPS: grass_pack_15.glb -> 1 template(s), tris=513
+PROPS: big_old_tree.glb -> 1 template(s), tris=31532
+PROPS: aztec_temple.glb -> 1 template(s), tris=24416
+PROPS: stone_pack.glb -> 20 template(s), tris=46704
+PROPS: hero_house_1.glb -> 1 template(s), tris=4742
+PROPS: hero_house_2.glb -> 1 template(s), tris=1979
+PROPS: hero_house_3.glb -> 1 template(s), tris=4278
+PROPS: hero_house_4.glb -> 1 template(s), tris=4503
+PROPS: hero_house_5.glb -> 1 template(s), tris=4690
+PROPS: hero_house_sweet.glb -> 1 template(s), tris=3700
+PROPS: hero_house_small.glb -> 1 template(s), tris=2012
+PROPS: apple_tree.glb -> 1 template(s), tris=2532
+PROPS: orange_tree.glb -> 1 template(s), tris=508
+PROPS: lemon_tree.glb -> 1 template(s), tris=14275
+PROPS: papaya_tree.glb -> 1 template(s), tris=7975
+PROPS: hero_flowers_pack.glb -> 1 template(s), tris=7200
+PROPS: hero_flowers_pack2.glb -> 1 template(s), tris=216
+PROPS: hero_street_lamp.glb -> 1 template(s), tris=852
+PROPS: hero_traffic_light.glb -> 1 template(s), tris=4128
+PROPS: hero_fire_hydrant.glb -> 1 template(s), tris=13812
+PROPS: palm_tree_v090.glb -> 1 template(s), tris=571
+PROPS: tropical_palm_tree.glb -> 1 template(s), tris=3460
+PROPS: willow_tree.glb -> 1 template(s), tris=6258
+PROPS: banana_plant.glb -> 1 template(s), tris=4342
+PROPS: pine_tree_v090.glb -> 1 template(s), tris=2173
+PROPS: cherry_blossom_tree.glb -> 1 template(s), tris=7920
+PROPS: city street frontage + lamps placed
+PROPS: city blocks houses=2447 glb_houses=594 street_trees=862
+PROPS: pines=400 palms=93
+PROPS: stylized_bush.glb instances=150
+PROPS: jungle_tree.glb instances=50
+PROPS: banana_tree_low_poly.glb instances=70
+PROPS: bamboo_bush.glb instances=320
+PROPS: fern_grass_02.glb instances=400
+PROPS: oak_tree.glb instances=260
+PROPS: birch_tree.glb instances=60
+PROPS: maple_tree.glb instances=12
+PROPS: palm_trees.glb instances=4
+PROPS: cluster palm_trees.glb instances=12
+PROPS: bush_simple.glb instances=750
+PROPS: bush_buxus.glb instances=250
+PROPS: cluster jungle_tree.glb instances=16
+PROPS: cluster banana_tree_low_poly.glb instances=25
+PROPS: cluster bamboo_bush.glb instances=45
+PROPS: cluster oak_tree.glb instances=28
+PROPS: cluster fern_grass_02.glb instances=100
+PROPS: cluster mango_tree.glb instances=12
+PROPS: cluster coconut_tree.glb instances=8
+PROPS: cluster jungle_tree.glb instances=4
+PROPS: cluster banana_tree_low_poly.glb instances=6
+PROPS: cluster bamboo_bush.glb instances=55
+PROPS: cluster fern_grass_02.glb instances=55
+PROPS: cluster oak_tree.glb instances=55
+PROPS: cluster mango_tree.glb instances=10
+PROPS: cluster bush_simple.glb instances=110
+PROPS: cluster coconut_tree.glb instances=8
+PROPS: cluster bush_buxus.glb instances=40
+PROPS: cluster fern_grass_02.glb instances=30
+PROPS: cluster bush_simple.glb instances=50
+PROPS: cluster bamboo_bush.glb instances=15
+PROPS: jungle village houses=8 path segments=4
+PROPS: cluster oak_tree.glb instances=6
+PROPS: cluster maple_tree.glb instances=2
+PROPS: cluster birch_tree.glb instances=3
+PROPS: cluster sakura_tree.glb instances=3
+PROPS: pine_tree.glb instances=350
+PROPS: pine_small.glb instances=150
+PROPS: cypress_tree.glb instances=50
+PROPS: rocks_lowpoly.glb instances=6
+PROPS: cluster pine_tree.glb instances=80
+PROPS: cluster pine_small.glb instances=40
+PROPS: cluster cypress_tree.glb instances=20
+PROPS: cluster pine_tree.glb instances=60
+PROPS: cluster pine_small.glb instances=20
+PROPS: cluster cypress_tree.glb instances=10
+PROPS: cluster rocks_lowpoly.glb instances=40
+PROPS: oak_tree.glb instances=90
+PROPS: birch_tree.glb instances=50
+PROPS: cypress_tree.glb instances=30
+PROPS: sakura_tree.glb instances=10
+PROPS: houses_free.glb instances=40
+PROPS: house_pack_8.glb instances=20
+PROPS: city_buildings.glb instances=15
+PROPS: city street GLB trees oak=144 cypress=88 palm=78
+PROPS: oak_tree.glb instances=90
+PROPS: birch_tree.glb instances=20
+PROPS: maple_tree.glb instances=6
+PROPS: tree_unknown.glb instances=20
+PROPS: oak_tree.glb instances=30
+PROPS: house_single.glb instances=35
+PROPS: cluster house_single.glb instances=24
+PROPS: cluster houses_free.glb instances=10
+PROPS: cluster house_single.glb instances=8
+PROPS: cluster houses_free.glb instances=4
+PROPS: cluster mango_tree.glb instances=16
+PROPS: cluster oak_tree.glb instances=12
+PROPS: cluster birch_tree.glb instances=6
+PROPS: cluster banana_tree_low_poly.glb instances=4
+PROPS: cluster coconut_tree.glb instances=6
+PROPS: grass_pack_9_vars.glb instances=1800
+PROPS: grass_pack_4pcs.glb instances=1000
+PROPS: grass_patches.glb instances=40
+PROPS: flowers_daisies.glb instances=500
+PROPS: flowers_bunch.glb instances=60
+PROPS: flower_single.glb instances=60
+PROPS: rocks_lowpoly.glb instances=13
+PROPS: bush_simple.glb instances=4
+PROPS: rocks_lowpoly.glb instances=80
+PROPS: bush_simple.glb instances=37
+PROPS: cluster rocks_lowpoly.glb instances=8
+PROPS: cluster bush_simple.glb instances=8
+PROPS: cluster rocks_lowpoly.glb instances=8
+PROPS: cluster bush_simple.glb instances=8
+PROPS: cluster rocks_lowpoly.glb instances=8
+PROPS: cluster bush_simple.glb instances=8
+PROPS: cluster rocks_lowpoly.glb instances=8
+PROPS: cluster bush_simple.glb instances=8
+PROPS: cluster rocks_lowpoly.glb instances=8
+PROPS: cluster bush_simple.glb instances=8
+PROPS: cluster rocks_lowpoly.glb instances=10
+PROPS: cluster bush_simple.glb instances=10
+PROPS: street_lights instances=126
+PROPS: canopy layer instances=14454 tris=86724
+PROPS: medieval_house.glb instances=8
+PROPS: farmhouse.glb instances=6
+PROPS: log_cabin.glb instances=3
+PROPS: barn.glb instances=6
+PROPS: cluster medieval_house.glb instances=6
+PROPS: cluster farmhouse.glb instances=6
+PROPS: cluster log_cabin.glb instances=3
+PROPS: cluster barn.glb instances=5
+PROPS: cluster flowers_daisies.glb instances=500
+PROPS: cluster stylized_flowers_dandelions.glb instances=80
+PROPS: cluster flowers_bunch.glb instances=40
+PROPS: cluster stylized_grass_tuft.glb instances=800
+PROPS: cluster grass_pack_15.glb instances=150
+PROPS: cluster grass_pack_9_vars.glb instances=1000
+PROPS: cluster flowers_daisies.glb instances=300
+PROPS: cluster stylized_flowers_dandelions.glb instances=40
+PROPS: cluster stylized_grass_tuft.glb instances=400
+PROPS: cluster grass_pack_9_vars.glb instances=500
+PROPS: cluster flowers_daisies.glb instances=300
+PROPS: cluster stylized_flowers_dandelions.glb instances=40
+PROPS: cluster stylized_grass_tuft.glb instances=400
+PROPS: cluster grass_pack_9_vars.glb instances=300
+PROPS: cluster flowers_daisies.glb instances=200
+PROPS: cluster stylized_grass_tuft.glb instances=300
+PROPS: cluster grass_pack_9_vars.glb instances=400
+PROPS: cluster oak_tree.glb instances=8
+PROPS: v060 meadow clusters placed
+PROPS: coconut_tree.glb instances=10
+PROPS: coconut_tree.glb instances=3
+PROPS: cluster coconut_tree.glb instances=12
+PROPS: cluster coconut_tree.glb instances=8
+PROPS: cluster coconut_tree.glb instances=8
+PROPS: mango_tree.glb instances=25
+PROPS: mango_tree.glb instances=15
+PROPS: mango_tree.glb instances=10
+PROPS: cluster big_old_tree.glb instances=1
+PROPS: cluster big_old_tree.glb instances=1
+PROPS: stylized_grass_tuft.glb instances=1000
+PROPS: grass_pack_15.glb instances=350
+PROPS: stylized_flowers_dandelions.glb instances=200
+PROPS: mixed stone_pack.glb instances=12 templates_used=16
+PROPS: mixed stone_pack.glb instances=12 templates_used=16
+PROPS: v060 placed
+PROPS: apple_tree.glb instances=25
+PROPS: orange_tree.glb instances=40
+PROPS: apple_tree.glb instances=20
+PROPS: orange_tree.glb instances=25
+PROPS: apple_tree.glb instances=10
+PROPS: orange_tree.glb instances=15
+PROPS: cluster papaya_tree.glb instances=6
+PROPS: cluster papaya_tree.glb instances=4
+PROPS: cluster papaya_tree.glb instances=4
+PROPS: cluster hero_flowers_pack2.glb instances=400
+PROPS: cluster hero_flowers_pack2.glb instances=200
+PROPS: hero_flowers_pack2.glb instances=300
+PROPS: v070 hero placed
+PROPS: cluster banana_plant.glb instances=25
+PROPS: cluster banana_plant.glb instances=15
+PROPS: banana_plant.glb instances=40
+PROPS: cluster tropical_palm_tree.glb instances=12
+PROPS: tropical_palm_tree.glb instances=8
+PROPS: cluster willow_tree.glb instances=4
+PROPS: cluster willow_tree.glb instances=4
+PROPS: cluster willow_tree.glb instances=4
+PROPS: cluster willow_tree.glb instances=4
+PROPS: cluster willow_tree.glb instances=4
+PROPS: cluster willow_tree.glb instances=6
+PROPS: palm_tree_v090.glb instances=26
+PROPS: palm_tree_v090.glb instances=5
+PROPS: cluster palm_tree_v090.glb instances=12
+PROPS: pine_tree_v090.glb instances=150
+PROPS: cluster pine_tree_v090.glb instances=40
+PROPS: pine_tree_v090.glb instances=20
+PROPS: cluster banana_plant.glb instances=8
+PROPS: cluster banana_plant.glb instances=6
+PROPS: v090 trees placed
+PROPS: v090 dirt roads placed
+PROPS: roof pyramids=44
+VERIFY_V090: tree palm_tree_v090.glb instances=121
+VERIFY_V090: tree tropical_palm_tree.glb instances=20
+VERIFY_V090: tree willow_tree.glb instances=26
+VERIFY_V090: tree banana_plant.glb instances=94
+VERIFY_V090: tree pine_tree_v090.glb instances=210
+VERIFY_V090: tree cherry_blossom_tree.glb instances=6
+VERIFY_V090: path buckets=10 path quads=1042
+VERIFY_V090: props total instances=33211 tris=15225002 nodes=1260
+VERIFY_V090: veg chunk (2, 5) tris=21660
+VERIFY_V090: meadow grass verts dry=17910 dark=18492 mid=28578 total_coloured=64980
+VERIFY_V090: veg chunk (1, 2) tris=19860
+VERIFY_V090: veg chunk (4, 5) tris=17338
+VERIFY_V090: DONE
+ERROR: Pages in use exist at exit in PagedAllocator: N20RasterizerSceneDummy21GeometryInstanceDummyE
+   at: ~PagedAllocator (./core/templates/paged_allocator.h:170)
+WARNING: Leaked instance dependency: Bug - did not call instance_notify_deleted when freeing.
+   at: ~Dependency (servers/rendering/storage/utilities.cpp:56)
+WARNING: Leaked instance dependency: Bug - did not call instance_notify_deleted when freeing.
+   at: ~Dependency (servers/rendering/storage/utilities.cpp:56)
+WARNING: Leaked instance dependency: Bug - did not call instance_notify_deleted when freeing.
+   at: ~Dependency (servers/rendering/storage/utilities.cpp:56)
+WARNING: 9 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)
+ERROR: 3 RID allocations of type 'N13RendererDummy15MaterialStorage13DummyMaterialE' were leaked at exit.
+ERROR: 1 RID allocations of type 'N13RendererDummy15MaterialStorage11DummyShaderE' were leaked at exit.
+ERROR: 3 RID allocations of type 'N13RendererDummy9DummyMeshE' were leaked at exit.
+ERROR: 3 RID allocations of type 'N17RendererSceneCull8InstanceE' were leaked at exit.

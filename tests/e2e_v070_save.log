@@ -1,0 +1,4 @@
+W3-SAVE: roundtrip quality=3 booster=true res=0.75 dyn=false PASS
+W3-SAVE: save_game preserves settings quality=3 res=0.75 dyn=false PASS
+W3-SAVE: save_game new params quality=3 res=0.6 dyn=true booster=true PASS
+W3-SAVE: DONE fails=0 PASS

@@ -1,0 +1,24 @@
+FIXES: started (Porsche interior + banner)
+FIXES: world built in  190 s
+FIXES: PASS  entered Porsche by id
+FIXES: PASS  car manager driving
+FIXES: porsche window_nodes= 1  cam_interior= (-0.42, 1.1, -0.2)
+FIXES: PASS  glass nodes collected (>=1)
+FIXES: PASS  interior camera current
+FIXES: PASS  glass hidden in interior view
+FIXES: driving top_speed= 41.2
+FIXES: PASS  car reached > 40 km/h while driving   top=41.2
+FIXES: shot  v100_final_porsche_interior_fixed  err= 0  size= (1920, 1080)
+FIXES: PASS  shot saved v100_final_porsche_interior_fixed
+FIXES: interior windshield-band mean RGB sum= 2.01
+FIXES: PASS  windshield band not black (mean > 0.08)   mean=2.01
+FIXES: PASS  glass restored in chase view
+FIXES: shot  v100_final_porsche_chase_fixed  err= 0  size= (1920, 1080)
+FIXES: PASS  shot saved v100_final_porsche_chase_fixed
+FIXES: banner pos= (280.0, 488.0)  size= (720.0, 34.0)  font= 20
+FIXES: PASS  banner font is 20
+FIXES: PASS  banner y is 488 (only clear slot: GET IN label at 525)
+FIXES: PASS  banner width is 720
+FIXES: shot  v100_final_banner_fixed  err= 0  size= (1920, 1080)
+FIXES: PASS  shot saved v100_final_banner_fixed
+FIXES: SUMMARY pass= 14  fail= 0   PASS

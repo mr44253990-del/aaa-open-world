@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://aaa_test_cars_world"]
+
+[ext_resource type="Script" path="res://tests/test_cars_world.gd" id="1"]
+
+[node name="TestCarsWorld" type="Node"]
+script = ExtResource("1")

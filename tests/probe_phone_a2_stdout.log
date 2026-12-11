@@ -1,0 +1,135 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.5 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 20.1.2, 256 bits)
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+ERROR: Condition "status < 0" is true. Returning: ERR_CANT_OPEN
+   at: init_output_device (drivers/alsa/audio_driver_alsa.cpp:97)
+WARNING: All audio drivers failed, falling back to the dummy driver.
+     at: initialize (servers/audio/audio_server.cpp:258)
+
+PHONE-A: probe started (window=(1605.0, 720.0))
+PHONE-A: LOADTIME load material.tres ms=1 (60 bytes)
+PHONE-A: LOADTIME load terrain3d_00_00.res ms=71 (1.8 MB binary)
+WARNING: Terrain3DTextureAsset#2878:set_albedo_texture:79: Texture 'grass' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/probe_phone_a.gd:68)
+WARNING: Terrain3DTextureAsset#2878:set_normal_texture:100: Texture 'grass_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/probe_phone_a.gd:68)
+WARNING: Terrain3DTextureAsset#3389:set_albedo_texture:79: Texture 'dirt' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/probe_phone_a.gd:68)
+WARNING: Terrain3DTextureAsset#3389:set_normal_texture:100: Texture 'dirt_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/probe_phone_a.gd:68)
+WARNING: Terrain3DTextureAsset#3853:set_albedo_texture:79: Texture 'sand' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/probe_phone_a.gd:68)
+WARNING: Terrain3DTextureAsset#3853:set_normal_texture:100: Texture 'sand_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/probe_phone_a.gd:68)
+WARNING: Terrain3DTextureAsset#4415:set_albedo_texture:79: Texture 'rock' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/probe_phone_a.gd:68)
+WARNING: Terrain3DTextureAsset#4415:set_normal_texture:100: Texture 'rock_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/probe_phone_a.gd:68)
+WARNING: Terrain3DTextureAsset#4928:set_albedo_texture:79: Texture 'snow' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/probe_phone_a.gd:68)
+WARNING: Terrain3DTextureAsset#4928:set_normal_texture:100: Texture 'snow_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/probe_phone_a.gd:68)
+WARNING: Terrain3DTextureAsset#5441:set_albedo_texture:79: Texture 'asphalt' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/probe_phone_a.gd:68)
+WARNING: Terrain3DTextureAsset#5441:set_normal_texture:100: Texture 'asphalt_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/probe_phone_a.gd:68)
+WARNING: Terrain3DTextureAsset#5954:set_albedo_texture:79: Texture 'jungle' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/probe_phone_a.gd:68)
+WARNING: Terrain3DTextureAsset#5954:set_normal_texture:100: Texture 'jungle_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/probe_phone_a.gd:68)
+WARNING: Terrain3DTextureAsset#6467:set_albedo_texture:79: Texture 'drygrass' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/probe_phone_a.gd:68)
+WARNING: Terrain3DTextureAsset#6467:set_normal_texture:100: Texture 'drygrass_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/probe_phone_a.gd:68)
+PHONE-A: LOADTIME load assets.tres ms=305 (106664457 bytes ASCII)
+PHONE-A: [PASS] assets.tres loads ms=305
+PHONE-A: [PASS] material.tres loads ms=1
+PHONE-A: [PASS] region .res loads ms=71
+PHONE-A: RATIO assets/material=305.0
+SOUND: ready tracks=["click", "footsteps_grass", "footsteps_road", "music", "mission_complete"] missing=["birds", "wind", "river", "city", "crickets", "forest", "waves_calm", "waves_rough", "drone"] music_muted=false
+WARNING: Depth of field blur is only available when using the Forward+ or Mobile renderer.
+     at: camera_attributes_set_dof_blur (servers/rendering/storage/camera_attributes_storage.cpp:74)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://scripts/cinematic.gd:58)
+         [1] _ready (res://scripts/main.gd:42)
+         [2] _ready (res://tests/probe_phone_a.gd:81)
+LOADTIME: Main._ready systems built ms=81
+ERROR: Another resource is loaded from path 'res://terrain/map_topdown.png' (possible cyclic resource inclusion).
+   at: set_path (core/io/resource.cpp:104)
+   GDScript backtrace (most recent call first):
+       [0] _build (res://scripts/hud.gd:429)
+       [1] bind (res://scripts/hud.gd:167)
+       [2] _ready (res://scripts/main.gd:48)
+       [3] _ready (res://tests/probe_phone_a.gd:81)
+HOME: panel=menu
+LOADTIME: Main._ready done ms=260
+PHONE-A: LOADTIME load main.tscn ms=174 instantiate+2frames ms=1489
+PHONE-A: [PASS] home visible 
+PHONE-A: [PASS] world not built yet 
+PHONE-A: [PASS] HUD process_mode ALWAYS mode=3 (3=ALWAYS, 0=INHERIT)
+PHONE-A: [PASS] Main process_mode INHERIT (world stays pausable) mode=0
+PHONE-A: [PASS] World process_mode INHERIT mode=0
+HOME: panel=settings
+PHONE-A: [PASS] settings card has X button 
+PHONE-A: [PASS] settings card visible 
+HOME: panel=menu
+PHONE-A: [PASS] settings X closes to menu 
+HOME: panel=settings
+FULLSCREEN_MAP: minimap hooked (/root/ProbePhoneA/Main/HUD/@VBoxContainer@234/@Control@236/MinimapRect)
+PHONE-A: [PASS] pause panel has X button 
+PHONE-A: [PASS] home slider min 0.7 min=0.7
+PHONE-A: [PASS] pause slider min 0.7 min=0.7
+PHONE-A: [PASS] save clamp floor 0.7 RES_FLOOR=0.7
+PHONE-A: [PASS] booster floor 0.75 BOOSTER_MIN_SCALE=0.75
+PHONE-A: [PASS] Low preset scale 0.75 LOW_PRESET_SCALE=0.75
+PHONE-A: [PASS] home res_scale default clamp res_scale=0.7
+HOME: panel=menu
+PHONE-A: shot res://screenshots/phone_a_home.png err=0 size=(2408, 1080)
+HOME: panel=settings
+PHONE-A: shot res://screenshots/phone_a_settings.png err=0 size=(2408, 1080)
+PHONE-A: DONE passes=18 fails=0
+WARNING: 12 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)
+ERROR: 6 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)

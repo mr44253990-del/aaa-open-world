@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://diag_u3_terrain_x"]
+
+[ext_resource type="Script" path="res://tests/diag_u3_terrain.gd" id="1"]
+
+[node name="DiagU3Terrain" type="Node"]
+script = ExtResource("1")

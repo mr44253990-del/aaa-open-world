@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://aaa_shot_v080f"]
+
+[ext_resource type="Script" path="res://tests/shot_v080_fix.gd" id="1"]
+
+[node name="ShotV080Fix" type="Node"]
+script = ExtResource("1")

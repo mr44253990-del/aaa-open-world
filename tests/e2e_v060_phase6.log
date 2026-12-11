@@ -1,0 +1,81 @@
+RUN: v0.6.0 Phase 6 runner started
+RUN: shot saved  res://screenshots/home.png   (1920, 1080)
+RUN: home captured
+RUN: world built in  54 s
+RUN: terrain regions= 16  range= (-8.1875, 620.0)
+RUN: chunks loaded= 25  props templates= 67
+RUN: npcs= 10  missions active= Welcome to the City  herbs= 5
+RUN: [spawn] pos=(0.0, 13.50219, 1050.0) ground=11.7 feet_above_ground=1.8 zone=City fps=1 chunks=25
+RUN: shot saved  res://screenshots/city_spawn.png   (1920, 1080)
+RUN: [city_spawn] pos=(0.0, 11.64843, 1040.0) ground=11.6 feet_above_ground=-0.0 zone=City fps=1 chunks=25
+RUN: shot saved  res://screenshots/field_meadow.png   (1920, 1080)
+RUN: [field_meadow] pos=(-1800.0, 9.65734, 1800.0) ground=9.7 feet_above_ground=0.0 zone=City fps=1 chunks=25
+RUN: shot saved  res://screenshots/meadow_flowers.png   (1920, 1080)
+RUN: [meadow_flowers] pos=(-1790.0, 10.37562, 1790.0) ground=10.4 feet_above_ground=0.0 zone=City fps=1 chunks=25
+RUN: shot saved  res://screenshots/village.png   (1920, 1080)
+RUN: [village] pos=(2750.0, 20.43789, 950.0) ground=20.4 feet_above_ground=0.0 zone=Village fps=1 chunks=20
+RUN: shot saved  res://screenshots/jungle.png   (1920, 1080)
+RUN: [jungle] pos=(-2420.0, 29.70624, -1340.0) ground=28.9 feet_above_ground=0.8 zone=Jungle fps=1 chunks=20
+RUN: shot saved  res://screenshots/mountain.png   (1920, 1080)
+RUN: [mountain] pos=(500.159, 566.3514, -3398.87) ground=565.2 feet_above_ground=1.2 zone=Mountain fps=1 chunks=15
+RUN: shot saved  res://screenshots/mountain_alt.png   (1920, 1080)
+RUN: [mountain_alt] pos=(1500.0, 567.5334, -3000.0) ground=531.0 feet_above_ground=36.5 zone=Mountain fps=1 chunks=20
+RUN: shot saved  res://screenshots/mountain_vista.png   (1920, 1080)
+RUN: [mountain_vista] pos=(500.0, 543.5334, -3380.0) ground=492.0 feet_above_ground=51.5 zone=Mountain fps=1 chunks=15
+RUN: shot saved  res://screenshots/coast.png   (1920, 1080)
+RUN: [coast] pos=(-1800.0, 1.752109, 2800.0) ground=1.8 feet_above_ground=0.0 zone=Coast fps=1 chunks=20
+RUN: shot saved  res://screenshots/bridge.png   (1920, 1080)
+RUN: [bridge] pos=(-1650.0, 10.41445, 1240.0) ground=10.4 feet_above_ground=0.0 zone=City fps=1 chunks=25
+RUN: shot saved  res://screenshots/village_market.png   (1920, 1080)
+RUN: [village_market] pos=(2858.0, 19.61781, 1115.0) ground=19.6 feet_above_ground=0.0 zone=Village fps=1 chunks=20
+RUN: shot saved  res://screenshots/aerial_city.png   (1920, 1080)
+RUN: [aerial_city] pos=(0.0, 406.8, 1200.0) ground=12.0 feet_above_ground=394.8 zone=City fps=1 chunks=25
+RUN: shot saved  res://screenshots/topdown_map.png   (1920, 1080)
+RUN: [topdown_map] pos=(0.0, 3796.48, 0.0) ground=10.5 feet_above_ground=3786.0 zone=City fps=1 chunks=25
+RUN: shot saved  res://screenshots/topdown_city.png   (1920, 1080)
+RUN: [topdown_city] pos=(0.0, 1194.533, 1200.0) ground=12.0 feet_above_ground=1182.5 zone=City fps=1 chunks=25
+RUN: shot saved  res://screenshots/city_core.png   (1920, 1080)
+RUN: [city_core] pos=(300.0, 65.94739, 900.0) ground=11.4 feet_above_ground=54.5 zone=City fps=1 chunks=25
+RUN: shot saved  res://screenshots/jungle_slab.png   (1920, 1080)
+RUN: [jungle_slab] pos=(-2450.0, 20.95618, -1300.0) ground=1.4 feet_above_ground=19.5 zone=Jungle fps=2 chunks=20
+RUN: shot saved  res://screenshots/herbs.png   (1920, 1080)
+RUN: [herbs] pos=(-2394.0, 15.9, -1394.0) ground=15.9 feet_above_ground=0.0 zone=Jungle fps=1 chunks=20
+RUN: shot saved  res://screenshots/npc_dialogue.png   (1920, 1080)
+RUN: [npc_dialogue] pos=(10.0, 11.625, 1024.0) ground=11.6 feet_above_ground=-0.0 zone=City fps=1 chunks=25
+RUN: dialogue open= true  mission after talk: active= 1  title= Village Delivery
+RUN: E2E welcome  PASS  (active_idx= 1 )
+RUN: shot saved  res://screenshots/npc_village.png   (1920, 1080)
+RUN: [npc_village] pos=(2876.0, 18.04703, 1176.0) ground=18.0 feet_above_ground=0.0 zone=Village fps=2 chunks=20
+RUN: E2E delivery parcel= true  progress= 1
+RUN: shot saved  res://screenshots/mission_delivery.png   (1920, 1080)
+RUN: E2E delivery  PASS  (active_idx= 2 )
+RUN: E2E herbs collected= 5 /5
+RUN: shot saved  res://screenshots/mission_herbs.png   (1920, 1080)
+RUN: E2E herbs  PASS  (active_idx= 3 )
+RUN: shot saved  res://screenshots/mission_peak.png   (1920, 1080)
+RUN: E2E peak vista shot, mission= Mountain Peak  active_idx= 3  objective= (500.0, 0.0, -3400.0)  player= (500.0, 463.05, -3360.0) dist_xz=40
+RUN: E2E peak  PASS  (active_idx= 4 )
+RUN: shot saved  res://screenshots/mission_lighthouse.png   (1920, 1080)
+RUN: E2E lighthouse  PASS  (active_idx= 5 )
+RUN: shot saved  res://screenshots/mission_market.png   (1920, 1080)
+RUN: E2E market  PASS  (active_idx= 6  all_done= true )
+RUN: E2E all missions done= true
+RUN: density check chunk(4,5) High verts= 52158  Low verts= 18600
+RUN: after Low: density= 0.35  chunks= 9
+RUN: restored High: density= 1.0  chunks= 20
+RUN: Low+Booster: density= 0.35  chunks= 9  booster_scale= 1.0
+RUN: shot saved  res://screenshots/low_city_spawn.png   (1920, 1080)
+RUN: [low_city_spawn] pos=(0.0, 11.64843, 1040.0) ground=11.6 feet_above_ground=-0.0 zone=City fps=1 chunks=9
+RUN: Low shot  low_city_spawn  chunks= 9  draws= 482.0  prims= 1044850.0
+RUN: shot saved  res://screenshots/low_field_meadow.png   (1920, 1080)
+RUN: [low_field_meadow] pos=(-1800.0, 9.65734, 1800.0) ground=9.7 feet_above_ground=0.0 zone=City fps=1 chunks=9
+RUN: Low shot  low_field_meadow  chunks= 9  draws= 763.0  prims= 1830569.0
+RUN: shot saved  res://screenshots/low_jungle.png   (1920, 1080)
+RUN: [low_jungle] pos=(-2420.0, 28.90867, -1340.0) ground=28.9 feet_above_ground=0.0 zone=Jungle fps=1 chunks=9
+RUN: Low shot  low_jungle  chunks= 9  draws= 455.0  prims= 1353943.0
+RUN: restored High after Low shots: density= 1.0  chunks= 20
+RUN: shot saved  res://video/frames/f000.png   (1920, 1080)
+RUN: shot saved  res://video/frames/f001.png   (1920, 1080)
+RUN: walk frames= 2  distance walked, player at  (-0.000017, 12.03918, 1094.217)
+RUN: phase6 copies done
+RUN: DONE

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://aaa_probe_w3final"]
+
+[ext_resource type="Script" path="res://tests/final_probe_v070.gd" id="1"]
+
+[node name="ProbeFinalW3" type="Node"]
+script = ExtResource("1")

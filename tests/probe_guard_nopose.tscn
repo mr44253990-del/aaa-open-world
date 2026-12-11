@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://aaa_probe_gfix"]
+
+[ext_resource type="Script" path="res://tests/probe_guard_nopose.gd" id="1"]
+
+[node name="ProbeGuardFixed" type="Node"]
+script = ExtResource("1")

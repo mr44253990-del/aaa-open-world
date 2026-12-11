@@ -1,0 +1,140 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+GEN: starting terrain generation (4096x4096)...
+GEN: pass 1 heights...
+GEN: heights row 0/4096 (0s)
+GEN: heights row 512/4096 (25s)
+GEN: heights row 1024/4096 (42s)
+GEN: heights row 1536/4096 (57s)
+GEN: heights row 2048/4096 (66s)
+GEN: heights row 2560/4096 (80s)
+GEN: heights row 3072/4096 (97s)
+GEN: heights row 3584/4096 (114s)
+GEN: pass 1 done in 133s
+GEN: trail carve starting...
+GEN: blur bbox 2001x1201 done
+GEN: trail segment 0/8 (140s)
+GEN: trail segment 2/8 (142s)
+GEN: trail segment 4/8 (144s)
+GEN: trail segment 6/8 (145s)
+GEN: trail length=7533 m climb=557 m avg_grade=7.4%
+GEN: trail wp 0 (500.0, 0.0, -1450.0) blur=12 prof=13
+GEN: trail wp 1 (-600.0, 0.0, -1750.0) blur=35 prof=71
+GEN: trail wp 2 (600.0, 0.0, -2050.0) blur=148 prof=156
+GEN: trail wp 3 (-600.0, 0.0, -2325.0) blur=284 prof=255
+GEN: trail wp 4 (600.0, 0.0, -2600.0) blur=173 prof=360
+GEN: trail wp 5 (-500.0, 0.0, -2850.0) blur=553 prof=467
+GEN: trail wp 6 (200.0, 0.0, -3100.0) blur=574 prof=544
+GEN: trail wp 7 (0.0, 0.0, -3350.0) blur=568 prof=565
+GEN: trail wp 8 (500.0, 0.0, -3400.0) blur=522 prof=570
+GEN: trail cut mean=18.0 m max=180.2 fill mean=20.5 m max=206.2
+GEN: trail samples=754 file=tests/trail_waypoints.txt
+GEN: trail carve done in 146s
+GEN: pass 2 height image...
+GEN: pass 2 done in 149s
+GEN: pass 3 control image (packed FORMAT_RF)...
+GEN: control row 0/4096
+GEN: control row 1024/4096
+GEN: control row 2048/4096
+GEN: control row 3072/4096
+GEN: pass 3 done in 314s
+GEN: minimap...
+GEN: foam mask...
+GEN: importing into Terrain3D...
+WARNING: instance_reset_physics_interpolation() is deprecated.
+     at: _instance_reset_physics_interpolation_bind_compat_104269 (servers/rendering/rendering_server.compat.inc:62)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/generate_terrain.gd:203)
+ERROR: Terrain3D#8713:_grab_camera:155: Cannot find the active camera. Set it manually with Terrain3D.set_camera(). Stopping _physics_process()
+   at: push_error (core/variant/variant_utility.cpp:1023)
+Terrain3DRegion#7496:save:226: Writing region (-1, -1) to res://terrain/terrain3d-01-01.res
+Terrain3DRegion#2028:save:226: Writing region (-1, -2) to res://terrain/terrain3d-01-02.res
+Terrain3DRegion#2964:save:226: Writing region (-1, 0) to res://terrain/terrain3d-01_00.res
+Terrain3DRegion#8432:save:226: Writing region (-1, 1) to res://terrain/terrain3d-01_01.res
+Terrain3DRegion#8629:save:226: Writing region (-2, -1) to res://terrain/terrain3d-02-01.res
+Terrain3DRegion#3089:save:226: Writing region (-2, -2) to res://terrain/terrain3d-02-02.res
+Terrain3DRegion#4097:save:226: Writing region (-2, 0) to res://terrain/terrain3d-02_00.res
+Terrain3DRegion#9565:save:226: Writing region (-2, 1) to res://terrain/terrain3d-02_01.res
+Terrain3DRegion#6363:save:226: Writing region (0, -1) to res://terrain/terrain3d_00-01.res
+Terrain3DRegion#0895:save:226: Writing region (0, -2) to res://terrain/terrain3d_00-02.res
+Terrain3DRegion#1831:save:226: Writing region (0, 0) to res://terrain/terrain3d_00_00.res
+Terrain3DRegion#7299:save:226: Writing region (0, 1) to res://terrain/terrain3d_00_01.res
+Terrain3DRegion#5230:save:226: Writing region (1, -1) to res://terrain/terrain3d_01-01.res
+Terrain3DRegion#9762:save:226: Writing region (1, -2) to res://terrain/terrain3d_01-02.res
+Terrain3DRegion#0698:save:226: Writing region (1, 0) to res://terrain/terrain3d_01_00.res
+Terrain3DRegion#6166:save:226: Writing region (1, 1) to res://terrain/terrain3d_01_01.res
+GEN: import done, regions: 16 range: (-8.1875, 620.0)
+GEN: check city plaza = 12.0 expect 6.0..20.0 PASS
+GEN: check city = 11.7265625 expect 6.0..20.0 PASS
+GEN: check village = 14.0 expect 8.0..60.0 PASS
+GEN: check jungle = 24.265625 expect 10.0..120.0 PASS
+GEN: check mountain = 256.5 expect 250.0..650.0 PASS
+GEN: check sea south = -7.24609375 expect -12.0..1.0 PASS
+GEN: check coast sw = -6.99609375 expect -12.0..3.0 PASS
+GEN: check river = -3.611328125 expect -8.0..4.0 PASS
+GEN: trail grade FAIL at (554.2996, 0.0, -2038.575) grade=0.21808319091797
+GEN: trail grade FAIL at (564.001, 0.0, -2041.0) grade=0.24705505371094
+GEN: trail grade FAIL at (-367.8048, 0.0, -2271.789) grade=0.27879791259766
+GEN: trail grade FAIL at (-377.5521, 0.0, -2274.022) grade=0.32861175537109
+GEN: trail grade FAIL at (-387.2994, 0.0, -2276.256) grade=0.38469848632812
+GEN: trail grade FAIL at (-397.0468, 0.0, -2278.49) grade=0.43681030273437
+GEN: trail grade FAIL at (-406.7941, 0.0, -2280.724) grade=0.45674133300781
+GEN: trail grade FAIL at (-416.5414, 0.0, -2282.958) grade=0.47720642089844
+GEN: trail grade FAIL at (-426.2887, 0.0, -2285.191) grade=0.47715454101562
+GEN: trail grade FAIL at (-436.0361, 0.0, -2287.425) grade=0.46399078369141
+GEN: trail grade FAIL at (-445.7834, 0.0, -2289.659) grade=0.44274749755859
+GEN: trail grade FAIL at (-455.5307, 0.0, -2291.892) grade=0.37097930908203
+GEN: trail grade FAIL at (-465.278, 0.0, -2294.126) grade=0.29496154785156
+GEN: trail grade FAIL at (-475.0253, 0.0, -2296.36) grade=0.20088653564453
+GEN: trail grade FAIL at (-514.0146, 0.0, -2305.295) grade=0.30985412597656
+GEN: trail grade FAIL at (-523.762, 0.0, -2307.529) grade=0.47215423583984
+GEN: trail grade FAIL at (-533.5093, 0.0, -2309.762) grade=0.61754150390625
+GEN: trail grade FAIL at (-543.2566, 0.0, -2311.996) grade=1.32707824707031
+GEN: trail grade FAIL at (-553.0039, 0.0, -2314.23) grade=1.95653686523438
+GEN: trail grade FAIL at (-562.7512, 0.0, -2316.464) grade=1.61255493164062
+GEN: trail grade FAIL at (-572.4985, 0.0, -2318.698) grade=0.77399291992188
+GEN: trail grade FAIL at (278.9998, 0.0, -2526.438) grade=0.21107177734375
+GEN: trail grade FAIL at (288.7471, 0.0, -2528.671) grade=0.27030639648437
+GEN: trail grade FAIL at (298.4945, 0.0, -2530.905) grade=0.32067565917969
+GEN: trail grade FAIL at (308.2418, 0.0, -2533.139) grade=0.36002197265625
+GEN: trail grade FAIL at (317.9891, 0.0, -2535.373) grade=0.38328552246094
+GEN: trail grade FAIL at (327.7365, 0.0, -2537.606) grade=0.40630187988281
+GEN: trail grade FAIL at (337.4838, 0.0, -2539.84) grade=0.3862060546875
+GEN: trail grade FAIL at (347.2311, 0.0, -2542.074) grade=0.38622436523437
+GEN: trail grade FAIL at (356.9784, 0.0, -2544.308) grade=0.35444030761719
+GEN: trail grade FAIL at (366.7257, 0.0, -2546.541) grade=0.3177001953125
+GEN: trail grade FAIL at (376.4731, 0.0, -2548.775) grade=0.23213500976563
+GEN: trail grade FAIL at (425.2097, 0.0, -2559.944) grade=0.21394958496094
+GEN: trail grade FAIL at (434.957, 0.0, -2562.178) grade=0.25466613769531
+GEN: trail grade FAIL at (444.7043, 0.0, -2564.411) grade=0.3105224609375
+GEN: trail grade FAIL at (454.4517, 0.0, -2566.645) grade=0.3152587890625
+GEN: trail grade FAIL at (464.199, 0.0, -2568.879) grade=0.30968627929687
+GEN: trail grade FAIL at (473.9463, 0.0, -2571.113) grade=0.26998901367188
+GEN: trail grade FAIL at (483.6937, 0.0, -2573.346) grade=0.21405944824219
+GEN: trail grade FAIL at (542.1776, 0.0, -2586.749) grade=0.25812072753906
+GEN: trail grade FAIL at (551.9249, 0.0, -2588.983) grade=0.41566772460938
+GEN: trail grade FAIL at (561.6722, 0.0, -2591.217) grade=0.34500122070312
+GEN: trail grade FAIL at (-444.0537, 0.0, -2837.285) grade=0.20499877929687
+GEN: trail grade FAIL at (-453.805, 0.0, -2839.501) grade=0.43453063964844
+GEN: trail grade FAIL at (-463.5563, 0.0, -2841.717) grade=0.48932800292969
+GEN: trail grade FAIL at (-473.3076, 0.0, -2843.934) grade=0.21279296875
+GEN: trail grade FAIL at (58.1018, 0.0, -3049.322) grade=0.23543090820313
+GEN: trail grade FAIL at (67.51923, 0.0, -3052.686) grade=0.28666381835937
+GEN: trail grade FAIL at (76.93665, 0.0, -3056.049) grade=0.31951293945312
+GEN: trail grade FAIL at (86.35406, 0.0, -3059.412) grade=0.36952514648438
+GEN: trail grade FAIL at (95.77149, 0.0, -3062.776) grade=0.39923706054688
+GEN: trail grade FAIL at (105.1889, 0.0, -3066.139) grade=0.3549560546875
+GEN: trail grade FAIL at (114.6063, 0.0, -3069.502) grade=0.3543701171875
+GEN: trail grade FAIL at (124.0238, 0.0, -3072.866) grade=0.2637939453125
+GEN: trail grade FAIL at (171.1109, 0.0, -3089.682) grade=0.43779907226562
+GEN: trail grade FAIL at (180.5283, 0.0, -3093.046) grade=0.64771728515625
+GEN: trail grade FAIL at (62.98957, 0.0, -3271.263) grade=0.25617065429688
+GEN: trail grade FAIL at (56.74262, 0.0, -3279.072) grade=0.27818603515625
+GEN: trail grade FAIL at (50.49567, 0.0, -3286.88) grade=0.28416748046875
+GEN: trail grade FAIL at (44.24872, 0.0, -3294.689) grade=0.20617065429688
+GEN: viewpoint pad NOT flat at (-600.0, 0.0, -2325.0) relief=25.5
+GEN: viewpoint pad NOT flat at (-500.0, 0.0, -2850.0) relief=4.5
+GEN: trail worst_grade=195.653686523438% summit=570.0 trailhead=12.765625 cut_max=180.160626064237 fill_max=206.233247035706 FAIL
+GEN: assets.tres + material.tres saved (8 textures + normal maps)
+GEN: total time 336s  OVERALL: FAIL — CHECK HEIGHTS
+GEN_EXIT=0

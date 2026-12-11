@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://aaa_gen_minimap"]
+
+[ext_resource type="Script" path="res://tests/generate_minimap.gd" id="1"]
+
+[node name="GenMinimap" type="Node"]
+script = ExtResource("1")

@@ -1,0 +1,26 @@
+U3-PERF: probe started (Low build, then Med compare, then walk)
+U3-PERF: world built in  210 s
+U3-PERF: TEX Low bound_albedo_edge= 128  bytes High= 19922944  Med= 4980736  Low= 720896
+U3-PERF:  PASS   Low binds 128px terrain albedo   edge=128
+U3-PERF:  PASS   Low tex bytes < Med tex bytes
+U3-PERF:  PASS   Med tex bytes < High tex bytes
+U3-PERF: TEX reduction High->Low = x 28.0
+U3-PERF: SOUND boot loaded= 5  bytes= 727301  tracks= ["click", "footsteps_grass", "footsteps_road", "music", "mission_complete"]  (eager load was 15 tracks / 2563210 bytes)
+U3-PERF:  PASS   sound streams lazily (< 15 tracks at boot)
+U3-PERF: SAMPLE  LOW city-spawn  draws= 650  tris= 1376890  objects= 1268  texmem_rs= 1801718947  rss_kb= 3851480  chunks= 9  npc_vis= 10  npc_hid= 15  snd_tracks= 6  snd_bytes= 942470
+U3-PERF:  PASS   Low city zone is City   zone=City
+U3-PERF: SAMPLE  LOW jungle  draws= 442  tris= 1753030  objects= 1154  texmem_rs= 1801718947  rss_kb= 4269376  chunks= 9  npc_vis= 1  npc_hid= 24  snd_tracks= 7  snd_bytes= 1185960
+U3-PERF:  PASS   Low jungle zone is Jungle   zone=Jungle
+U3-PERF:  PASS   Med binds 256px terrain albedo   edge=256
+U3-PERF: SAMPLE  MED city-spawn  draws= 1612  tris= 4782150  objects= 2236  texmem_rs= 1819488771  rss_kb= 4546148  chunks= 9  npc_vis= 16  npc_hid= 15  snd_tracks= 6  snd_bytes= 942470
+U3-PERF: SAMPLE  MED jungle  draws= 1166  tris= 11081655  objects= 1798  texmem_rs= 1819488771  rss_kb= 4723104  chunks= 9  npc_vis= 1  npc_hid= 30  snd_tracks= 7  snd_bytes= 1185960
+U3-PERF: WALK totals chunks_loaded= 77  (+ 11  during walk)  chunks_unloaded= 71  (+ 14  during walk)  pred_loads= 10  behind_unloads= 14  npc_vis= 0  npc_hid= 25  leaks= []  peak_rss_kb= 4723980
+U3-PERF:  PASS   walk leaks == 0   []
+U3-PERF:  PASS   walk unloaded chunks (no growth)
+U3-PERF:  PASS   walk loaded chunks ahead
+U3-PERF:  PASS   walk hid some NPCs far away   vis=0 hid=25
+U3-PERF:  PASS   walk step checks pass   fails=0
+U3-PERF: SUMMARY Low city draws= 650  tris= 1376890  rss_kb= 3851480  | Med city draws= 1612  tris= 4782150  rss_kb= 4546148
+U3-PERF: SUMMARY Low jungle draws= 442  tris= 1753030  rss_kb= 4269376  | Med jungle draws= 1166  tris= 11081655  rss_kb= 4723104
+U3-PERF: SUMMARY peak_rss_kb= 4723980  ( 4613.0  MiB)
+U3-PERF: DONE fails= 0   PASS

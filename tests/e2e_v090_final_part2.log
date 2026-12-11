@@ -1,0 +1,150 @@
+F090: FINAL E2E started (v0.9.0 Update 4, Medium, full build, one run)
+F090: world built in  108 s
+F090: viewport= (1280.0, 720.0)  day_night= true  defs= 300  cars= 4
+F090: PASS  300 mission defs got=300
+F090: PASS  day/night node exists
+F090: PASS  4 cars spawned n=4
+F090: PASS  start hour is morning (10:00) hour=10.0023333333333
+F090: PART2 mode: probes + cars + bridge + shots (missions already PASS in part 1)
+F090: pedestrians (long) count= 14
+F090: pedestrians (long) moved  9 / 14  in 30 s wall
+F090: PASS  pedestrians walk (moved in 30 s wall) moved=9/14
+F090: PASS  beach people present (day) beach_count=7
+F090: PASS  beacon beam tamed to 8 m (was 40) beam_h=8.0
+F090: PASS  beacon label small (pixel_size 0.006) pixel=0.00600000005215
+F090: PASS  beacon label on screen (not cut off) scr=(640.0, 312.6171)
+F090: PASS  beauty effects node found
+F090: beauty explicit: beacon visible= false  beam alpha= 0.0
+F090: PASS  beauty mode hides beacon (beam alpha 0) visible=false alpha=0.0
+F090: FAIL  beacon returns after beauty ends (alpha 1) alpha=0.0
+F090: PASS  board panel is exactly 720x640 size=(720.0, 640.0)
+F090: board rect= [P: (200.0, 40.0), S: (720.0, 640.0)]  minimap rect= [P: (992.0, 65.0), S: (180.0, 180.0)]
+F090: PASS  board panel does NOT cover minimap board=[P: (200.0, 40.0), S: (720.0, 640.0)] minimap=[P: (992.0, 65.0), S: (180.0, 180.0)]
+F090: PASS  minimap on screen rect=[P: (992.0, 65.0), S: (180.0, 180.0)]
+F090: === car  roma  ===
+F090: shot  v090_final_roma_parked  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_roma_parked err=0 size=(1920, 1080)
+F090: PASS  roma enter active=true
+F090: PASS  roma engine_started pitch=0.76
+F090: PASS  roma drive_forward speed=42.6 m/s (153 km/h) dist=102.6 m
+F090: PASS  roma top_speed_near speed=42.6 top=55.0
+F090: PASS  roma wheel_spin spin_delta=291.2 rad dist=102.6
+F090: PASS  roma engine_pitch_rises idle=0.76 now=1.75
+F090: PASS  roma road_no_sink dy range -0.01..-0.01
+F090: shot  v090_final_roma_interior  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_roma_interior err=0 size=(1920, 1080)
+F090: PASS  roma steer_left dyaw=0.46 rad
+F090: PASS  roma steer_right dyaw=-0.25 rad
+F090: PASS  roma brake_to_zero speed=-0.01 m/s
+F090: PASS  roma reverse speed=-7.31 m/s gear=R
+F090: PASS  roma handbrake before=2.9 after=0.3
+F090: PASS  roma door_open angle=1.00
+F090: PASS  roma door_close angle=0.00
+F090: PASS  roma camera_chase mode=chase
+F090: PASS  roma camera_hood mode=hood
+F090: PASS  roma camera_interior mode=interior
+F090: PASS  roma camera_orbit mode=orbit
+F090: PASS  roma horn_on
+F090: PASS  roma horn_off
+F090: PASS  roma exit driving=false
+F090: === car  porsche  ===
+F090: shot  v090_final_porsche_parked  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_porsche_parked err=0 size=(1920, 1080)
+F090: PASS  porsche enter active=true
+F090: PASS  porsche engine_started pitch=0.86
+F090: PASS  porsche drive_forward speed=40.0 m/s (144 km/h) dist=96.2 m
+F090: PASS  porsche top_speed_near speed=40.0 top=52.0
+F090: PASS  porsche wheel_spin spin_delta=217.1 rad dist=96.2
+F090: PASS  porsche engine_pitch_rises idle=0.86 now=1.74
+F090: PASS  porsche road_no_sink dy range -0.01..-0.01
+F090: shot  v090_final_porsche_interior  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_porsche_interior err=0 size=(1920, 1080)
+F090: PASS  porsche steer_left dyaw=0.45 rad
+F090: PASS  porsche steer_right dyaw=-0.22 rad
+F090: PASS  porsche brake_to_zero speed=0.35 m/s
+F090: PASS  porsche reverse speed=-6.99 m/s gear=R
+F090: PASS  porsche handbrake before=2.6 after=0.4
+F090: PASS  porsche door_open angle=1.00
+F090: PASS  porsche door_close angle=0.00
+F090: PASS  porsche camera_chase mode=chase
+F090: PASS  porsche camera_hood mode=hood
+F090: PASS  porsche camera_interior mode=interior
+F090: PASS  porsche camera_orbit mode=orbit
+F090: PASS  porsche horn_on
+F090: PASS  porsche horn_off
+F090: PASS  porsche exit driving=false
+F090: === car  jeep  ===
+F090: shot  v090_final_jeep_parked  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_jeep_parked err=0 size=(1920, 1080)
+F090: PASS  jeep enter active=true
+F090: PASS  jeep engine_started pitch=0.94
+F090: PASS  jeep drive_forward speed=35.9 m/s (129 km/h) dist=105.5 m
+F090: PASS  jeep top_speed_near speed=35.9 top=36.0
+F090: PASS  jeep wheel_spin spin_delta=-209.8 rad dist=105.5
+F090: PASS  jeep engine_pitch_rises idle=0.94 now=2.00
+F090: PASS  jeep road_no_sink dy range -0.03..-0.02
+F090: shot  v090_final_jeep_interior  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_jeep_interior err=0 size=(1920, 1080)
+F090: PASS  jeep steer_left dyaw=0.79 rad
+F090: PASS  jeep steer_right dyaw=-0.50 rad
+F090: PASS  jeep brake_to_zero speed=-0.06 m/s
+F090: PASS  jeep reverse speed=-8.07 m/s gear=R
+F090: PASS  jeep handbrake before=5.0 after=0.6
+F090: PASS  jeep door_open angle=1.00
+F090: PASS  jeep door_close angle=0.00
+F090: PASS  jeep camera_chase mode=chase
+F090: PASS  jeep camera_hood mode=hood
+F090: PASS  jeep camera_interior mode=interior
+F090: PASS  jeep camera_orbit mode=orbit
+F090: PASS  jeep horn_on
+F090: PASS  jeep horn_off
+F090: PASS  jeep exit driving=false
+F090: elapsed after cars:  3448 s
+F090: === bridge (jeep) ===
+F090: PASS  jeep bridge_enter
+F090: bridge t=0.00s x=-1582.7 y=11.31 z=1200.00 yaw=-1.57 speed=3.1 dy=0.00
+F090: bridge t=1.00s x=-1596.1 y=11.16 z=1199.99 yaw=-1.57 speed=21.8 dy=0.00
+F090: bridge t=2.00s x=-1623.1 y=13.59 z=1200.00 yaw=-1.57 speed=31.4 dy=0.00
+F090: bridge t=3.00s x=-1655.5 y=16.89 z=1200.02 yaw=-1.57 speed=31.5 dy=0.39
+F090: bridge t=4.00s x=-1684.7 y=11.87 z=1200.04 yaw=-1.57 speed=28.7 dy=2.02
+F090: bridge t=5.00s x=-1706.1 y=6.94 z=1200.06 yaw=-1.57 speed=18.0 dy=0.13
+F090: shot  v090_final_bridge_drive  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_bridge_drive err=0 size=(1920, 1080)
+F090: bridge t=6.00s x=-1728.1 y=7.67 z=1200.07 yaw=-1.57 speed=20.0 dy=0.11
+F090: bridge t=7.00s x=-1746.3 y=11.27 z=1200.07 yaw=-1.57 speed=18.0 dy=0.06
+F090: bridge t=8.00s x=-1766.4 y=15.66 z=1200.09 yaw=-1.57 speed=22.2 dy=-0.01
+F090: bridge t=9.00s x=-1787.9 y=18.37 z=1200.10 yaw=-1.57 speed=20.3 dy=0.00
+F090: bridge t=10.00s x=-1806.6 y=12.04 z=1200.11 yaw=-1.57 speed=19.1 dy=0.00
+F090: bridge t=11.00s x=-1824.2 y=8.32 z=1200.12 yaw=-1.57 speed=20.0 dy=0.00
+F090: PASS  jeep bridge_crossed min_x=-1841.6 (west deck end -1770.9)
+F090: PASS  jeep bridge_on_deck dy vs deck profile -0.16..2.82
+F090: PASS  jeep bridge_never_in_river lowest y above riverbed 9.24 m
+F090: elapsed after bridge:  4074 s
+F090: shot  v090_final_town_beauty  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_town_beauty err=0 size=(1920, 1080)
+F090: shot  v090_final_meadow_beauty  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_meadow_beauty err=0 size=(1920, 1080)
+F090: shot  v090_final_peak_beauty  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_peak_beauty err=0 size=(1920, 1080)
+F090: shot  v090_final_jungle_beauty  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_jungle_beauty err=0 size=(1920, 1080)
+F090: shot  v090_final_water_closeup  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_water_closeup err=0 size=(1920, 1080)
+F090: beauty shots done, HUD restored
+F090: shot  v090_final_town  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_town err=0 size=(1920, 1080)
+F090: shot  v090_final_meadow  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_meadow err=0 size=(1920, 1080)
+F090: shot  v090_final_peak  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_peak err=0 size=(1920, 1080)
+F090: shot  v090_final_jungle  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_jungle err=0 size=(1920, 1080)
+F090: shot  v090_final_beach_day  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_beach_day err=0 size=(1920, 1080)
+F090: shot  v090_final_hud_beacon  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_hud_beacon err=0 size=(1920, 1080)
+F090: PASS  fullscreen map node found
+F090: shot  v090_final_map_fullscreen  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_map_fullscreen err=0 size=(1920, 1080)
+F090: SUMMARY pass=101 fail=1 gold=0 active_idx=0 wall=4593 s
+F090: DONE fails=  1

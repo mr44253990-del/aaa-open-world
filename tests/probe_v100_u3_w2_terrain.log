@@ -1,0 +1,106 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Resource file not found: res:// (expected type: unknown)
+   at: _load (core/io/resource_loader.cpp:325)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://tests/probe_u3_w2_terrain.gd:18)
+ERROR: Error loading resource: ''.
+   at: load (core/core_bind.cpp:82)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://tests/probe_u3_w2_terrain.gd:18)
+WARNING: instance_reset_physics_interpolation() is deprecated.
+     at: _instance_reset_physics_interpolation_bind_compat_104269 (servers/rendering/rendering_server.compat.inc:62)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/probe_u3_w2_terrain.gd:18)
+ERROR: Terrain3D#8129:_grab_camera:155: Cannot find the active camera. Set it manually with Terrain3D.set_camera(). Stopping _physics_process()
+   at: push_error (core/variant/variant_utility.cpp:1023)
+U3W2: regions=16 range=(-8.1875, 620.0)
+U3W2: jungle texture map (x -2700..-1900 L->R, z -1700 top .. -800 bottom, 25 m/char)
+U3W2: z=-1700 JdJssJgJJJJJJdJJgJJJJJdJJJdgJJJgJ
+U3W2: z=-1675 gJJssJgJJgJJddJJJgJJJJJJJJdJJJJJJ
+U3W2: z=-1650 JJJssJggJJJJJJJJJJJJJgdJJJJJJJggg
+U3W2: z=-1625 JJJssJJgJJJJgJJJJJdJJJJJJJJdJJdJJ
+U3W2: z=-1600 JJJssJJJJJJgJgdJJJJJJJJJJJJJgJJJd
+U3W2: z=-1575 JJJJssJJJJJJJgJJJJJJJJgJgJJJJJddd
+U3W2: z=-1550 JJJJssJJJJJJJJJJJJJJJJggJJJJJJddd
+U3W2: z=-1525 JJJJssJJJJgJJJJJJJJJJJJgggJJJJJgJ
+U3W2: z=-1500 JJJJJssJJgJgJgJJJJgJJJgJggJJJJJJJ
+U3W2: z=-1475 JJJJJssJgJJJJJJJJJJJdJJJggJJJJJJJ
+U3W2: z=-1450 JJJJJJssJJJdgJJJJJgJJJJJJJJJgJJJJ
+U3W2: z=-1425 ggJgJJssJgJJJJJJJJJJJgJJJJJJJJJJJ
+U3W2: z=-1400 gJJJJJssJJJggJJJJJJJJJJJJJJJJgJJg
+U3W2: z=-1375 JJJJJJsssJJgJJgJdJJJJJJJJJJJJgJJJ
+U3W2: z=-1350 JJJJJgJssJJJJJJgJJJJJJJJJJJJJggJg
+U3W2: z=-1325 JJJJJJgJssJJJJJJJJJJJJJJJJJgJJJJJ
+U3W2: z=-1300 gJJJJJJJssJJJJggJJJJJJgJJJJJJJJJJ
+U3W2: z=-1275 JJJJJdJJJssJdJJggJJJJgJJgJJgJJJJJ
+U3W2: z=-1250 JJJJJJJJJssJJJgggJJJJJJJJJJJgJJgJ
+U3W2: z=-1225 JJJJgJJggJssJJJJJgJJJdJJJJJJJgJJJ
+U3W2: z=-1200 gJgJJJJJJJJssJJJJJgJJJJJgJJJJJJJJ
+U3W2: z=-1175 dJJgJJJJJJJssJJJJJgJgdJJJJJJJJJJJ
+U3W2: z=-1150 JJJJJJJJggJJssJJJJJgddJgJJJJJgJJJ
+U3W2: z=-1125 JJgJJJJJJgJJJssJJgJJJJJJJJggJdJJJ
+U3W2: z=-1100 JJggJJJgJJJJJssJJgJJJJJJJJgJJJJJJ
+U3W2: z=-1075 JJJJJJJgJJJJJJssJJgJJJJJJJJJJJJJg
+U3W2: z=-1050 JJJJJJJJJJJJJgJssJJJJJJJJJJJJJJJJ
+U3W2: z=-1025 JJJJgJJdJgJJgJJssJJJJJJJJJJJJJgJg
+U3W2: z=-1000 JJJJJJJJJgJJJddJssJJggJJJgJJJgJJJ
+U3W2: z=-975 JJJJJgJggJJgJgJJJssJgJJJgJgJJggJJ
+U3W2: z=-950 JsssssssJJJJJgJJJJssJgJJJJgJgJJJg
+U3W2: z=-925 ssssssssssssssJJJJssJJJgJJJJJJJgJ
+U3W2: z=-900 ssssssssssssssssJJJssJJJJJgJJJgJJ
+U3W2: z=-875 ssssssssssssssssssJsssJgdddJgJJJJ
+U3W2: z=-850 sssssssssssssssssssssssJJJggJJJgJ
+U3W2: z=-825 ssssssssssssssssssssssssJJJJJJJJJ
+U3W2: z=-800 sssssssssssssssssssssssssJJJgJJJJ
+U3W2: meadow height map (x -2000..-1500, z 1600..2100, 25 m/char, H=height m)
+U3W2: z=1600  12  11  11  11  11  12  11  10  10  11  10  -0  -3  -3   6  11  12  12  12  12  12
+U3W2: z=1625  12  11  11  11  11  12  11  10  10  10  11   2  -3  -3   4  12  12  12  12  12  12
+U3W2: z=1650  12  12  11  11  11  11  10  10  10  10  10   4  -3  -3   2  13  13  13  12  12  12
+U3W2: z=1675  12  12  11  11  11  11  11  11  11  11  11   7  -3  -3  -0  12  13  13  12  12  12
+U3W2: z=1700  11  11  10  10  11  11  11  11  12  12  11  10  -2  -3  -3  10  14  13  13  12  12
+U3W2: z=1725  10  10   9  10  10  11  12  12  12  12  12  12   1  -3  -3   7  13  13  12  12  12
+U3W2: z=1750   9   9   9  10  11  11  12  12  12  12  12  12   5  -3  -3   3  13  12  12  12  12
+U3W2: z=1775   9   9   9   9  10  10  10  10  11  11  12  12   9  -3  -3  -1  11  12  12  12  12
+U3W2: z=1800   8   8   9   9   9   9   8   9  10  11  11  12  11  -1  -3  -3   8  12  12  11  11
+U3W2: z=1825   7   8   8   8   8   8   7   8   8  10  11  11  11   3  -3  -3   3  12  12  12  12
+U3W2: z=1850   6   7   7   7   7   6   6   7   8   9  10  10  10   7  -3  -3  -1  11  11  11  11
+U3W2: z=1875   6   6   6   6   6   6   6   6   7   8   9  10  10  10  -1  -3  -3   7  11  11  11
+U3W2: z=1900   6   6   6   5   6   6   5   5   6   7   8   9   9   9   3  -3  -3   2  10  10  11
+U3W2: z=1925   6   6   6   5   5   5   5   5   5   6   7   8   8   9   7  -3  -4  -2   9  10  10
+U3W2: z=1950   5   5   5   4   4   4   5   5   5   5   6   7   7   8   8  -0  -4  -4   5   9   9
+U3W2: z=1975   4   4   4   4   4   5   5   5   5   5   6   7   8   8   8   3  -4  -4  -0   8   8
+U3W2: z=2000   3   3   3   3   4   4   5   4   4   5   6   7   7   7   8   7  -2  -4  -3   5   8
+U3W2: z=2025   2   2   2   2   3   3   4   4   4   5   6   7   7   7   7   8   1  -4  -4   1   8
+U3W2: z=2050   1   1   0   1   2   3   3   3   3   4   5   6   6   7   7   8   5  -3  -4  -2   7
+U3W2: z=2075  -0  -1  -0   1   2   2   2   2   3   3   4   5   5   6   7   7   7  -1  -4  -4   3
+U3W2: z=2100  -1  -1  -1   0   1   2   2   2   2   2   3   4   4   5   6   6   6   3  -4  -4  -1
+U3W2: meadow max height 13.5 at (-1600.0, 1700.0)
+U3W2: meadow texture map (x -2000..-1500, z 1600..2100, 25 m/char)
+U3W2: z=1600 gggggggggggsssdgggggg
+U3W2: z=1625 gggggggggggsssdgggggg
+U3W2: z=1650 gggggggggggdsssgggggg
+U3W2: z=1675 gggggggggggdsssgggggg
+U3W2: z=1700 ggggggggggggsssdggggg
+U3W2: z=1725 ggggggDDggggsssRdgggg
+U3W2: z=1750 gggggDDDDgggdsssggggg
+U3W2: z=1775 gggggDDDggggdsssggggg
+U3W2: z=1800 gggggggggggggsssAAAAA
+U3W2: z=1825 gggggggggggggdssggggg
+U3W2: z=1850 gggggggggggggdssggggg
+U3W2: z=1875 ggggggggggggggssggggg
+U3W2: z=1900 ggggggggggggggdsssggg
+U3W2: z=1925 ggggggggggggggdsssggg
+U3W2: z=1950 gggggggggggggggsssggg
+U3W2: z=1975 gggggggggggggggdssggg
+U3W2: z=2000 ggggggggggggggggssggd
+U3W2: z=2025 ssssggggggggggggssdgg
+U3W2: z=2050 sssssgggggggggggdsggD
+U3W2: z=2075 ssssssssggggggggggggg
+U3W2: z=2100 ssssssssssggggggAAAAA
+U3W2: path (-2650.0, -1650.0) river_cx=-2611.0 dist=39.0 h=17.0 tex=jungle
+U3W2: path (-2500.0, -1450.0) river_cx=-2552.0 dist=52.0 h=18.0 tex=jungle
+U3W2: path (-2350.0, -1250.0) river_cx=-2451.0 dist=101.0 h=17.0 tex=grass
+U3W2: path (-2200.0, -1080.0) river_cx=-2341.0 dist=141.0 h=29.0 tex=jungle
+U3W2: path (-2050.0, -950.0) river_cx=-2245.0 dist=195.0 h=40.0 tex=grass
+U3W2: DONE

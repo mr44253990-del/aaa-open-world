@@ -1,0 +1,15 @@
+PROBE: assets.tres loaded: [Wrapped:0]
+PROBE: texture_count=8
+PROBE: slot 0 name=grass albedo=CompressedTexture2D 512x512 normal=CompressedTexture2D 512x512 uv_scale=0.25 roughness=0.94999998807907
+PROBE: slot 1 name=dirt albedo=CompressedTexture2D 512x512 normal=CompressedTexture2D 512x512 uv_scale=0.20000000298023 roughness=1.0
+PROBE: slot 2 name=sand albedo=CompressedTexture2D 512x512 normal=CompressedTexture2D 512x512 uv_scale=0.15000000596046 roughness=0.94999998807907
+PROBE: slot 3 name=rock albedo=CompressedTexture2D 512x512 normal=CompressedTexture2D 512x512 uv_scale=0.20000000298023 roughness=0.94999998807907
+PROBE: slot 4 name=snow albedo=CompressedTexture2D 512x512 normal=CompressedTexture2D 512x512 uv_scale=0.07999999821186 roughness=0.85000002384186
+PROBE: slot 5 name=asphalt albedo=CompressedTexture2D 512x512 normal=CompressedTexture2D 512x512 uv_scale=0.18000000715256 roughness=0.89999997615814
+PROBE: slot 6 name=jungle albedo=CompressedTexture2D 512x512 normal=CompressedTexture2D 512x512 uv_scale=0.11999999731779 roughness=0.94999998807907
+PROBE: slot 7 name=drygrass albedo=CompressedTexture2D 512x512 normal=CompressedTexture2D 512x512 uv_scale=0.11999999731779 roughness=0.94999998807907
+PROBE: names=["grass", "dirt", "sand", "rock", "snow", "asphalt", "jungle", "drygrass"]
+PROBE: texq level=0 stats={ "terrain": 16777216, "roads": 3145728, "total": 19922944, "edge": 512, "normals": 8, "slots": 8 } alb0=ImageTexture 512x512 nor0=ImageTexture
+PROBE: texq level=1 stats={ "terrain": 4194304, "roads": 786432, "total": 4980736, "edge": 256, "normals": 8, "slots": 8 } alb0=ImageTexture 256x256 nor0=ImageTexture
+PROBE: texq level=2 stats={ "terrain": 524288, "roads": 196608, "total": 720896, "edge": 128, "normals": 0, "slots": 8 } alb0=ImageTexture 128x128 nor0=null
+PROBE: RESULT ASSETS_OK

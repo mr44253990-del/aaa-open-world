@@ -1,0 +1,71 @@
+W3-FINAL: final probe started
+W3-FINAL: home settings shot taken (Ultra + 85%)
+W3-FINAL: world built in  284 s  named NPCs= 10  peds= 20
+W3-FINAL: High applied, peds= 20  eff_r= 2  chunks= 25
+W3-FINAL: nearest walker dist= 132.2  m
+W3-FINAL: moved to walker at  (8.0, 12.10156, 908.0)
+W3-FINAL: pedestrian shot taken
+W3-FINAL: pause settings shot taken
+W3-FINAL: booster ON dynamic ON start scale= 1.0
+W3-FINAL: booster ON dynamic ON after 11s booster_scale= 0.7  viewport_scale= 0.69999998807907  fps_smooth= 0   FAIL (scale did not fall)
+W3-FINAL: booster OFF scale= 1.0  shadows= true   PASS
+W3-FINAL: walker  0  moved  0.7  m speed= 1.43139219316267
+W3-FINAL: walker  1  moved  1.0  m speed= 1.87342386974082
+W3-FINAL: walker  2  moved  1.0  m speed= 1.95058139294157
+W3-FINAL: walker  3  moved  1.0  m speed= 1.85092256828377
+W3-FINAL: walker  4  moved  0.8  m speed= 1.53605737159536
+W3-FINAL: pedestrians moved>1m:  1 / 5  respawns= 32   FAIL
+W3-FINAL: [east step 0] pos=(100,1200) pc=(4, 5) ahead=(1, 0) nchunks=25 ahead_chunk=(7, 5) loaded=true behind_chunk=(1, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 1] pos=(200,1200) pc=(4, 5) ahead=(1, 0) nchunks=25 ahead_chunk=(7, 5) loaded=true behind_chunk=(1, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 2] pos=(300,1200) pc=(4, 5) ahead=(1, 0) nchunks=25 ahead_chunk=(7, 5) loaded=true behind_chunk=(1, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 3] pos=(400,1200) pc=(4, 5) ahead=(1, 0) nchunks=25 ahead_chunk=(7, 5) loaded=true behind_chunk=(1, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 4] pos=(500,1200) pc=(4, 5) ahead=(1, 0) nchunks=25 ahead_chunk=(7, 5) loaded=true behind_chunk=(1, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 5] pos=(600,1200) pc=(4, 5) ahead=(1, 0) nchunks=25 ahead_chunk=(7, 5) loaded=true behind_chunk=(1, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 6] pos=(700,1200) pc=(4, 5) ahead=(1, 0) nchunks=25 ahead_chunk=(7, 5) loaded=true behind_chunk=(1, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 7] pos=(800,1200) pc=(4, 5) ahead=(1, 0) nchunks=25 ahead_chunk=(7, 5) loaded=true behind_chunk=(1, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 8] pos=(900,1200) pc=(4, 5) ahead=(1, 0) nchunks=25 ahead_chunk=(7, 5) loaded=true behind_chunk=(1, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 9] pos=(1000,1200) pc=(5, 5) ahead=(1, 0) nchunks=20 ahead_chunk=(8, 5) loaded=true behind_chunk=(2, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 10] pos=(1100,1200) pc=(5, 5) ahead=(1, 0) nchunks=20 ahead_chunk=(8, 5) loaded=true behind_chunk=(2, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 11] pos=(1200,1200) pc=(5, 5) ahead=(1, 0) nchunks=20 ahead_chunk=(8, 5) loaded=true behind_chunk=(2, 5) unloaded=true leaks=[] PASS
+W3-FINAL: walk-ahead shot taken at pc= (5, 5)  ahead= (1, 0)  chunks= [(4, 3), (4, 4), (4, 5), (4, 6), (4, 7), (5, 3), (5, 4), (5, 5), (5, 6), (5, 7), (6, 3), (6, 4), (6, 5), (6, 6), (6, 7), (7, 3), (7, 4), (7, 5), (7, 6), (7, 7)]
+W3-FINAL: [east step 12] pos=(1300,1200) pc=(5, 5) ahead=(1, 0) nchunks=20 ahead_chunk=(8, 5) loaded=true behind_chunk=(2, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 13] pos=(1400,1200) pc=(5, 5) ahead=(1, 0) nchunks=20 ahead_chunk=(8, 5) loaded=true behind_chunk=(2, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 14] pos=(1500,1200) pc=(5, 5) ahead=(1, 0) nchunks=20 ahead_chunk=(8, 5) loaded=true behind_chunk=(2, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 15] pos=(1600,1200) pc=(5, 5) ahead=(1, 0) nchunks=20 ahead_chunk=(8, 5) loaded=true behind_chunk=(2, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 16] pos=(1700,1200) pc=(5, 5) ahead=(1, 0) nchunks=20 ahead_chunk=(8, 5) loaded=true behind_chunk=(2, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 17] pos=(1800,1200) pc=(5, 5) ahead=(1, 0) nchunks=20 ahead_chunk=(8, 5) loaded=true behind_chunk=(2, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 18] pos=(1900,1200) pc=(5, 5) ahead=(1, 0) nchunks=20 ahead_chunk=(8, 5) loaded=true behind_chunk=(2, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 19] pos=(2000,1200) pc=(6, 5) ahead=(1, 0) nchunks=15 ahead_chunk=(9, 5) loaded=true behind_chunk=(3, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 20] pos=(2100,1200) pc=(6, 5) ahead=(1, 0) nchunks=15 ahead_chunk=(9, 5) loaded=true behind_chunk=(3, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 21] pos=(2200,1200) pc=(6, 5) ahead=(1, 0) nchunks=15 ahead_chunk=(9, 5) loaded=true behind_chunk=(3, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 22] pos=(2300,1200) pc=(6, 5) ahead=(1, 0) nchunks=15 ahead_chunk=(9, 5) loaded=true behind_chunk=(3, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 23] pos=(2400,1200) pc=(6, 5) ahead=(1, 0) nchunks=15 ahead_chunk=(9, 5) loaded=true behind_chunk=(3, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 24] pos=(2500,1200) pc=(6, 5) ahead=(1, 0) nchunks=15 ahead_chunk=(9, 5) loaded=true behind_chunk=(3, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 25] pos=(2600,1200) pc=(6, 5) ahead=(1, 0) nchunks=15 ahead_chunk=(9, 5) loaded=true behind_chunk=(3, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 26] pos=(2700,1200) pc=(6, 5) ahead=(1, 0) nchunks=15 ahead_chunk=(9, 5) loaded=true behind_chunk=(3, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 27] pos=(2800,1200) pc=(6, 5) ahead=(1, 0) nchunks=15 ahead_chunk=(9, 5) loaded=true behind_chunk=(3, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 28] pos=(2900,1200) pc=(6, 5) ahead=(1, 0) nchunks=15 ahead_chunk=(9, 5) loaded=true behind_chunk=(3, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [east step 29] pos=(3000,1200) pc=(7, 5) ahead=(1, 0) nchunks=10 ahead_chunk=(10, 5) loaded=true behind_chunk=(4, 5) unloaded=true leaks=[] PASS
+W3-FINAL: [south step 0] pos=(3000,1300) pc=(7, 5) ahead=(0, 1) nchunks=12 ahead_chunk=(7, 8) loaded=true behind_chunk=(7, 2) unloaded=true leaks=[] PASS
+W3-FINAL: [south step 1] pos=(3000,1400) pc=(7, 5) ahead=(0, 1) nchunks=12 ahead_chunk=(7, 8) loaded=true behind_chunk=(7, 2) unloaded=true leaks=[] PASS
+W3-FINAL: [south step 2] pos=(3000,1500) pc=(7, 5) ahead=(0, 1) nchunks=12 ahead_chunk=(7, 8) loaded=true behind_chunk=(7, 2) unloaded=true leaks=[] PASS
+W3-FINAL: [south step 3] pos=(3000,1600) pc=(7, 5) ahead=(0, 1) nchunks=12 ahead_chunk=(7, 8) loaded=true behind_chunk=(7, 2) unloaded=true leaks=[] PASS
+W3-FINAL: [south step 4] pos=(3000,1700) pc=(7, 5) ahead=(0, 1) nchunks=12 ahead_chunk=(7, 8) loaded=true behind_chunk=(7, 2) unloaded=true leaks=[] PASS
+W3-FINAL: [south step 5] pos=(3000,1800) pc=(7, 5) ahead=(0, 1) nchunks=12 ahead_chunk=(7, 8) loaded=true behind_chunk=(7, 2) unloaded=true leaks=[] PASS
+W3-FINAL: [south step 6] pos=(3000,1900) pc=(7, 5) ahead=(0, 1) nchunks=12 ahead_chunk=(7, 8) loaded=true behind_chunk=(7, 2) unloaded=true leaks=[] PASS
+W3-FINAL: [south step 7] pos=(3000,2000) pc=(7, 6) ahead=(0, 1) nchunks=9 ahead_chunk=(7, 9) loaded=true behind_chunk=(7, 3) unloaded=true leaks=[] PASS
+W3-FINAL: [south step 8] pos=(3000,2100) pc=(7, 6) ahead=(0, 1) nchunks=9 ahead_chunk=(7, 9) loaded=true behind_chunk=(7, 3) unloaded=true leaks=[] PASS
+W3-FINAL: [south step 9] pos=(3000,2200) pc=(7, 6) ahead=(0, 1) nchunks=9 ahead_chunk=(7, 9) loaded=true behind_chunk=(7, 3) unloaded=true leaks=[] PASS
+W3-FINAL: [south step 10] pos=(3000,2300) pc=(7, 6) ahead=(0, 1) nchunks=9 ahead_chunk=(7, 9) loaded=true behind_chunk=(7, 3) unloaded=true leaks=[] PASS
+W3-FINAL: [south step 11] pos=(3000,2400) pc=(7, 6) ahead=(0, 1) nchunks=9 ahead_chunk=(7, 9) loaded=true behind_chunk=(7, 3) unloaded=true leaks=[] PASS
+W3-FINAL: [south step 12] pos=(3000,2500) pc=(7, 6) ahead=(0, 1) nchunks=9 ahead_chunk=(7, 9) loaded=true behind_chunk=(7, 3) unloaded=true leaks=[] PASS
+W3-FINAL: [south step 13] pos=(3000,2600) pc=(7, 6) ahead=(0, 1) nchunks=9 ahead_chunk=(7, 9) loaded=true behind_chunk=(7, 3) unloaded=true leaks=[] PASS
+W3-FINAL: [south step 14] pos=(3000,2700) pc=(7, 6) ahead=(0, 1) nchunks=9 ahead_chunk=(7, 9) loaded=true behind_chunk=(7, 3) unloaded=true leaks=[] PASS
+W3-FINAL: [south step 15] pos=(3000,2800) pc=(7, 6) ahead=(0, 1) nchunks=9 ahead_chunk=(7, 9) loaded=true behind_chunk=(7, 3) unloaded=true leaks=[] PASS
+W3-FINAL: [south step 16] pos=(3000,2900) pc=(7, 6) ahead=(0, 1) nchunks=9 ahead_chunk=(7, 9) loaded=true behind_chunk=(7, 3) unloaded=true leaks=[] PASS
+W3-FINAL: [south step 17] pos=(3000,3000) pc=(7, 7) ahead=(0, 1) nchunks=6 ahead_chunk=(7, 10) loaded=true behind_chunk=(7, 4) unloaded=true leaks=[] PASS
+W3-FINAL: [south step 18] pos=(3000,3100) pc=(7, 7) ahead=(0, 1) nchunks=6 ahead_chunk=(7, 10) loaded=true behind_chunk=(7, 4) unloaded=true leaks=[] PASS
+W3-FINAL: [south step 19] pos=(3000,3200) pc=(7, 7) ahead=(0, 1) nchunks=6 ahead_chunk=(7, 10) loaded=true behind_chunk=(7, 4) unloaded=true leaks=[] PASS
+W3-FINAL: walk totals pred_loads= 19  behind_unloads= 39
+W3-FINAL: walk fails= 0   PASS
+W3-FINAL: DONE

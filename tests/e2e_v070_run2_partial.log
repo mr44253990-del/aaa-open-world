@@ -1,0 +1,26 @@
+RUN: v0.7.0 FINAL runner started
+RUN: shot saved  res://screenshots/home.png   (1920, 1080)
+RUN: home captured
+RUN: world built in  89 s
+RUN: terrain regions= 16  range= (-8.1875, 620.0)
+RUN: chunks loaded= 9  props templates= 83
+RUN: npcs= 10  missions active= Welcome to the City  herbs= 5
+RUN: [spawn] pos=(0.0, 13.50219, 1050.0) ground=11.7 feet_above_ground=1.8 zone=City fps=1 chunks=9
+RUN: shot saved  res://screenshots/city_spawn.png   (1920, 1080)
+RUN: [city_spawn] pos=(0.0, 11.64843, 1040.0) ground=11.6 feet_above_ground=-0.0 zone=City fps=1 chunks=9
+RUN: shot saved  res://screenshots/field_meadow.png   (1920, 1080)
+RUN: [field_meadow] pos=(-1800.0, 9.65734, 1800.0) ground=9.7 feet_above_ground=0.0 zone=City fps=1 chunks=9
+RUN: shot saved  res://screenshots/meadow_20m.png   (1920, 1080)
+RUN: [meadow_20m] pos=(-1800.0, 26.34958, 1800.0) ground=9.7 feet_above_ground=16.7 zone=City fps=1 chunks=9
+RUN: shot saved  res://screenshots/meadow_flowers.png   (1920, 1080)
+RUN: [meadow_flowers] pos=(-1790.0, 10.37562, 1790.0) ground=10.4 feet_above_ground=0.0 zone=City fps=1 chunks=9
+RUN: shot saved  res://screenshots/village.png   (1920, 1080)
+RUN: [village] pos=(2750.0, 20.43789, 950.0) ground=20.4 feet_above_ground=0.0 zone=Village fps=1 chunks=9
+RUN: shot saved  res://screenshots/jungle.png   (1920, 1080)
+RUN: [jungle] pos=(-2420.0, 31.59958, -1340.0) ground=28.9 feet_above_ground=2.7 zone=Jungle fps=1 chunks=9
+RUN: shot saved  res://screenshots/mountain.png   (1920, 1080)
+RUN: [mountain] pos=(500.0955, 568.171, -3399.347) ground=567.0 feet_above_ground=1.2 zone=Mountain fps=1 chunks=6
+RUN: shot saved  res://screenshots/mountain_alt.png   (1920, 1080)
+RUN: [mountain_alt] pos=(1500.0, 569.48, -3000.0) ground=531.0 feet_above_ground=38.5 zone=Mountain fps=1 chunks=9
+RUN: shot saved  res://screenshots/mountain_vista.png   (1920, 1080)
+RUN: [mountain_vista] pos=(500.0, 545.48, -3380.0) ground=492.0 feet_above_ground=53.5 zone=Mountain fps=1 chunks=6

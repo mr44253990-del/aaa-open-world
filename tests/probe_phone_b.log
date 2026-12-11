@@ -1,0 +1,53 @@
+PHONE-B: probe started (window=(1605.0, 720.0))
+PHONE-B: [PASS] home quality Low q=0
+PHONE-B: [PASS] home booster ON 
+PHONE-B: [PASS] home tex Low 
+PHONE-B: [PASS] loading visible mid-build 
+PHONE-B: shot res://screenshots/phone_b_loading.png err=0 size=(2408, 1080)
+PHONE-B: built after poll frame 0
+PHONE-B: [PASS] world built 
+PHONE-B: scale after build=0.80000001192093 booster_scale=0.8 menu_mode=false
+PHONE-B: [PASS] menu_mode off in play 
+PHONE-B: shot res://screenshots/phone_b_hud_low.png err=0 size=(2408, 1080)
+PHONE-B: shot res://screenshots/phone_b_res100.png err=0 size=(2408, 1080)
+PHONE-B: scale now=0.75
+PHONE-B: shot res://screenshots/phone_b_res75.png err=0 size=(2408, 1080)
+PHONE-B: [PASS] res75 applied scale=0.75
+PHONE-B: booster step 0 scale=0.9
+PHONE-B: booster step 1 scale=0.8
+PHONE-B: booster step 2 scale=0.75
+PHONE-B: booster step 3 scale=0.75
+PHONE-B: booster step 4 scale=0.75
+PHONE-B: booster step 5 scale=0.75
+PHONE-B: [PASS] booster never below 0.75 min=0.75
+PHONE-B: [PASS] booster parks at 0.75 scale=0.75
+PHONE-B: [PASS] not paused before 
+PHONE-B: [PASS] paused after pause_game 
+PHONE-B: [PASS] pause panel visible 
+PHONE-B: shot res://screenshots/phone_b_pause.png err=0 size=(2408, 1080)
+PHONE-B: [PASS] pause X found 
+PHONE-B: X rect=[P: (932.0, 53.0), S: (52.0, 44.0)] click pos=(1437.298, 112.5)
+PHONE-B: [PASS] X click RESUMES while paused paused=false
+PHONE-B: [PASS] Esc toggles pause was=false now=true
+PHONE-B: [PASS] Esc toggles back was=true now=false
+PHONE-B: [PASS] Resume found 
+PHONE-B: Resume rect=[P: (620.0, 107.0), S: (356.0, 42.0)] click pos=(1197.249, 192.0)
+PHONE-B: [PASS] Resume click RESUMES while paused 
+PHONE-B: [PASS] paused for settings test 
+PHONE-B: [PASS] shadows Low ON while paused enabled=true
+PHONE-B: [PASS] shadows Off while paused 
+PHONE-B: [PASS] booster off while paused 
+PHONE-B: [PASS] slider 0.8 applies while paused scale=0.80000001192093
+PHONE-B: [PASS] slider floor 0.7 applies scale=0.69999998807907
+PHONE-B: [PASS] textures Low while paused 
+PHONE-B: [PASS] quality Low while paused res=0.75
+PHONE-B: [PASS] home mirrors quality q=0
+PHONE-B: [PASS] extras saved shadow=0
+PHONE-B: [PASS] clouds Off hides 
+PHONE-B: [PASS] clouds Full shows all 
+PHONE-B: [PASS] NPC Few = 6 n=6
+PHONE-B: [PASS] NPC Many = 28 n=28
+PHONE-B: [PASS] draw Far radius 3 r=3
+PHONE-B: [PASS] draw Near radius 1 r=1
+PHONE-B: [PASS] resumed at end 
+PHONE-B: DONE passes=35 fails=0

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://u2aprobeglbtest"]
+
+[ext_resource type="Script" path="res://tests/u2a_probe_glb.gd" id="1"]
+
+[node name="U1ProbeGlb" type="Node"]
+script = ExtResource("1")

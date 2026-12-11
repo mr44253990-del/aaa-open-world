@@ -1,0 +1,47 @@
+RUN070: v0.7.0 W1 hero probe started
+RUN070: shot saved screenshots/ home .png  (1920, 1080)
+RUN070: world built in  262 s
+RUN070: chunks loaded= 9  props templates= 83
+RUN070: TOTAL props instances= 20068  tris= 9726624  nodes= 1106
+RUN070: chunk  (4, 4)  instances= 277  tris= 602670  nodes= 46
+RUN070: chunk  (1, 2)  instances= 7443  tris= 1567516  nodes= 42
+RUN070: chunk  (2, 5)  instances= 2554  tris= 967234  nodes= 58
+RUN070: chunk  (6, 5)  instances= 907  tris= 535202  nodes= 54
+RUN070: sun rot= (-50.0, -135.0, 0.0)  energy= 1.45000004768372
+RUN070: shadow= false  mode= 2  maxdist= 600.0
+RUN070: blur= 2.0  opacity= 0.85000002384186
+RUN070: ssao= true  intensity= 0.69999998807907  radius= 1.20000004768372
+RUN070: shot saved screenshots/ ground_closeup .png  (1920, 1080)
+RUN070: [ ground_closeup ] pos= (-1790.0, 10.37562, 1790.0)  zone= City  fps= 1.0
+RUN070: [ ground_closeup ] chunks= 36  draws= 2004.0  prims= 4425864.0
+RUN070: shot saved screenshots/ field_meadow .png  (1920, 1080)
+RUN070: [ field_meadow ] pos= (-1800.0, 9.65734, 1800.0)  zone= City  fps= 1.0
+RUN070: [ field_meadow ] chunks= 36  draws= 2040.0  prims= 4540518.0
+RUN070: shot saved screenshots/ city_spawn .png  (1920, 1080)
+RUN070: [ city_spawn ] pos= (0.0, 11.64843, 1040.0)  zone= City  fps= 1.0
+RUN070: [ city_spawn ] chunks= 42  draws= 1293.0  prims= 4498632.0
+RUN070: shot saved screenshots/ city_core .png  (1920, 1080)
+RUN070: [ city_core ] pos= (300.0, 66.21406, 900.0)  zone= City  fps= 1.0
+RUN070: [ city_core ] chunks= 49  draws= 1290.0  prims= 3078553.0
+RUN070: shot saved screenshots/ topdown_city .png  (1920, 1080)
+RUN070: [ topdown_city ] pos= (0.0, 1196.48, 1200.0)  zone= City  fps= 1.0
+RUN070: [ topdown_city ] chunks= 42  draws= 1509.0  prims= 3486772.0
+RUN070: shot saved screenshots/ jungle .png  (1920, 1080)
+RUN070: [ jungle ] pos= (-2420.0, 31.38624, -1340.0)  zone= Jungle  fps= 1.0
+RUN070: [ jungle ] chunks= 30  draws= 2108.0  prims= 6425442.0
+RUN070: shot saved screenshots/ jungle_path .png  (1920, 1080)
+RUN070: [ jungle_path ] pos= (-2350.0, 16.53062, -1250.0)  zone= Jungle  fps= 1.0
+RUN070: [ jungle_path ] chunks= 42  draws= 2415.0  prims= 7068714.0
+RUN070: shot saved screenshots/ village .png  (1920, 1080)
+RUN070: [ village ] pos= (2750.0, 20.43789, 950.0)  zone= Village  fps= 1.0
+RUN070: [ village ] chunks= 35  draws= 671.0  prims= 1428437.0
+RUN070: shot saved screenshots/ village_market .png  (1920, 1080)
+RUN070: [ village_market ] pos= (2858.0, 19.61781, 1115.0)  zone= Village  fps= 1.0
+RUN070: [ village_market ] chunks= 30  draws= 628.0  prims= 1382432.0
+RUN070: shot saved screenshots/ shadow_city .png  (1920, 1080)
+RUN070: [ shadow_city ] pos= (150.0, 11.92998, 900.0)  zone= City  fps= 1.0
+RUN070: [ shadow_city ] chunks= 49  draws= 1436.0  prims= 3290285.0
+RUN070: shot saved screenshots/ coast .png  (1920, 1080)
+RUN070: [ coast ] pos= (-1800.0, 1.752109, 2800.0)  zone= Coast  fps= 1.0
+RUN070: [ coast ] chunks= 30  draws= 239.0  prims= 420879.0
+RUN070: DONE

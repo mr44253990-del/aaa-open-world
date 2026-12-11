@@ -1,0 +1,22 @@
+P6: stream probe started
+P6: world built in  54 s
+P6: TOTAL placed on High (all buckets): instances= 25297  tris= 11617430  nodes_if_all_loaded= 1027
+P6: streamer chunks= 25  props templates= 67
+P6: density check chunk(4,5) High verts= 52158  Low verts= 18600
+P6: [city_q2] q=2 booster=false scale=1.00 chunks=25 [(2, 3), (2, 4), (2, 5), (2, 6), (2, 7), (3, 3), (3, 4), (3, 5), (3, 6), (3, 7), (4, 3), (4, 4), (4, 5), (4, 6), (4, 7), (5, 3), (5, 4), (5, 5), (5, 6), (5, 7), (6, 3), (6, 4), (6, 5), (6, 6), (6, 7)] props inst=9602 tris=5815855 bucket_nodes=531 tree PropsChunks=25 MultiMeshes=370 | frame prims=3967722 draws=1251 objs=1890
+P6: [city_q1] q=1 booster=false scale=0.80 chunks=9 [(3, 4), (3, 5), (3, 6), (4, 4), (4, 5), (4, 6), (5, 4), (5, 5), (5, 6)] props inst=1260 tris=2101957 bucket_nodes=228 tree PropsChunks=9 MultiMeshes=156 | frame prims=2338162 draws=898 objs=1519
+P6: [city_q0] q=0 booster=false scale=0.60 chunks=9 [(3, 4), (3, 5), (3, 6), (4, 4), (4, 5), (4, 6), (5, 4), (5, 5), (5, 6)] props inst=921 tris=1849952 bucket_nodes=211 tree PropsChunks=9 MultiMeshes=139 | frame prims=1066626 draws=520 objs=1134
+P6: [jungle_q0] q=0 booster=false scale=0.60 chunks=9 [(0, 1), (0, 2), (0, 3), (1, 1), (1, 2), (1, 3), (2, 1), (2, 2), (2, 3)] props inst=4348 tris=1599586 bucket_nodes=147 tree PropsChunks=9 MultiMeshes=127 | frame prims=1354611 draws=472 objs=1121
+P6: [jungle_q2] q=2 booster=false scale=1.00 chunks=20 [(0, 0), (0, 1), (0, 2), (0, 3), (0, 4), (1, 0), (1, 1), (1, 2), (1, 3), (1, 4), (2, 0), (2, 1), (2, 2), (2, 3), (2, 4), (3, 0), (3, 1), (3, 2), (3, 3), (3, 4)] props inst=13697 tris=5342161 bucket_nodes=314 tree PropsChunks=20 MultiMeshes=268 | frame prims=8176930 draws=1236 objs=1940
+P6: [peak_q0] q=0 booster=false scale=0.60 chunks=6 [(3, 0), (3, 1), (4, 0), (4, 1), (5, 0), (5, 1)] props inst=274 tris=161920 bucket_nodes=59 tree PropsChunks=6 MultiMeshes=54 | frame prims=436701 draws=344 objs=879
+P6: [peak_q2] q=2 booster=false scale=1.00 chunks=15 [(2, 0), (2, 1), (2, 2), (3, 0), (3, 1), (3, 2), (4, 0), (4, 1), (4, 2), (5, 0), (5, 1), (5, 2), (6, 0), (6, 1), (6, 2)] props inst=3334 tris=1284981 bucket_nodes=160 tree PropsChunks=15 MultiMeshes=153 | frame prims=2183879 draws=600 objs=1182
+P6: at city chunks= [(2, 3), (2, 4), (2, 5), (2, 6), (2, 7), (3, 3), (3, 4), (3, 5), (3, 6), (3, 7), (4, 3), (4, 4), (4, 5), (4, 6), (4, 7), (5, 3), (5, 4), (5, 5), (5, 6), (5, 7), (6, 3), (6, 4), (6, 5), (6, 6), (6, 7)]
+P6: at mountain chunks= [(2, 0), (2, 1), (2, 2), (3, 0), (3, 1), (3, 2), (4, 0), (4, 1), (4, 2), (5, 0), (5, 1), (5, 2), (6, 0), (6, 1), (6, 2)]
+P6: UNLOAD city->mountain leaked_city_chunks= []  mountain_chunk(4,0)_loaded= true   PASS
+P6: RELOAD back to city chunks= [(2, 3), (2, 4), (2, 5), (2, 6), (2, 7), (3, 3), (3, 4), (3, 5), (3, 6), (3, 7), (4, 3), (4, 4), (4, 5), (4, 6), (4, 7), (5, 3), (5, 4), (5, 5), (5, 6), (5, 7), (6, 3), (6, 4), (6, 5), (6, 6), (6, 7)]  city_chunk(4,5)_loaded= true   PASS
+P6: [city_back_q2] q=2 booster=false scale=1.00 chunks=25 [(2, 3), (2, 4), (2, 5), (2, 6), (2, 7), (3, 3), (3, 4), (3, 5), (3, 6), (3, 7), (4, 3), (4, 4), (4, 5), (4, 6), (4, 7), (5, 3), (5, 4), (5, 5), (5, 6), (5, 7), (6, 3), (6, 4), (6, 5), (6, 6), (6, 7)] props inst=9602 tris=5815855 bucket_nodes=531 tree PropsChunks=25 MultiMeshes=370 | frame prims=4939151 draws=1649 objs=2263
+P6: booster ON, scale= 1.0  shadows= false
+P6: booster after 5s scale= 0.89999997615814  booster_scale= 0.9  fps_smooth= 1
+P6: booster after 11s scale= 0.60000002384186  booster_scale= 0.6   PASS
+P6: booster OFF scale= 1.0  shadows= true   PASS
+P6: DONE

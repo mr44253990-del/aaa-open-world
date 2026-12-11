@@ -1,0 +1,83 @@
+SOUND-PROBE: v0.9.0 Update 1 sound base — started
+SOUND-PROBE: NOTE sound cannot be HEARD on this VM (no audio output); verification is by logs + file checks, not listening.
+SOUND-PROBE: PASS file ambient_birds.ogg exists | res://assets/sounds/ambient_birds.ogg
+SOUND-PROBE: PASS file ambient_birds.ogg loads | dur=15.0s
+SOUND-PROBE: PASS file ambient_wind.ogg exists | res://assets/sounds/ambient_wind.ogg
+SOUND-PROBE: PASS file ambient_wind.ogg loads | dur=15.0s
+SOUND-PROBE: PASS file ambient_river.ogg exists | res://assets/sounds/ambient_river.ogg
+SOUND-PROBE: PASS file ambient_river.ogg loads | dur=15.0s
+SOUND-PROBE: PASS file ambient_city.ogg exists | res://assets/sounds/ambient_city.ogg
+SOUND-PROBE: PASS file ambient_city.ogg loads | dur=15.0s
+SOUND-PROBE: PASS file ambient_crickets.ogg exists | res://assets/sounds/ambient_crickets.ogg
+SOUND-PROBE: PASS file ambient_crickets.ogg loads | dur=15.0s
+SOUND-PROBE: PASS file ambient_forest.ogg exists | res://assets/sounds/ambient_forest.ogg
+SOUND-PROBE: PASS file ambient_forest.ogg loads | dur=15.0s
+SOUND-PROBE: PASS file ambient_waves_calm.ogg exists | res://assets/sounds/ambient_waves_calm.ogg
+SOUND-PROBE: PASS file ambient_waves_calm.ogg loads | dur=15.0s
+SOUND-PROBE: PASS file ambient_waves_rough.ogg exists | res://assets/sounds/ambient_waves_rough.ogg
+SOUND-PROBE: PASS file ambient_waves_rough.ogg loads | dur=15.0s
+SOUND-PROBE: PASS file footsteps_grass.ogg exists | res://assets/sounds/footsteps_grass.ogg
+SOUND-PROBE: PASS file footsteps_grass.ogg loads | dur=8.0s
+SOUND-PROBE: PASS file footsteps_road.ogg exists | res://assets/sounds/footsteps_road.ogg
+SOUND-PROBE: PASS file footsteps_road.ogg loads | dur=8.0s
+SOUND-PROBE: PASS file ui_click.ogg exists | res://assets/sounds/ui_click.ogg
+SOUND-PROBE: PASS file ui_click.ogg loads | dur=1.1s
+SOUND-PROBE: PASS file mission_complete.ogg exists | res://assets/sounds/mission_complete.ogg
+SOUND-PROBE: PASS file mission_complete.ogg loads | dur=2.6s
+SOUND-PROBE: PASS file ambient_drone_night.ogg exists | res://assets/sounds/ambient_drone_night.ogg
+SOUND-PROBE: PASS file ambient_drone_night.ogg loads | dur=15.0s
+SOUND-PROBE: PASS file music_serene_view.ogg exists | res://assets/sounds/music_serene_view.ogg
+SOUND-PROBE: PASS file music_serene_view.ogg loads | dur=30.0s
+SOUND-PROBE: PASS Sound node created by Main
+SOUND-PROBE: PASS all streams loop-enabled by SoundSystem
+SOUND-PROBE: PASS one-shots (click, mission chime) do NOT loop
+SOUND-PROBE: PASS Sea maps to rough waves (static) | got ["waves_rough", ""]
+SOUND-PROBE: PASS drone track NOT wired to any zone yet (Update 2)
+SOUND-PROBE: zone=? night=false primary='' playing=false vol=-80.0 dB layer='' layer_playing=false crossfading=false music_playing=true muted=false duck=0.0 steps grass=-80.0/road=-80.0 dB clicks=0
+SOUND-PROBE: PASS music player running (Serene View) | muted=false
+SOUND-PROBE: world built in 151s
+SOUND-PROBE: at City -> zone=City | zone=City night=false primary='city' playing=true vol=-12.0 dB layer='' layer_playing=false crossfading=false music_playing=true muted=false duck=0.0 steps grass=-80.0/road=-80.0 dB clicks=0
+SOUND-PROBE: PASS zone label City | got City
+SOUND-PROBE: PASS primary track City = city | got 'city'
+SOUND-PROBE: PASS ambient actually playing in City | zone=City night=false primary='city' playing=true vol=-12.0 dB layer='' layer_playing=false crossfading=false music_playing=true muted=false duck=0.0 steps grass=-80.0/road=-80.0 dB clicks=0
+SOUND-PROBE: PASS crossfade finished in City | zone=City night=false primary='city' playing=true vol=-12.0 dB layer='' layer_playing=false crossfading=false music_playing=true muted=false duck=0.0 steps grass=-80.0/road=-80.0 dB clicks=0
+SOUND-PROBE: at Jungle -> zone=Jungle | zone=Jungle night=false primary='forest' playing=true vol=-12.0 dB layer='birds' layer_playing=true crossfading=false music_playing=true muted=false duck=0.0 steps grass=-80.0/road=-80.0 dB clicks=0
+SOUND-PROBE: PASS zone label Jungle | got Jungle
+SOUND-PROBE: PASS primary track Jungle = forest | got 'forest'
+SOUND-PROBE: PASS ambient actually playing in Jungle | zone=Jungle night=false primary='forest' playing=true vol=-12.0 dB layer='birds' layer_playing=true crossfading=false music_playing=true muted=false duck=0.0 steps grass=-80.0/road=-80.0 dB clicks=0
+SOUND-PROBE: PASS crossfade finished in Jungle | zone=Jungle night=false primary='forest' playing=true vol=-12.0 dB layer='birds' layer_playing=true crossfading=false music_playing=true muted=false duck=0.0 steps grass=-80.0/road=-80.0 dB clicks=0
+SOUND-PROBE: at Coast -> zone=Coast | zone=Coast night=false primary='waves_calm' playing=true vol=-12.0 dB layer='' layer_playing=false crossfading=false music_playing=true muted=false duck=0.0 steps grass=-80.0/road=-80.0 dB clicks=0
+SOUND-PROBE: PASS zone label Coast | got Coast
+SOUND-PROBE: PASS primary track Coast = waves_calm | got 'waves_calm'
+SOUND-PROBE: PASS ambient actually playing in Coast | zone=Coast night=false primary='waves_calm' playing=true vol=-12.0 dB layer='' layer_playing=false crossfading=false music_playing=true muted=false duck=0.0 steps grass=-80.0/road=-80.0 dB clicks=0
+SOUND-PROBE: PASS crossfade finished in Coast | zone=Coast night=false primary='waves_calm' playing=true vol=-12.0 dB layer='' layer_playing=false crossfading=false music_playing=true muted=false duck=0.0 steps grass=-80.0/road=-80.0 dB clicks=0
+SOUND-PROBE: at Mountain -> zone=Mountain | zone=Mountain night=false primary='wind' playing=true vol=-12.0 dB layer='' layer_playing=false crossfading=false music_playing=true muted=false duck=0.0 steps grass=-80.0/road=-80.0 dB clicks=0
+SOUND-PROBE: PASS zone label Mountain | got Mountain
+SOUND-PROBE: PASS primary track Mountain = wind | got 'wind'
+SOUND-PROBE: PASS ambient actually playing in Mountain | zone=Mountain night=false primary='wind' playing=true vol=-12.0 dB layer='' layer_playing=false crossfading=false music_playing=true muted=false duck=0.0 steps grass=-80.0/road=-80.0 dB clicks=0
+SOUND-PROBE: PASS crossfade finished in Mountain | zone=Mountain night=false primary='wind' playing=true vol=-12.0 dB layer='' layer_playing=false crossfading=false music_playing=true muted=false duck=0.0 steps grass=-80.0/road=-80.0 dB clicks=0
+SOUND-PROBE: at Meadow -> zone=Meadow | zone=Meadow night=false primary='birds' playing=true vol=-12.0 dB layer='forest' layer_playing=true crossfading=false music_playing=true muted=false duck=0.0 steps grass=-80.0/road=-80.0 dB clicks=0
+SOUND-PROBE: PASS zone label Meadow | got Meadow
+SOUND-PROBE: PASS primary track Meadow = birds | got 'birds'
+SOUND-PROBE: PASS ambient actually playing in Meadow | zone=Meadow night=false primary='birds' playing=true vol=-12.0 dB layer='forest' layer_playing=true crossfading=false music_playing=true muted=false duck=0.0 steps grass=-80.0/road=-80.0 dB clicks=0
+SOUND-PROBE: PASS crossfade finished in Meadow | zone=Meadow night=false primary='birds' playing=true vol=-12.0 dB layer='forest' layer_playing=true crossfading=false music_playing=true muted=false duck=0.0 steps grass=-80.0/road=-80.0 dB clicks=0
+SOUND-PROBE: at Village -> zone=Village | zone=Village night=false primary='forest' playing=true vol=-12.0 dB layer='birds' layer_playing=true crossfading=false music_playing=true muted=false duck=0.0 steps grass=-80.0/road=-80.0 dB clicks=0
+SOUND-PROBE: PASS zone label Village | got Village
+SOUND-PROBE: PASS primary track Village = forest | got 'forest'
+SOUND-PROBE: PASS ambient actually playing in Village | zone=Village night=false primary='forest' playing=true vol=-12.0 dB layer='birds' layer_playing=true crossfading=false music_playing=true muted=false duck=0.0 steps grass=-80.0/road=-80.0 dB clicks=0
+SOUND-PROBE: PASS crossfade finished in Village | zone=Village night=false primary='forest' playing=true vol=-12.0 dB layer='birds' layer_playing=true crossfading=false music_playing=true muted=false duck=0.0 steps grass=-80.0/road=-80.0 dB clicks=0
+SOUND-PROBE: night jungle | zone=Jungle night=true primary='forest' playing=true vol=-12.0 dB layer='crickets' layer_playing=true crossfading=false music_playing=true muted=false duck=0.0 steps grass=-80.0/road=-80.0 dB clicks=0
+SOUND-PROBE: PASS night jungle layer = crickets | got 'crickets'
+SOUND-PROBE: PASS day jungle layer back to birds | got 'birds'
+SOUND-PROBE: duck vol before=-12.0 ducked=-22.0
+SOUND-PROBE: PASS duck drops ambient volume | -12.0 -> -22.0 dB
+SOUND-PROBE: PASS duck releases (volume restored) | restored to -12.0 dB
+SOUND-PROBE: steps grass run | grass=-16.0 road=-80.0 dB
+SOUND-PROBE: PASS footsteps grass loop audible while moving on grass | grass=-16.0 road=-80.0 dB
+SOUND-PROBE: PASS footsteps switch to road loop on road | grass=-80.0 road=-16.0 dB
+SOUND-PROBE: PASS footsteps silent when standing still | grass=-80.0 road=-80.0 dB
+SOUND-PROBE: PASS UI click plays (real recording, counts) | clicks=1
+SOUND-PROBE: PASS complete chime stream is a real OGG recording | stream=(res://assets/sounds/mission_complete.ogg):<AudioStreamOggVorbis#-9223371992193825119>
+SOUND-PROBE: PASS accept/progress chimes still synthesised (no recording yet) | accept/progress remain _tone() sine PCM — see phase notes
+SOUND-PROBE: PASS mission-complete chime plays immediately | playing=true
+SOUND-PROBE: DONE pass=69 fail=0

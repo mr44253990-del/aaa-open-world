@@ -1,0 +1,25 @@
+F100: FINAL E2E started (v0.9.0 Update 4, Medium, full build, one run)
+F100: PASS  home menu visible at boot
+F100: PASS  home PLAY is a TextureButton
+F100: PASS  home PLAY has artwork
+F100: shot  v100_final_home  err= 0  size= (1920, 1080)
+F100: PASS  screenshot saved v100_final_home err=0 size=(1920, 1080)
+F100: world built in  187 s
+F100: viewport= (1280.0, 720.0)  day_night= true  defs= 300  cars= 4
+F100: PASS  300 mission defs got=300
+F100: PASS  day/night node exists
+F100: PASS  4 cars spawned n=4
+F100: PASS  start hour is morning (10:00) hour=10.0025894
+F100: PASS  start: mission 0 is Welcome
+F100: PASS  orig 0 welcome (talk Rahim)
+F100: PASS  orig 1 delivery parcel picked up
+F100: PASS  orig 1 delivery (Karim->Jamal)
+F100: PASS  orig 2 herbs 5/5
+F100: PASS  orig 3 peak NOT done at 40 m (radius 25)
+F100: PASS  orig 3 peak
+F100: PASS  orig 4 lighthouse
+F100: PASS  orig 5 market stall step
+F100: PASS  orig 5 market done, gen 06 active
+F100: original 6 done, gold= 0
+F100: elapsed after orig6:  253 s
+F100: PASS  gen 06 Hear Rahim's Story (talk, City) gold=10

@@ -1,0 +1,10 @@
+W3-SET: settings probe started
+W3-SET: world built in  248 s
+W3-SET: named NPCs= 10  pedestrians= 14
+W3-SET: [preset_q0] q=0 eff_r=1 density=0.35 scale=0.60 shadows=false msaa=0 chunks=9 props inst=1366 tris=2362088 bucket_nodes=259 peds=8 | frame prims=1274075 draws=573 objs=1171
+W3-SET: [preset_q1] q=1 eff_r=1 density=0.60 scale=0.80 shadows=true msaa=1 chunks=9 props inst=1711 tris=2725640 bucket_nodes=283 peds=14 | frame prims=4404468 draws=1378 objs=2045
+W3-SET: [preset_q2] q=2 eff_r=2 density=1.00 scale=1.00 shadows=true msaa=2 chunks=25 props inst=10993 tris=7131887 bucket_nodes=645 peds=20 | frame prims=6550404 draws=1727 objs=2456
+W3-SET: [preset_q3] q=3 eff_r=3 density=1.00 scale=1.00 shadows=true msaa=2 chunks=42 props inst=29545 tris=11774557 bucket_nodes=943 peds=28 | frame prims=10490296 draws=2181 objs=3067
+W3-SET: slider 0.50 booster OFF viewport_scale= 0.5   PASS
+W3-SET: booster ON dynamic OFF slider 0.70 after 5s viewport_scale= 0.69999998807907  booster_scale= 0.9   PASS
+W3-SET: booster ON dynamic ON start scale= 1.0

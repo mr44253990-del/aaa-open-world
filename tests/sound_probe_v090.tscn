@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://aaa_sound_probe_v090"]
+
+[ext_resource type="Script" path="res://tests/sound_probe_v090.gd" id="1"]
+
+[node name="SoundProbeV090" type="Node"]
+script = ExtResource("1")

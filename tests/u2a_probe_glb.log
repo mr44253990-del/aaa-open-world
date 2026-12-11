@@ -1,0 +1,7 @@
+PROBE: glb=res://assets/npcs/hiker.glb
+PROBE: scene loaded ok
+PROBE: meshes=7 materials=7 with_albedo_tex=7 null_albedo_tex=0
+PROBE: sample tex path: res://assets/npcs/hiker.glb::ImageTexture_ufaul
+PROBE: sample tex path: res://assets/npcs/hiker.glb::ImageTexture_6ghxc
+PROBE: sample tex path: res://assets/npcs/hiker.glb::ImageTexture_uslhy
+PROBE: RESULT TEXTURES_OK

@@ -1,0 +1,81 @@
+V090: joystick + fullscreen-map probe started
+V090: lite world built in  58 s (terrain+sky+NPCs+missions, no props/streamer)
+V090: viewport settled: size= (1920, 1080)  visible_rect= [P: (0.0, 0.0), S: (1280.0, 720.0)]
+V090: beacon visible= true  label=' ◆ ' pixel_size= 0.00600000005215  beam_height= 8.0
+V090: beacon label est_width_m= 0.25344001227379
+V090-CHECK:  beacon label fits on screen (est width < 12 m)   PASS   est=0.25344001227379
+V090-CHECK:  beacon label small (pixel_size 0.006)   PASS   0.00600000005215
+V090-CHECK:  beacon label scaled down (0.6)   PASS   (0.6, 0.6, 0.6)
+V090-CHECK:  beacon beam short (8 m, was 40 m)   PASS   8.0
+V090: beauty explicit: beacon visible= false  beam alpha= 0.0
+V090-CHECK:  beauty mode hides the beacon (explicit API)   PASS   visible=false alpha=0.0
+V090-CHECK:  beacon returns after beauty ends   PASS   visible=true
+V090: beauty auto-detect: beacon visible= false  hud.visible= false
+V090-CHECK:  beauty auto-detect hides the beacon (HUD hidden mid-game)   PASS   visible=false
+V090-CHECK:  beacon returns when HUD returns   PASS   visible=true
+V090: touch= true  fmap= true  minimap_hooked= true
+V090-CHECK:  fullscreen map node exists (created by touch_controls)   PASS
+V090-CHECK:  minimap hooked at runtime   PASS
+V090: saved  res://screenshots/v090_hud_minimap.png  err= 0  size= (1920, 1080)
+V090: minimap texture= true  rect= [P: (902.0, -71.14258), S: (360.0, 360.0)]  size= (360.0, 360.0)
+V090: minimap centre canvas= (1082.0, 108.8574)  viewport= (1623.0, 163.2861)  alt-viewport= (631.0, 144.4287)
+V090: touch.size= (0.0, 0.0)  view_size= (1280.0, 720.0)  viewport= (1920, 1080)  visible_rect= [P: (0.0, 0.0), S: (1280.0, 720.0)]
+V090-CHECK:  joystick radius shrunk to 66 (was 110)   PASS   radius=66.0
+V090-CHECK:  joystick rest centre (120, H-120)   PASS   centre=(120.0, 600.0) expected=(120.0, 600.0)
+V090: joystick move_vector= (0.0, 0.628352)  joy_knob= (80.0, 400.0)  joy_center= (80.0, 400.0)
+V090-CHECK:  joystick forward vector (y > 0.5)   PASS   (0.0, 0.628352) [parse_input_event]
+V090: saved  res://screenshots/v090_joystick_active.png  err= 0  size= (1920, 1080)
+V090-CHECK:  player.touch_move fed from joystick   PASS   (0.0, 0.628352)
+V090: player walked  2.6641845703125  m in 3 s ( (0.0, 11.74218, 1050.0)  ->  (0.0, 11.71465, 1047.336) )
+V090-CHECK:  player walks with joystick held (> 1 m)   PASS   2.6641845703125 m
+V090-CHECK:  joystick release zeroes the vector   PASS   (0.0, 0.0)
+V090: minimap centre canvas= (1082.0, 108.8574)  viewport= (1623.0, 163.2861)
+V090-CHECK:  minimap tap opens fullscreen map   PASS   via tap
+V090-CHECK:  touch UI disabled while map open   PASS
+V090-CHECK:  player controls disabled while map open   PASS
+V090: saved  res://screenshots/v090_map_fullscreen.png  err= 0  size= (1920, 1080)
+V090: objective marker visible= true  mission distance label=' Objective: 27 m '
+V090: map zoom= 1.0  centre_uv= (0.5, 0.627751)  route visible= true
+V090: map cover-fit: clip width= 1248.0  map on-screen width= 1248.0  (rect size= 1248.0 ) base_fit= 1.21875
+V090: map clip size= (1248.0, 590.0)
+V090-CHECK:  map fills the full panel width (no black side bars)   PASS   map_w=1248.0 clip_w=1248.0
+V090: route diag: player_uv= (0.5, 0.6276)  objective_uv(new)= (0.501221, 0.624512)  objective_uv(old HUD read-back)= (0.501221, 0.624512)  target= (10.0, 11.625, 1020.0)
+V090: route diag: dist_m= 27
+V090: route points= [(512.0, 642.6831), (513.25, 639.5)]  segment_len_px= 3.41974568367004  expected_px= 3.375
+V090-CHECK:  route line ends at the objective (segment == distance)   PASS   seg=3.41974568367004 expected=3.375
+V090: place labels visible at zoom 1x= 7   ["City", "Village", "Jungle", "Coast", "Meadow", "Jungle Lake", "River"]
+V090-CHECK:  place labels visible at default zoom (>= 5 of 9)   PASS   7 visible: ["City", "Village", "Jungle", "Coast", "Meadow", "Jungle Lake", "River"]
+V090: zoom after 3x '+' clicks= 1.953125  ui clicks= 0 -> 3
+V090-CHECK:  fullscreen-map '+' button plays the UI click   PASS   clicks=0->3
+V090: zoom after 2x wheel-up= 3.0517578125  (was  1.953125 )
+V090: zoom= 4.0  centre_uv= (0.5, 0.6276)  place labels visible= 1
+V090: route visible= true  obj label=' Objective: 27 m '
+V090-CHECK:  map zoomed to 4x   PASS   4.0
+V090-CHECK:  place labels readable when zoomed (>= 1)   PASS   1 visible
+V090-CHECK:  route line mirrors HUD objective (visible iff objective exists)   PASS   route=true objective=true
+V090: saved  res://screenshots/v090_map_zoomed.png  err= 0  size= (1920, 1080)
+V090: pinch zoom  4.0  ->  6.85714285714286
+V090: panned to  Mountain Peak  centre_uv= (0.561035, 0.084961)  label visible= true
+V090-CHECK:  'Mountain Peak' label renders when panned there   PASS
+V090: panned to  Sea  centre_uv= (0.561035, 0.940905)  label visible= true
+V090-CHECK:  'Sea' label renders when panned there   PASS
+V090: hud layer= 1  fmap layer= 20  touch parent layer= 1
+V090: close rect canvas= [P: (1156.0, 10.0), S: (108.0, 46.0)]  click viewport= (1815.0, 49.5)
+V090: hovered control at CLOSE point= @Button@53:<Button#44828722892>  is CLOSE btn= true
+V090: CLOSE pressed.emit() closed map= true
+V090-CHECK:  CLOSE button signal wiring (pressed -> close)   PASS
+V090-CHECK:  Close button returns to game   PASS   via CLOSE button click
+V090-CHECK:  touch UI restored after close   PASS
+V090-CHECK:  player controls restored after close   PASS
+V090: after close mission distance=' Objective: 27 m ' objective visible= true
+V090-CHECK:  navigation intact after close   PASS   before='Objective: 27 m' after='Objective: 27 m'
+V090: saved  res://screenshots/v090_map_closed_nav.png  err= 0  size= (1920, 1080)
+V090: HUD JUMP pressed: clicks= 5 -> 6
+V090-CHECK:  HUD JUMP button plays the UI click   PASS
+V090: HUD Pause handler: clicks= 6 -> 7  tree paused= false
+V090-CHECK:  HUD Pause handler plays the UI click   PASS
+V090: Home helper: clicks= 7 -> 8
+V090-CHECK:  Home click helper reaches Main.sound   PASS
+V090: HUD helper: clicks= 8 -> 9
+V090-CHECK:  HUD click helper reaches Main.sound   PASS
+V090: DONE fails= 0

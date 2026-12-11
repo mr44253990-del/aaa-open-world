@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://aaa_probe_dlg_p5"]
+
+[ext_resource type="Script" path="res://tests/probe_dialogue_p5.gd" id="1"]
+
+[node name="ProbeDlg5" type="Node"]
+script = ExtResource("1")

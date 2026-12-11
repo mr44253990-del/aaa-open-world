@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://clickclosev090"]
+
+[ext_resource type="Script" path="res://tests/click_close_v090.gd" id="1"]
+
+[node name="ClickCloseTest" type="Node"]
+script = ExtResource("1")

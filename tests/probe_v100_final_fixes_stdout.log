@@ -1,0 +1,793 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.5 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 20.1.2, 256 bits)
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+ERROR: Condition "status < 0" is true. Returning: ERR_CANT_OPEN
+   at: init_output_device (drivers/alsa/audio_driver_alsa.cpp:97)
+WARNING: All audio drivers failed, falling back to the dummy driver.
+     at: initialize (servers/audio/audio_server.cpp:258)
+
+FIXES: started (Porsche interior + banner)
+SOUND: ready tracks=["click", "footsteps_grass", "footsteps_road", "music", "mission_complete"] missing=["birds", "wind", "river", "city", "crickets", "forest", "waves_calm", "waves_rough", "drone"] music_muted=false
+WARNING: Depth of field blur is only available when using the Forward+ or Mobile renderer.
+     at: camera_attributes_set_dof_blur (servers/rendering/storage/camera_attributes_storage.cpp:74)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://scripts/cinematic.gd:58)
+         [1] _ready (res://scripts/main.gd:52)
+         [2] _ready (res://tests/probe_v100_final_fixes.gd:84)
+LOADTIME: Main._ready systems built ms=68
+BOOT: light boot — world children=0 built=false terrain_data=<null> terrain_nodes=0 ms=68
+ERROR: Another resource is loaded from path 'res://terrain/map_topdown.png' (possible cyclic resource inclusion).
+   at: set_path (core/io/resource.cpp:104)
+   GDScript backtrace (most recent call first):
+       [0] _build (res://scripts/hud.gd:506)
+       [1] bind (res://scripts/hud.gd:187)
+       [2] _ready (res://scripts/main.gd:70)
+       [3] _ready (res://tests/probe_v100_final_fixes.gd:84)
+HOME: panel=menu
+LOADTIME: Main._ready done ms=296
+HOME: cinematic_3d=false
+LOADTIME: build START total_ms=0
+LOADTIME: load material.tres ms=200
+FULLSCREEN_MAP: minimap hooked (/root/ProbeV100FinalFixes/Main/HUD/@VBoxContainer@263/@Control@265/MinimapRect)
+WARNING: Terrain3DTextureAsset#1261:set_albedo_texture:79: Texture 'grass' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+WARNING: Terrain3DTextureAsset#1261:set_normal_texture:100: Texture 'grass_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+WARNING: Terrain3DTextureAsset#6196:set_albedo_texture:79: Texture 'dirt' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+WARNING: Terrain3DTextureAsset#6196:set_normal_texture:100: Texture 'dirt_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+WARNING: Terrain3DTextureAsset#6729:set_albedo_texture:79: Texture 'sand' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+WARNING: Terrain3DTextureAsset#6729:set_normal_texture:100: Texture 'sand_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+WARNING: Terrain3DTextureAsset#1670:set_albedo_texture:79: Texture 'rock' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+WARNING: Terrain3DTextureAsset#1670:set_normal_texture:100: Texture 'rock_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+WARNING: Terrain3DTextureAsset#2179:set_albedo_texture:79: Texture 'snow' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+WARNING: Terrain3DTextureAsset#2179:set_normal_texture:100: Texture 'snow_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+WARNING: Terrain3DTextureAsset#2704:set_albedo_texture:79: Texture 'asphalt' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+WARNING: Terrain3DTextureAsset#2704:set_normal_texture:100: Texture 'asphalt_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+WARNING: Terrain3DTextureAsset#3217:set_albedo_texture:79: Texture 'jungle' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+WARNING: Terrain3DTextureAsset#3217:set_normal_texture:100: Texture 'jungle_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+WARNING: Terrain3DTextureAsset#3730:set_albedo_texture:79: Texture 'drygrass' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+WARNING: Terrain3DTextureAsset#3730:set_normal_texture:100: Texture 'drygrass_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+LOADTIME: load assets.tres ms=1613 bytes=3994 (was 106664457 ASCII; fixed 2026-12-11, see tests/fix_assets_tres.py)
+TEXQ: applied level=Med edge=256 slots=8 terrain_bytes=4194304 total_bytes=4980736
+WARNING: Terrain3DTextureAsset#3073:set_albedo_texture:79: Texture 'grass' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:286)
+         [1] _load_threaded (res://scripts/world.gd:94)
+WARNING: Terrain3DTextureAsset#3073:set_normal_texture:100: Texture 'grass_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:286)
+         [1] _load_threaded (res://scripts/world.gd:94)
+WARNING: Terrain3DTextureAsset#3584:set_albedo_texture:79: Texture 'dirt' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:286)
+         [1] _load_threaded (res://scripts/world.gd:94)
+WARNING: Terrain3DTextureAsset#3584:set_normal_texture:100: Texture 'dirt_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:286)
+         [1] _load_threaded (res://scripts/world.gd:94)
+WARNING: Terrain3DTextureAsset#4026:set_albedo_texture:79: Texture 'sand' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:286)
+         [1] _load_threaded (res://scripts/world.gd:94)
+WARNING: Terrain3DTextureAsset#4026:set_normal_texture:100: Texture 'sand_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:286)
+         [1] _load_threaded (res://scripts/world.gd:94)
+WARNING: Terrain3DTextureAsset#4610:set_albedo_texture:79: Texture 'rock' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:286)
+         [1] _load_threaded (res://scripts/world.gd:94)
+WARNING: Terrain3DTextureAsset#4610:set_normal_texture:100: Texture 'rock_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:286)
+         [1] _load_threaded (res://scripts/world.gd:94)
+WARNING: Terrain3DTextureAsset#5123:set_albedo_texture:79: Texture 'snow' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:286)
+         [1] _load_threaded (res://scripts/world.gd:94)
+WARNING: Terrain3DTextureAsset#5123:set_normal_texture:100: Texture 'snow_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:286)
+         [1] _load_threaded (res://scripts/world.gd:94)
+WARNING: Terrain3DTextureAsset#5636:set_albedo_texture:79: Texture 'asphalt' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:286)
+         [1] _load_threaded (res://scripts/world.gd:94)
+WARNING: Terrain3DTextureAsset#5636:set_normal_texture:100: Texture 'asphalt_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:286)
+         [1] _load_threaded (res://scripts/world.gd:94)
+WARNING: Terrain3DTextureAsset#6149:set_albedo_texture:79: Texture 'jungle' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:286)
+         [1] _load_threaded (res://scripts/world.gd:94)
+WARNING: Terrain3DTextureAsset#6149:set_normal_texture:100: Texture 'jungle_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:286)
+         [1] _load_threaded (res://scripts/world.gd:94)
+WARNING: Terrain3DTextureAsset#6662:set_albedo_texture:79: Texture 'drygrass' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:286)
+         [1] _load_threaded (res://scripts/world.gd:94)
+WARNING: Terrain3DTextureAsset#6662:set_normal_texture:100: Texture 'drygrass_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:286)
+         [1] _load_threaded (res://scripts/world.gd:94)
+WARNING: instance_reset_physics_interpolation() is deprecated.
+     at: _instance_reset_physics_interpolation_bind_compat_104269 (servers/rendering/rendering_server.compat.inc:62)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:286)
+         [1] _load_threaded (res://scripts/world.gd:94)
+WORLD: terrain regions=16 range=(-8.1875, 620.0)
+LOADTIME: stage=terrain (assets.tres + regions + markers) ms=4163 total_ms=4435
+WORLD: trail markers built (summit flag + cairn, trailhead sign)
+LOADTIME: stage=terrain+trail_markers ms=4165 total_ms=4437
+WORLD: sky+water built (clouds=18, moon billboard, water shader with scrolling normals)
+LOADTIME: stage=sky+water+clouds ms=51 total_ms=7114
+PROPS: autumn_house.glb -> 1 template(s), tris=7761
+PROPS: simple_low_poly_village_buildings.glb -> 3 template(s), tris=36052
+PROPS: low_poly_-_soviet__apartment_building_8k.glb -> 1 template(s), tris=10392
+PROPS: low_poly_night_city_building_skyline.glb -> 1 template(s), tris=6076
+PROPS: asian_shop_pack_free_gameready.glb -> 1 template(s), tris=38870
+PROPS: low_poly__school_building.glb -> 1 template(s), tris=4284
+PROPS: mosque_low_poly.glb -> 1 template(s), tris=7610
+PROPS: bridge.glb -> 1 template(s), tris=9934
+PROPS: stylized_rowboat__wooden_dock.glb -> 1 template(s), tris=22170
+PROPS: boat.glb -> 1 template(s), tris=939
+PROPS: fountain.glb -> 1 template(s), tris=2984
+PROPS: low_poly_waterfall_diorama.glb -> 1 template(s), tris=8280
+PROPS: the_lighthouse.glb -> 1 template(s), tris=13300
+PROPS: mountain_low_poly_for_distant_mountains.glb -> 1 template(s), tris=5000
+PROPS: cliff.glb -> 1 template(s), tris=5746
+PROPS: low_poly_stone_cave.glb -> 1 template(s), tris=4994
+PROPS: handpainted_pine_tree.glb -> 1 template(s), tris=219
+PROPS: palm_trees.glb -> 4 template(s), tris=2857
+PROPS: free_pack_-_stylized_hay_bale.glb -> 1 template(s), tris=4362
+PROPS: banana_tree_low_poly.glb -> 1 template(s), tris=9300
+PROPS: bamboo_bush.glb -> 1 template(s), tris=1098
+PROPS: jungle_tree.glb -> 1 template(s), tris=13724
+PROPS: stylized_bush.glb -> 1 template(s), tris=988
+PROPS: fern_grass_02.glb -> 1 template(s), tris=2128
+PROPS: old_well_with_hanging_bucket.glb -> 1 template(s), tris=7286
+PROPS: low_poly_wooden_cart.glb -> 1 template(s), tris=16520
+PROPS: fence_pack_-_low_poly_game_ready.glb -> 72 template(s), tris=13384
+PROPS: low_poly_traditional_market_stall.glb -> 1 template(s), tris=8373
+PROPS: birch_tree.glb -> 1 template(s), tris=2352
+PROPS: cypress_tree.glb -> 1 template(s), tris=1765
+PROPS: oak_tree.glb -> 1 template(s), tris=936
+PROPS: sakura_tree.glb -> 1 template(s), tris=7007
+PROPS: maple_tree.glb -> 1 template(s), tris=12533
+PROPS: tree_unknown.glb -> 1 template(s), tris=3201
+PROPS: pine_small.glb -> 1 template(s), tris=708
+PROPS: pine_tree.glb -> 1 template(s), tris=334
+PROPS: grass_pack_9_vars.glb -> 1 template(s), tris=92
+PROPS: grass_pack_4pcs.glb -> 4 template(s), tris=130
+PROPS: grass_patches.glb -> 1 template(s), tris=1910
+PROPS: flowers_daisies.glb -> 1 template(s), tris=176
+PROPS: flowers_bunch.glb -> 1 template(s), tris=1681
+PROPS: flower_single.glb -> 1 template(s), tris=896
+PROPS: houses_free.glb -> 6 template(s), tris=11206
+PROPS: house_single.glb -> 1 template(s), tris=796
+PROPS: house_pack_8.glb -> 20 template(s), tris=68575
+PROPS: city_buildings.glb -> 1 template(s), tris=7150
+PROPS: bush_simple.glb -> 1 template(s), tris=176
+PROPS: bush_buxus.glb -> 1 template(s), tris=1080
+HOME: cine backdrop -> res://assets/ui/backdrop_jungle.png
+PROPS: rocks_lowpoly.glb -> 1 template(s), tris=650
+PROPS: street_lights.glb -> 8 template(s), tris=10931
+PROPS: tuft_of_grass.glb -> 1 template(s), tris=28688
+PROPS: stylized_grass_tuft.glb -> 1 template(s), tris=224
+PROPS: spring_lungwort.glb -> 1 template(s), tris=35096
+PROPS: stylized_flowers_dandelions.glb -> 1 template(s), tris=1816
+PROPS: coconut_tree.glb -> 1 template(s), tris=1412
+PROPS: mango_tree.glb -> 1 template(s), tris=1476
+PROPS: medieval_house.glb -> 1 template(s), tris=693
+PROPS: farmhouse.glb -> 1 template(s), tris=2479
+PROPS: log_cabin.glb -> 1 template(s), tris=8776
+PROPS: barn.glb -> 1 template(s), tris=253
+PROPS: windmill.glb -> 1 template(s), tris=704
+PROPS: stone_lantern.glb -> 1 template(s), tris=3140
+PROPS: park_bench.glb -> 1 template(s), tris=4796
+PROPS: grass_pack_15.glb -> 1 template(s), tris=513
+PROPS: big_old_tree.glb -> 1 template(s), tris=31532
+PROPS: aztec_temple.glb -> 1 template(s), tris=24416
+PROPS: stone_pack.glb -> 20 template(s), tris=46704
+PROPS: hero_house_1.glb -> 1 template(s), tris=4742
+PROPS: hero_house_2.glb -> 1 template(s), tris=1979
+PROPS: hero_house_3.glb -> 1 template(s), tris=4278
+PROPS: hero_house_4.glb -> 1 template(s), tris=4503
+PROPS: hero_house_5.glb -> 1 template(s), tris=4690
+PROPS: hero_house_sweet.glb -> 1 template(s), tris=3700
+PROPS: hero_house_small.glb -> 1 template(s), tris=2012
+PROPS: apple_tree.glb -> 1 template(s), tris=2532
+PROPS: orange_tree.glb -> 1 template(s), tris=508
+PROPS: lemon_tree.glb -> 1 template(s), tris=14275
+PROPS: papaya_tree.glb -> 1 template(s), tris=7975
+PROPS: hero_flowers_pack.glb -> 1 template(s), tris=7200
+PROPS: hero_flowers_pack2.glb -> 1 template(s), tris=216
+PROPS: hero_street_lamp.glb -> 1 template(s), tris=852
+PROPS: hero_traffic_light.glb -> 1 template(s), tris=4128
+PROPS: hero_fire_hydrant.glb -> 1 template(s), tris=13812
+PROPS: palm_tree_v090.glb -> 1 template(s), tris=571
+PROPS: tropical_palm_tree.glb -> 1 template(s), tris=3460
+PROPS: willow_tree.glb -> 1 template(s), tris=6258
+PROPS: banana_plant.glb -> 1 template(s), tris=4342
+PROPS: pine_tree_v090.glb -> 1 template(s), tris=2173
+PROPS: cherry_blossom_tree.glb -> 1 template(s), tris=7920
+PROPS: bridge ramps segments=45 place_y=-2.6 banks E=11.2 W=5.1
+PROPS: city street frontage + lamps placed
+PROPS: city blocks houses=2447 glb_houses=594 street_trees=862
+PROPS: pines=240 palms=72
+PROPS: stylized_bush.glb instances=90
+PROPS: jungle_tree.glb instances=30
+PROPS: banana_tree_low_poly.glb instances=42
+PROPS: bamboo_bush.glb instances=192
+PROPS: fern_grass_02.glb instances=240
+PROPS: oak_tree.glb instances=156
+PROPS: birch_tree.glb instances=36
+PROPS: maple_tree.glb instances=7
+PROPS: palm_trees.glb instances=1
+PROPS: cluster palm_trees.glb instances=7
+PROPS: bush_simple.glb instances=450
+PROPS: bush_buxus.glb instances=150
+PROPS: cluster jungle_tree.glb instances=10
+PROPS: cluster banana_tree_low_poly.glb instances=15
+PROPS: cluster bamboo_bush.glb instances=27
+PROPS: cluster oak_tree.glb instances=17
+PROPS: cluster fern_grass_02.glb instances=60
+PROPS: cluster mango_tree.glb instances=7
+PROPS: cluster coconut_tree.glb instances=5
+PROPS: cluster jungle_tree.glb instances=2
+PROPS: cluster banana_tree_low_poly.glb instances=4
+PROPS: cluster bamboo_bush.glb instances=33
+PROPS: cluster fern_grass_02.glb instances=33
+PROPS: cluster oak_tree.glb instances=33
+PROPS: cluster mango_tree.glb instances=6
+PROPS: cluster bush_simple.glb instances=66
+PROPS: cluster coconut_tree.glb instances=5
+PROPS: cluster bush_buxus.glb instances=24
+PROPS: cluster fern_grass_02.glb instances=18
+PROPS: cluster bush_simple.glb instances=30
+PROPS: cluster bamboo_bush.glb instances=9
+PROPS: jungle village houses=8 path segments=4
+PROPS: cluster oak_tree.glb instances=4
+PROPS: cluster maple_tree.glb instances=1
+PROPS: cluster birch_tree.glb instances=2
+PROPS: cluster sakura_tree.glb instances=2
+PROPS: pine_tree.glb instances=210
+PROPS: pine_small.glb instances=90
+PROPS: cypress_tree.glb instances=30
+PROPS: rocks_lowpoly.glb instances=5
+PROPS: cluster pine_tree.glb instances=48
+PROPS: cluster pine_small.glb instances=24
+PROPS: cluster cypress_tree.glb instances=12
+PROPS: cluster pine_tree.glb instances=36
+PROPS: cluster pine_small.glb instances=12
+PROPS: cluster cypress_tree.glb instances=6
+PROPS: cluster rocks_lowpoly.glb instances=24
+PROPS: oak_tree.glb instances=54
+PROPS: birch_tree.glb instances=30
+PROPS: cypress_tree.glb instances=18
+PROPS: sakura_tree.glb instances=6
+PROPS: houses_free.glb instances=24
+PROPS: house_pack_8.glb instances=12
+PROPS: city_buildings.glb instances=9
+PROPS: city street GLB trees oak=144 cypress=88 palm=78
+PROPS: oak_tree.glb instances=54
+PROPS: birch_tree.glb instances=12
+PROPS: maple_tree.glb instances=4
+PROPS: tree_unknown.glb instances=12
+PROPS: oak_tree.glb instances=18
+PROPS: house_single.glb instances=21
+PROPS: cluster house_single.glb instances=14
+PROPS: cluster houses_free.glb instances=6
+PROPS: cluster house_single.glb instances=5
+PROPS: cluster houses_free.glb instances=2
+PROPS: cluster mango_tree.glb instances=10
+PROPS: cluster oak_tree.glb instances=7
+PROPS: cluster birch_tree.glb instances=4
+PROPS: cluster banana_tree_low_poly.glb instances=2
+PROPS: cluster coconut_tree.glb instances=4
+PROPS: grass_pack_9_vars.glb instances=1080
+PROPS: grass_pack_4pcs.glb instances=600
+PROPS: grass_patches.glb instances=24
+PROPS: flowers_daisies.glb instances=300
+PROPS: flowers_bunch.glb instances=36
+PROPS: flower_single.glb instances=36
+PROPS: rocks_lowpoly.glb instances=8
+PROPS: bush_simple.glb instances=2
+PROPS: rocks_lowpoly.glb instances=48
+PROPS: bush_simple.glb instances=19
+PROPS: cluster rocks_lowpoly.glb instances=5
+PROPS: cluster bush_simple.glb instances=5
+PROPS: cluster rocks_lowpoly.glb instances=5
+PROPS: cluster bush_simple.glb instances=5
+PROPS: cluster rocks_lowpoly.glb instances=5
+PROPS: cluster bush_simple.glb instances=5
+PROPS: cluster rocks_lowpoly.glb instances=5
+PROPS: cluster bush_simple.glb instances=5
+PROPS: cluster rocks_lowpoly.glb instances=5
+PROPS: cluster bush_simple.glb instances=5
+PROPS: cluster rocks_lowpoly.glb instances=6
+PROPS: cluster bush_simple.glb instances=6
+PROPS: street_lights instances=71
+PROPS: canopy layer instances=8799 tris=70392
+PROPS: medieval_house.glb instances=5
+PROPS: farmhouse.glb instances=4
+PROPS: log_cabin.glb instances=2
+PROPS: barn.glb instances=4
+PROPS: cluster medieval_house.glb instances=4
+PROPS: cluster farmhouse.glb instances=4
+PROPS: cluster log_cabin.glb instances=2
+PROPS: cluster barn.glb instances=3
+PROPS: cluster flowers_daisies.glb instances=300
+PROPS: cluster stylized_flowers_dandelions.glb instances=48
+PROPS: cluster flowers_bunch.glb instances=24
+PROPS: cluster stylized_grass_tuft.glb instances=480
+PROPS: cluster grass_pack_15.glb instances=90
+PROPS: cluster grass_pack_9_vars.glb instances=600
+PROPS: cluster flowers_daisies.glb instances=180
+PROPS: cluster stylized_flowers_dandelions.glb instances=24
+PROPS: cluster stylized_grass_tuft.glb instances=240
+PROPS: cluster grass_pack_9_vars.glb instances=300
+PROPS: cluster flowers_daisies.glb instances=180
+PROPS: cluster stylized_flowers_dandelions.glb instances=24
+PROPS: cluster stylized_grass_tuft.glb instances=240
+PROPS: cluster grass_pack_9_vars.glb instances=180
+PROPS: cluster flowers_daisies.glb instances=120
+PROPS: cluster stylized_grass_tuft.glb instances=180
+PROPS: cluster grass_pack_9_vars.glb instances=240
+PROPS: cluster oak_tree.glb instances=5
+PROPS: v060 meadow clusters placed
+PROPS: coconut_tree.glb instances=5
+PROPS: coconut_tree.glb instances=2
+PROPS: cluster coconut_tree.glb instances=7
+PROPS: cluster coconut_tree.glb instances=5
+PROPS: cluster coconut_tree.glb instances=5
+PROPS: mango_tree.glb instances=15
+PROPS: mango_tree.glb instances=9
+PROPS: mango_tree.glb instances=6
+PROPS: cluster big_old_tree.glb instances=1
+PROPS: stylized_grass_tuft.glb instances=600
+PROPS: grass_pack_15.glb instances=210
+PROPS: stylized_flowers_dandelions.glb instances=120
+PROPS: mixed stone_pack.glb instances=7 templates_used=16
+PROPS: mixed stone_pack.glb instances=7 templates_used=16
+PROPS: v060 placed
+PROPS: apple_tree.glb instances=15
+PROPS: orange_tree.glb instances=24
+PROPS: apple_tree.glb instances=12
+PROPS: orange_tree.glb instances=15
+PROPS: apple_tree.glb instances=6
+PROPS: orange_tree.glb instances=9
+PROPS: cluster papaya_tree.glb instances=4
+PROPS: cluster papaya_tree.glb instances=2
+PROPS: cluster papaya_tree.glb instances=2
+PROPS: cluster hero_flowers_pack2.glb instances=240
+PROPS: cluster hero_flowers_pack2.glb instances=120
+PROPS: hero_flowers_pack2.glb instances=180
+PROPS: v070 hero placed
+PROPS: cluster banana_plant.glb instances=15
+PROPS: cluster banana_plant.glb instances=9
+PROPS: banana_plant.glb instances=24
+PROPS: cluster tropical_palm_tree.glb instances=7
+PROPS: tropical_palm_tree.glb instances=5
+PROPS: cluster willow_tree.glb instances=2
+PROPS: cluster willow_tree.glb instances=2
+PROPS: cluster willow_tree.glb instances=2
+PROPS: cluster willow_tree.glb instances=2
+PROPS: cluster willow_tree.glb instances=2
+PROPS: cluster willow_tree.glb instances=4
+PROPS: palm_tree_v090.glb instances=17
+PROPS: palm_tree_v090.glb instances=3
+PROPS: cluster palm_tree_v090.glb instances=7
+PROPS: pine_tree_v090.glb instances=90
+PROPS: cluster pine_tree_v090.glb instances=24
+PROPS: pine_tree_v090.glb instances=12
+PROPS: cluster banana_plant.glb instances=5
+PROPS: cluster banana_plant.glb instances=4
+PROPS: v090 trees placed
+PROPS: v090 dirt roads placed
+PROPS: roof gables=44
+LOADTIME: stage=props (GLB merge + placement) ms=176600 total_ms=186700
+STREAM: chunks=9 +9 -0 player_chunk=(4, 4) ahead=(0, 0) r=1
+LOADTIME: stage=streamer first pass ms=736 total_ms=188310
+NPC: model low_poly_queenskings_guard_fixed.glb raw_h=19.54 scale=0.09 centre=(0.214011, -15.02503, -0.050947)
+NPC: Rahim (City Guard, low_poly_queenskings_guard_fixed.glb) at (10.0, 11.625, 1020.0) zone=City
+NPC: model the_noble_craftsman.glb raw_h=54.12 scale=0.03 centre=(-3.105649, -0.000413, 7.709169)
+NPC: Karim (Shopkeeper, the_noble_craftsman.glb) at (300.0, 11.77344, 1520.0) zone=City
+NPC: model simple_low-poly_woman_villager.glb raw_h=395.45 scale=0.0 centre=(0.0, 2.499842, 3.612171)
+NPC: Amina (Village Woman, simple_low-poly_woman_villager.glb) at (2880.0, 18.03125, 1180.0) zone=Village
+NPC: model desi_villager.glb raw_h=3.48 scale=0.52 centre=(0.11663, 0.001868, 0.072067)
+NPC: Sakib (Village Man, desi_villager.glb) at (2600.0, 17.0, 800.0) zone=Village
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=0.98 centre=(0.005119, 0.001098, -0.016232)
+NPC: Jamal (Farmer, low_poly_farmer_man.glb) at (2700.0, 28.10938, 500.0) zone=Village
+NPC: model fisherman_low_poly.glb raw_h=4.9 scale=0.37 centre=(0.120997, 0.004402, 0.261503)
+NPC: Rafiq (Fisherman, fisherman_low_poly.glb) at (-1800.0, 1.668945, 2850.0) zone=Coast
+NPC: model hiker.glb raw_h=182.03 scale=0.01 centre=(-0.242929, 0.0, 3.625519)
+NPC: Tenzing (Mountaineer, hiker.glb) at (0.0, 33.59375, -1750.0) zone=Mountain
+NPC: model the_adventurer.glb raw_h=212.01 scale=0.01 centre=(-265.3098, -185.7605, 7.091654)
+NPC: Arif (Jungle Explorer, the_adventurer.glb) at (-2500.0, 24.26562, -1000.0) zone=Jungle
+NPC: low-poly_cartoon_boy_character.glb degenerate h=0.03531722351909 — resetting 0.01 ancestor scale
+NPC: reset scale on 1ac3e80c427a4bbcb7c8d4b554ba62da_fbx
+NPC: model low-poly_cartoon_boy_character.glb raw_h=3.53 scale=0.35 centre=(-0.003667, 4.385011, -0.060342)
+NPC: Rafi (Village Child, low-poly_cartoon_boy_character.glb) at (2750.0, 20.25, 900.0) zone=Village
+NPC: model old_village_granny.glb raw_h=3.07 scale=0.52 centre=(-0.028318, -3.162714, -0.004436)
+NPC: Dadi (Village Elder, old_village_granny.glb) at (2930.0, 17.01562, 1240.0) zone=Village
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=0.95 centre=(0.005119, 0.001098, -0.016232)
+NPC: model desi_villager.glb raw_h=3.48 scale=0.5 centre=(0.11663, 0.001868, 0.072067)
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=1.0 centre=(0.005119, 0.001098, -0.016232)
+NPC: low-poly_cartoon_boy_character.glb degenerate h=0.03531722351909 — resetting 0.01 ancestor scale
+NPC: reset scale on 1ac3e80c427a4bbcb7c8d4b554ba62da_fbx
+NPC: model low-poly_cartoon_boy_character.glb raw_h=3.53 scale=0.35 centre=(-0.003667, 4.385011, -0.060342)
+NPC: low-poly_cartoon_boy_character.glb degenerate h=0.03531722351909 — resetting 0.01 ancestor scale
+NPC: reset scale on 1ac3e80c427a4bbcb7c8d4b554ba62da_fbx
+NPC: model low-poly_cartoon_boy_character.glb raw_h=3.53 scale=0.36 centre=(-0.003667, 4.385011, -0.060342)
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=0.94 centre=(0.005119, 0.001098, -0.016232)
+NPC: low-poly_cartoon_boy_character.glb degenerate h=0.03531722351909 — resetting 0.01 ancestor scale
+NPC: reset scale on 1ac3e80c427a4bbcb7c8d4b554ba62da_fbx
+NPC: model low-poly_cartoon_boy_character.glb raw_h=3.53 scale=0.33 centre=(-0.003667, 4.385011, -0.060342)
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=0.98 centre=(0.005119, 0.001098, -0.016232)
+NPC: low-poly_cartoon_boy_character.glb degenerate h=0.03531722351909 — resetting 0.01 ancestor scale
+NPC: reset scale on 1ac3e80c427a4bbcb7c8d4b554ba62da_fbx
+NPC: model low-poly_cartoon_boy_character.glb raw_h=3.53 scale=0.35 centre=(-0.003667, 4.385011, -0.060342)
+NPC: low-poly_cartoon_boy_character.glb degenerate h=0.03531722351909 — resetting 0.01 ancestor scale
+NPC: reset scale on 1ac3e80c427a4bbcb7c8d4b554ba62da_fbx
+NPC: model low-poly_cartoon_boy_character.glb raw_h=3.53 scale=0.33 centre=(-0.003667, 4.385011, -0.060342)
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=0.97 centre=(0.005119, 0.001098, -0.016232)
+NPC: low-poly_cartoon_boy_character.glb degenerate h=0.03531722351909 — resetting 0.01 ancestor scale
+NPC: reset scale on 1ac3e80c427a4bbcb7c8d4b554ba62da_fbx
+NPC: model low-poly_cartoon_boy_character.glb raw_h=3.53 scale=0.36 centre=(-0.003667, 4.385011, -0.060342)
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=0.98 centre=(0.005119, 0.001098, -0.016232)
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=0.91 centre=(0.005119, 0.001098, -0.016232)
+NPC: model desi_villager.glb raw_h=3.48 scale=0.47 centre=(0.11663, 0.001868, 0.072067)
+NPC: model desi_villager.glb raw_h=3.48 scale=0.49 centre=(0.11663, 0.001868, 0.072067)
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=0.95 centre=(0.005119, 0.001098, -0.016232)
+NPC: low-poly_cartoon_boy_character.glb degenerate h=0.03531722351909 — resetting 0.01 ancestor scale
+NPC: reset scale on 1ac3e80c427a4bbcb7c8d4b554ba62da_fbx
+NPC: model low-poly_cartoon_boy_character.glb raw_h=3.53 scale=0.34 centre=(-0.003667, 4.385011, -0.060342)
+NPC: low-poly_cartoon_boy_character.glb degenerate h=0.03531722351909 — resetting 0.01 ancestor scale
+NPC: reset scale on 1ac3e80c427a4bbcb7c8d4b554ba62da_fbx
+NPC: model low-poly_cartoon_boy_character.glb raw_h=3.53 scale=0.33 centre=(-0.003667, 4.385011, -0.060342)
+NPC: model desi_villager.glb raw_h=3.48 scale=0.48 centre=(0.11663, 0.001868, 0.072067)
+NPC: pedestrians spawned=20
+NPC: model woman_walking.glb raw_h=1735.89 scale=0.0 centre=(-0.000061, -867.9454, 851.9656)
+NPC: beach Maya (Beach Walker, woman_walking.glb) at (-1802.799, 0.828606, 2706.065)
+NPC: model male_character_ps1.glb raw_h=32.02 scale=0.06 centre=(0.0, -18.57607, -95.54282)
+NPC: beach Arman (Beach Stroller, male_character_ps1.glb) at (-1680.0, 3.365234, 2920.0)
+NPC: model low_poly_african_girl.glb raw_h=2.5 scale=0.66 centre=(0.0, -1.211156, -0.019261)
+NPC: beach Nusrat (Beach Girl, low_poly_african_girl.glb) at (-1830.0, 1.178711, 2850.0)
+NPC: model child_base_model.glb raw_h=4.43 scale=0.28 centre=(0.0, -0.003897, -0.117736)
+NPC: beach Tanvir (Beach Boy, child_base_model.glb) at (-1650.0, 5.324219, 2820.0)
+NPC: model man_sitting.glb raw_h=3.53 scale=0.51 centre=(0.000966, 0.0, 0.086237)
+NPC: beach Kalam (Beach Sitter, man_sitting.glb) at (-1836.0, 1.06543, 2800.8)
+NPC: model volleyball_player.glb raw_h=1168.67 scale=0.0 centre=(0.000011, -831.2816, 22.76271)
+NPC: model volleyball_player.glb raw_h=1168.67 scale=0.0 centre=(0.000011, -831.2816, 22.76271)
+NPC: volleyball court at (-1750.0, 2.173828, 2880.0)
+NPC: beach people spawned=7
+NPC: lowered guard shoulder Shoulder.l_17
+NPC: lowered guard shoulder Shoulder.r_29
+NPC: lowered shoulder mixamorig_LeftShoulder_010 on NPC_Tenzing
+NPC: lowered shoulder mixamorig_RightShoulder_034 on NPC_Tenzing
+NPC: Dadi playing anim ArmatureAction_001
+MISSIONS: herbs placed=5
+BOARD: ready, open button at top-left, panel centred 720.0x640.0
+EFFECTS: mission chimes = REAL recording (mission_complete.ogg) for accept/progress/complete
+EFFECTS: ready, quality=1
+EFFECTS: accept burst at (10.0, 11.625, 1020.0)
+SOUND: ducking --10.0 dB for chime
+MISSIONS: 300 missions ready (6 original + 94 generated + 200 new), active=Welcome to the City
+ACTIVITIES: built — fishing, bazaar x3, playground, viewpoint
+LOADTIME: stage=npcs+missions+activities ms=3229 total_ms=192506
+EFFECTS: beacon beam tamed 40m -> 8m (missions.gd owns the beacon; runtime tame only)
+WARNING: Volumetric fog is only available when using the Forward+ renderer.
+     at: environment_set_volumetric_fog (servers/rendering/storage/environment_storage.cpp:458)
+     GDScript backtrace (most recent call first):
+         [0] _apply_cinematic_fx (res://scripts/world.gd:716)
+         [1] apply_quality (res://scripts/world.gd:695)
+         [2] build (res://scripts/world.gd:223)
+WORLD: cinematic fx quality=Medium volfog=true ssao=true glow=true ssr=false
+WORLD: quality=Medium density=0.6
+WORLD: texture_quality=Med tex_bytes=4980736
+WORLD: shadow_quality=-1 sun.shadow_enabled=true
+WORLD: cloud_density=-1 clouds_visible=true groups=18
+NPC: pedestrians=14 (target 14)
+WORLD: npc_density=-1 pedestrians=14
+LOADTIME: stage=apply_quality+textures+extra ms=32 total_ms=193426
+LOADTIME: build DONE total_ms=193432
+LOADTIME: first build awaited ms=193433
+FIXES: world built in  193 s
+CARS: parked V12 Goblin at (3.6, 11.73875, 1048.0) ground=11.71875
+CARS: parked Ferrari Roma at (3.6, 11.63563, 1024.0) ground=11.6156253814697
+CARS: parked Porsche 911 at (-3.6, 11.645, 1036.0) ground=11.625
+CARS: parked Off-Road Jeep at (-3.6, 11.88563, 1060.0) ground=11.8656253814697
+CARS: bridge deck built river_x=-1712.5 place_y=-2.61 deck_ends=16.89 deck_centre=6.29 banks E=11.41 W=7.29 riverbed=-3.61 boxes E=20 W=25 (smoothed)
+CARS: manager ready, garage pick=goblin
+DAYNIGHT: setup time=10:00 night=false clouds=true moon=true water_mat=true
+STREAM: chunks=9 +3 -3 player_chunk=(4, 5) ahead=(0, 0) r=1
+WORLD: cinematic fx quality=Medium volfog=true ssao=true glow=true ssr=false
+WORLD: quality=Medium density=0.6
+WORLD: texture_quality=Low tex_bytes=720896
+WORLD: cinematic fx quality=Medium volfog=true ssao=true glow=true ssr=false
+WORLD: quality=Medium density=0.6
+WORLD: fps_booster=false
+WORLD: shadow_quality=-1 sun.shadow_enabled=true
+WORLD: cloud_density=-1 clouds_visible=true groups=18
+NPC: pedestrians=14 (target 14)
+WORLD: npc_density=-1 pedestrians=14
+PROPS: bridge ramps segments=45 place_y=-2.6 banks E=11.2 W=5.1
+PROPS: city street frontage + lamps placed
+PROPS: city blocks houses=2447 glb_houses=594 street_trees=862
+PROPS: pines=140 palms=42
+PROPS: stylized_bush.glb instances=53
+PROPS: jungle_tree.glb instances=18
+PROPS: banana_tree_low_poly.glb instances=25
+PROPS: bamboo_bush.glb instances=112
+PROPS: fern_grass_02.glb instances=140
+PROPS: oak_tree.glb instances=91
+PROPS: birch_tree.glb instances=21
+PROPS: maple_tree.glb instances=2
+PROPS: palm_trees.glb instances=1
+PROPS: cluster palm_trees.glb instances=4
+PROPS: bush_simple.glb instances=263
+PROPS: bush_buxus.glb instances=88
+PROPS: cluster jungle_tree.glb instances=6
+PROPS: cluster banana_tree_low_poly.glb instances=9
+PROPS: cluster bamboo_bush.glb instances=16
+PROPS: cluster oak_tree.glb instances=10
+PROPS: cluster fern_grass_02.glb instances=35
+PROPS: cluster mango_tree.glb instances=4
+PROPS: cluster coconut_tree.glb instances=3
+PROPS: cluster jungle_tree.glb instances=1
+PROPS: cluster banana_tree_low_poly.glb instances=2
+PROPS: cluster bamboo_bush.glb instances=19
+PROPS: cluster fern_grass_02.glb instances=19
+PROPS: cluster oak_tree.glb instances=19
+PROPS: cluster mango_tree.glb instances=4
+PROPS: cluster bush_simple.glb instances=39
+PROPS: cluster coconut_tree.glb instances=3
+PROPS: cluster bush_buxus.glb instances=14
+PROPS: cluster fern_grass_02.glb instances=11
+PROPS: cluster bush_simple.glb instances=18
+PROPS: cluster bamboo_bush.glb instances=5
+PROPS: jungle village houses=8 path segments=4
+PROPS: cluster oak_tree.glb instances=2
+PROPS: cluster maple_tree.glb instances=1
+PROPS: cluster birch_tree.glb instances=1
+PROPS: cluster sakura_tree.glb instances=1
+PROPS: pine_tree.glb instances=122
+PROPS: pine_small.glb instances=53
+PROPS: cypress_tree.glb instances=18
+PROPS: rocks_lowpoly.glb instances=3
+PROPS: cluster pine_tree.glb instances=28
+PROPS: cluster pine_small.glb instances=14
+PROPS: cluster cypress_tree.glb instances=7
+PROPS: cluster pine_tree.glb instances=21
+PROPS: cluster pine_small.glb instances=7
+PROPS: cluster cypress_tree.glb instances=4
+PROPS: cluster rocks_lowpoly.glb instances=14
+PROPS: oak_tree.glb instances=31
+PROPS: birch_tree.glb instances=18
+PROPS: cypress_tree.glb instances=11
+PROPS: sakura_tree.glb instances=4
+PROPS: houses_free.glb instances=14
+PROPS: house_pack_8.glb instances=7
+PROPS: city_buildings.glb instances=5
+PROPS: city street GLB trees oak=144 cypress=88 palm=78
+PROPS: oak_tree.glb instances=31
+PROPS: birch_tree.glb instances=7
+PROPS: maple_tree.glb instances=2
+PROPS: tree_unknown.glb instances=7
+PROPS: oak_tree.glb instances=11
+PROPS: house_single.glb instances=12
+PROPS: cluster house_single.glb instances=8
+PROPS: cluster houses_free.glb instances=4
+PROPS: cluster house_single.glb instances=3
+PROPS: cluster houses_free.glb instances=1
+PROPS: cluster mango_tree.glb instances=6
+PROPS: cluster oak_tree.glb instances=4
+PROPS: cluster birch_tree.glb instances=2
+PROPS: cluster banana_tree_low_poly.glb instances=1
+PROPS: cluster coconut_tree.glb instances=2
+PROPS: grass_pack_9_vars.glb instances=630
+PROPS: grass_pack_4pcs.glb instances=350
+PROPS: grass_patches.glb instances=14
+PROPS: flowers_daisies.glb instances=175
+PROPS: flowers_bunch.glb instances=21
+PROPS: flower_single.glb instances=21
+PROPS: rocks_lowpoly.glb instances=3
+PROPS: bush_simple.glb instances=2
+PROPS: rocks_lowpoly.glb instances=28
+PROPS: bush_simple.glb instances=14
+PROPS: cluster rocks_lowpoly.glb instances=3
+PROPS: cluster bush_simple.glb instances=3
+PROPS: cluster rocks_lowpoly.glb instances=3
+PROPS: cluster bush_simple.glb instances=3
+PROPS: cluster rocks_lowpoly.glb instances=3
+PROPS: cluster bush_simple.glb instances=3
+PROPS: cluster rocks_lowpoly.glb instances=3
+PROPS: cluster bush_simple.glb instances=3
+PROPS: cluster rocks_lowpoly.glb instances=3
+PROPS: cluster bush_simple.glb instances=3
+PROPS: cluster rocks_lowpoly.glb instances=4
+PROPS: cluster bush_simple.glb instances=4
+PROPS: street_lights instances=48
+PROPS: canopy layer instances=5043 tris=40344
+PROPS: medieval_house.glb instances=3
+PROPS: farmhouse.glb instances=2
+PROPS: log_cabin.glb instances=1
+PROPS: barn.glb instances=2
+PROPS: cluster medieval_house.glb instances=2
+PROPS: cluster farmhouse.glb instances=2
+PROPS: cluster log_cabin.glb instances=1
+PROPS: cluster barn.glb instances=2
+PROPS: cluster flowers_daisies.glb instances=175
+PROPS: cluster stylized_flowers_dandelions.glb instances=28
+PROPS: cluster flowers_bunch.glb instances=14
+PROPS: cluster stylized_grass_tuft.glb instances=280
+PROPS: cluster grass_pack_15.glb instances=53
+PROPS: cluster grass_pack_9_vars.glb instances=350
+PROPS: cluster flowers_daisies.glb instances=105
+PROPS: cluster stylized_flowers_dandelions.glb instances=14
+PROPS: cluster stylized_grass_tuft.glb instances=140
+PROPS: cluster grass_pack_9_vars.glb instances=175
+PROPS: cluster flowers_daisies.glb instances=105
+PROPS: cluster stylized_flowers_dandelions.glb instances=14
+PROPS: cluster stylized_grass_tuft.glb instances=140
+PROPS: cluster grass_pack_9_vars.glb instances=105
+PROPS: cluster flowers_daisies.glb instances=70
+PROPS: cluster stylized_grass_tuft.glb instances=105
+PROPS: cluster grass_pack_9_vars.glb instances=140
+PROPS: cluster oak_tree.glb instances=3
+PROPS: v060 meadow clusters placed
+PROPS: coconut_tree.glb instances=4
+PROPS: coconut_tree.glb instances=1
+PROPS: cluster coconut_tree.glb instances=4
+PROPS: cluster coconut_tree.glb instances=3
+PROPS: cluster coconut_tree.glb instances=3
+PROPS: mango_tree.glb instances=9
+PROPS: mango_tree.glb instances=5
+PROPS: mango_tree.glb instances=4
+PROPS: cluster big_old_tree.glb instances=1
+PROPS: stylized_grass_tuft.glb instances=350
+PROPS: grass_pack_15.glb instances=122
+PROPS: stylized_flowers_dandelions.glb instances=70
+PROPS: mixed stone_pack.glb instances=4 templates_used=16
+PROPS: mixed stone_pack.glb instances=4 templates_used=16
+PROPS: v060 placed
+PROPS: apple_tree.glb instances=9
+PROPS: orange_tree.glb instances=14
+PROPS: apple_tree.glb instances=7
+PROPS: orange_tree.glb instances=9
+PROPS: apple_tree.glb instances=4
+PROPS: orange_tree.glb instances=5
+PROPS: cluster papaya_tree.glb instances=2
+PROPS: cluster papaya_tree.glb instances=1
+PROPS: cluster papaya_tree.glb instances=1
+PROPS: cluster hero_flowers_pack2.glb instances=140
+PROPS: cluster hero_flowers_pack2.glb instances=70
+PROPS: hero_flowers_pack2.glb instances=105
+PROPS: v070 hero placed
+PROPS: cluster banana_plant.glb instances=9
+PROPS: cluster banana_plant.glb instances=5
+PROPS: banana_plant.glb instances=14
+PROPS: cluster tropical_palm_tree.glb instances=4
+PROPS: tropical_palm_tree.glb instances=3
+PROPS: cluster willow_tree.glb instances=1
+PROPS: cluster willow_tree.glb instances=1
+PROPS: cluster willow_tree.glb instances=1
+PROPS: cluster willow_tree.glb instances=1
+PROPS: cluster willow_tree.glb instances=1
+PROPS: cluster willow_tree.glb instances=2
+PROPS: palm_tree_v090.glb instances=12
+PROPS: palm_tree_v090.glb instances=1
+PROPS: cluster palm_tree_v090.glb instances=4
+PROPS: pine_tree_v090.glb instances=53
+PROPS: cluster pine_tree_v090.glb instances=14
+PROPS: pine_tree_v090.glb instances=7
+PROPS: cluster banana_plant.glb instances=3
+PROPS: cluster banana_plant.glb instances=2
+PROPS: v090 trees placed
+PROPS: v090 dirt roads placed
+PROPS: roof gables=44
+PROPS: rebuilt prop_scale=0.35 mm_buckets=798 inst_chunks=33 mesh_chunks=43
+STREAM: chunks=9 +9 -0 player_chunk=(4, 5) ahead=(0, 0) r=1
+STREAM: rebuilt chunks at density=0.35 radius=1 eff_radius=1 ultra=false
+WORLD: cinematic fx quality=Low volfog=false ssao=false glow=false ssr=false
+WORLD: quality=Low density=0.35
+WORLD: texture_quality=Low tex_bytes=720896
+NPC: pedestrians=8 (target 8)
+WORLD: cinematic fx quality=Low volfog=false ssao=false glow=false ssr=false
+WORLD: quality=Low density=0.35
+WORLD: fps_booster=false
+WORLD: shadow_quality=-1 sun.shadow_enabled=false
+WORLD: cloud_density=-1 clouds_visible=true groups=18
+NPC: pedestrians=8 (target 8)
+WORLD: npc_density=-1 pedestrians=8
+HUD: graphics quality=Low res_scale=1.0 booster=false dynamic=true textures=Low viewport_scale=1.0
+WORLD: cinematic fx quality=Low volfog=false ssao=false glow=false ssr=false
+WORLD: quality=Low density=0.35
+WORLD: texture_quality=Low tex_bytes=720896
+NPC: pedestrians=8 (target 8)
+WORLD: cinematic fx quality=Low volfog=false ssao=false glow=false ssr=false
+WORLD: quality=Low density=0.35
+WORLD: fps_booster=false
+WORLD: shadow_quality=-1 sun.shadow_enabled=false
+WORLD: cloud_density=-1 clouds_visible=true groups=18
+NPC: pedestrians=8 (target 8)
+WORLD: npc_density=-1 pedestrians=8
+HUD: graphics quality=Low res_scale=1.0 booster=false dynamic=true textures=Low viewport_scale=1.0
+WORLD: cinematic fx quality=Low volfog=false ssao=false glow=false ssr=false
+WORLD: quality=Low density=0.35
+WORLD: fps_booster=false
+SOUND: crossfade -> 'city' (2.5s)
+SOUND: zone=City night=false primary=city layer=
+CARS: entered porsche
+FIXES: PASS  entered Porsche by id
+FIXES: PASS  car manager driving
+FIXES: porsche window_nodes= 1  cam_interior= (-0.42, 1.1, -0.2)
+FIXES: PASS  glass nodes collected (>=1)
+FIXES: PASS  interior camera current
+FIXES: PASS  glass hidden in interior view
+STREAM: chunks=9 +3 -3 player_chunk=(3, 5) ahead=(0, 0) r=1
+STREAM: chunks=9 +3 -3 player_chunk=(3, 5) ahead=(0, 1) r=1
+SOUND: duck released
+FIXES: driving top_speed= 41.2
+FIXES: PASS  car reached > 40 km/h while driving   top=41.2
+HOME: cine backdrop -> res://assets/ui/backdrop_meadow.png
+FIXES: shot  v100_final_porsche_interior_fixed  err= 0  size= (1920, 1080)
+FIXES: PASS  shot saved v100_final_porsche_interior_fixed
+FIXES: interior windshield-band mean RGB sum= 1.94
+FIXES: PASS  windshield band not black (mean > 0.08)   mean=1.94
+STREAM: chunks=9 +3 -3 player_chunk=(3, 5) ahead=(0, 0) r=1
+SOUND: crossfade done, now playing 'city'
+FIXES: PASS  glass restored in chase view
+FIXES: shot  v100_final_porsche_chase_fixed  err= 0  size= (1920, 1080)
+FIXES: PASS  shot saved v100_final_porsche_chase_fixed
+CARS: exited at (-0.771966, 12.70942, 1046.806)
+FIXES: banner pos= (280.0, 552.0)  size= (720.0, 34.0)  font= 20
+FIXES: PASS  banner font is 20
+FIXES: PASS  banner y is 552 (bottom band)
+FIXES: PASS  banner width is 720
+FIXES: shot  v100_final_banner_fixed  err= 0  size= (1920, 1080)
+FIXES: PASS  shot saved v100_final_banner_fixed
+FIXES: SUMMARY pass= 14  fail= 0   PASS

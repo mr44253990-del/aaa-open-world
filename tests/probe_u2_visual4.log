@@ -1,0 +1,12 @@
+U2BV4: VERIFY started (visual fixes round 4)
+U2BV4: world built in  32 s
+U2BV4: PASS  viewpoint photo retaken photos=1
+U2BV4: photo luminance stddev= 0.22701578728706  (blur photos scored 0.14-0.16)
+U2BV4: PASS  viewpoint photo is a real vista, not a blur (stddev > 0.17) stddev=0.22701578728706
+U2BV4: PASS  clouds restored after photo visible=true
+U2BV4: shot  v100_u2d_viewpoint  err= 0  size= (1920, 1080)
+U2BV4: PASS  screenshot saved v100_u2d_viewpoint
+U2BV4: shot  v100_u2d_playground  err= 0  size= (1920, 1080)
+U2BV4: PASS  screenshot saved v100_u2d_playground
+U2BV4: SUMMARY pass=5 fail=0
+U2BV4: DONE fails=  0

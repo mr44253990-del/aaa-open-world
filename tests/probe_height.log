@@ -1,0 +1,12 @@
+HPROBE: CAL city plaza analytic=12.0 measured=12.0 diff=0.0
+HPROBE: CAL village analytic=14.01 measured=14.0 diff=0.01
+HPROBE: CAL jungle analytic=24.27 measured=24.3 diff=-0.03
+HPROBE: CAL beach analytic=1.75 measured=1.8 diff=-0.05
+HPROBE: CAL lighthouse (dry, mission 4) analytic=0.76 measured=1.0 diff=-0.24
+HPROBE: CAL old West Beach (run 2) analytic=-3.13 measured=-3.125 diff=0.0
+HPROBE: CAL old South Pier (run 1) analytic=-4.43 measured=-4.434 diff=0.0
+HPROBE: CAL old Banana Grove (run 1) analytic=-2.35 measured=-2.344 diff=0.0
+HPROBE: CAL old Fishing Spot (run 1) analytic=-1.87 measured=-1.865 diff=0.0
+HPROBE: West Beach (-1650,2950) analytic=3.8 dry=true
+HPROBE: checked=125 bad=0 worst=0.76 at gen_34
+HPROBE: PASS all targets on dry land

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://u3w2_repaint_slab"]
+
+[ext_resource type="Script" path="res://tests/repaint_u3_w2_slab.gd" id="1"]
+
+[node name="RepaintU3W2Slab" type="Node"]
+script = ExtResource("1")

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://u4jungle_repaint"]
+
+[ext_resource type="Script" path="res://tests/repaint_u4_jungle.gd" id="1"]
+
+[node name="RepaintU4Jungle" type="Node"]
+script = ExtResource("1")

@@ -1,0 +1,67 @@
+LIVING-PROBE: v0.9.0 Update 2 living world — started
+LIVING-PROBE: PASS file woman_walking.glb exists | res://assets/npcs/woman_walking.glb
+LIVING-PROBE: PASS file woman_walking.glb loads as PackedScene
+LIVING-PROBE: PASS file male_character_ps1.glb exists | res://assets/npcs/male_character_ps1.glb
+LIVING-PROBE: PASS file male_character_ps1.glb loads as PackedScene
+LIVING-PROBE: PASS file low_poly_african_girl.glb exists | res://assets/npcs/low_poly_african_girl.glb
+LIVING-PROBE: PASS file low_poly_african_girl.glb loads as PackedScene
+LIVING-PROBE: PASS file child_base_model.glb exists | res://assets/npcs/child_base_model.glb
+LIVING-PROBE: PASS file child_base_model.glb loads as PackedScene
+LIVING-PROBE: PASS file man_sitting.glb exists | res://assets/npcs/man_sitting.glb
+LIVING-PROBE: PASS file man_sitting.glb loads as PackedScene
+LIVING-PROBE: PASS file volleyball_player.glb exists | res://assets/npcs/volleyball_player.glb
+LIVING-PROBE: PASS file volleyball_player.glb loads as PackedScene
+LIVING-PROBE: PASS DayNight node created by Main
+LIVING-PROBE: PASS Sound node still created by Main
+LIVING-PROBE: world built in 75s
+LIVING-PROBE: PASS beach people spawned (5 + 2 volleyball) | got 7
+LIVING-PROBE: PASS all beach people on land (y >= 0.5) | min y=0.60
+LIVING-PROBE: PASS beach behaviours: walk/run/sit/volley present | { "walk": 3, "run": 1, "sit": 1, "volley": 2 }
+LIVING-PROBE: PASS volleyball ball exists
+LIVING-PROBE: PASS volleyball ball moves | moved 2.71 m
+LIVING-PROBE: PASS quest NPC Karim still present
+LIVING-PROBE: PASS quest NPC Arif still present
+LIVING-PROBE: PASS quest NPC Rahim still present
+LIVING-PROBE: PASS Clouds node exists with 18 billboards | got 18
+LIVING-PROBE: PASS Moon billboard exists
+LIVING-PROBE: PASS Moon hidden at day (10:00 start)
+LIVING-PROBE: PASS clouds drift with the wind | x 2178.8 -> 2196.9
+LIVING-PROBE: PASS water has shader material
+LIVING-PROBE: PASS noon sun bright (energy ~1.45) | energy=1.45
+LIVING-PROBE: PASS noon sky top is blue | (0.22, 0.48, 0.88, 1.0)
+LIVING-PROBE: PASS midnight light dim like moon (energy ~0.18) | energy=0.18
+LIVING-PROBE: PASS midnight sky top is dark | (0.015, 0.03, 0.08, 1.0)
+LIVING-PROBE: PASS water glint follows sun/moon colour (changes day->night) | noon=(1.0, 0.96, 0.88, 1.0) night=(0.55, 0.65, 1.0, 1.0)
+LIVING-PROBE: PASS moon visible at night
+LIVING-PROBE: PASS 20:00 is night
+LIVING-PROBE: PASS beach empties at night
+LIVING-PROBE: PASS only 3 night walkers out after dark | visible=3
+LIVING-PROBE: PASS Karim shop sign CLOSED at night | got 'CLOSED'
+LIVING-PROBE: PASS Karim stays at post at night (quest-safe)
+LIVING-PROBE: PASS Amina leaves her post at night (to_home/home) | mode=to_home
+LIVING-PROBE: PASS danger active after trigger
+LIVING-PROBE: PASS 3 stalkers spawned | got 3
+LIVING-PROBE: PASS sound danger flag set
+LIVING-PROBE: PASS drone player running (real recording)
+LIVING-PROBE: nearest stalker 58.7 m (flashlight off)
+LIVING-PROBE: PASS stalkers approach with flashlight off | 58.7 -> 47.2 m
+LIVING-PROBE: PASS stalkers flee from the flashlight | 47.2 -> 55.6 m
+LIVING-PROBE: PASS night drone audible during danger | drone=-14.0 dB
+LIVING-PROBE: PASS flashlight node is a SpotLight3D
+LIVING-PROBE: PASS flashlight off = 0 energy
+LIVING-PROBE: PASS flashlight toggle on | energy=3.0
+LIVING-PROBE: PASS flashlight toggle off again
+LIVING-PROBE: at beach water_dist=60 m att=-1.5 dB primary='waves_calm'
+LIVING-PROBE: PASS waves near at the beach (dist < 100 m) | dist=60
+LIVING-PROBE: PASS waves unattenuated at the beach | att=-1.5 dB
+LIVING-PROBE: PASS beach zone plays calm waves | got 'waves_calm'
+LIVING-PROBE: in city water_dist=400 m att=-45.0 dB
+LIVING-PROBE: PASS waves fully faded in the city (dist 400 m) | dist=400
+LIVING-PROBE: PASS waves attenuation -45 dB in the city | att=-45.0 dB
+LIVING-PROBE: PASS 07:00 is day again
+LIVING-PROBE: PASS stalkers cleared at dawn
+LIVING-PROBE: PASS danger cleared at dawn
+LIVING-PROBE: PASS beach people back at dawn
+LIVING-PROBE: PASS shop sign OPEN again at dawn | got 'OPEN'
+LIVING-PROBE: PASS moon hidden again at dawn
+LIVING-PROBE: DONE pass=61 fail=0

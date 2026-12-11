@@ -1,0 +1,14 @@
+CINE-A2: started (DoF re-verify + golden retake)
+CINE-A2: world built in  77 s
+CINE-A2: PASS  cinematic camera attributes present
+CINE-A2: PASS  attributes are CameraAttributesPractical
+CINE-A2: PASS  DoF far enabled
+CINE-A2: PASS  DoF far distance 60 (default)
+CINE-A2: PASS  DoF far transition 40 (default)
+CINE-A2: PASS  DoF near disabled
+CINE-A2: PASS  DoF amount 0.12
+CINE-A2: PASS  player camera has NO DoF attributes
+CINE-A2: PASS  golden orbit far blur starts past subject (676 m)   far=676.0
+CINE-A2: shot  compare_v100_final_golden  err= 0  size= (1920, 1080)
+CINE-A2: shot  compare_v100_final_peak  err= 0  size= (1920, 1080)
+CINE-A2: SUMMARY pass= 11  fail= 0   PASS

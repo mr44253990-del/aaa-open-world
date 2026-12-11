@@ -1,0 +1,7 @@
+PROBE: glb=res://assets/sketchfab/banana_plant.glb
+PROBE: scene loaded ok
+PROBE: meshes=5 materials=5 with_albedo_tex=5 null_albedo_tex=0
+PROBE: sample tex path: res://assets/sketchfab/banana_plant_12.png
+PROBE: sample tex path: res://assets/sketchfab/banana_plant_9.png
+PROBE: sample tex path: res://assets/sketchfab/banana_plant_6.png
+PROBE: RESULT TEXTURES_OK

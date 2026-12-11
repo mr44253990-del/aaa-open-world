@@ -1,0 +1,32 @@
+V090: verifier run started (Update 2, Medium, full build) mode= daynight
+V090: world built in  91 s
+V090: elapsed at build done:  91 s
+V090: viewport= (1280.0, 720.0)  day_night= true  defs= 300
+V090: PASS  300 mission defs got=300
+V090: PASS  day/night node exists
+V090: PASS  start hour is morning (10:00) hour=10.00241272
+V090: mode= daynight
+V090: CLOCK RATE wall= 32.294 s frames= 4  delta_sum= 0.535917 s
+V090: CLOCK RATE hour  10.00241272  ->  10.01313106  observed= 0.00033189880473  h/s
+V090: set 19:00, hour= 19.0  is_night= false
+V090: dusk watch t+ 5 s hour= 19.0028610266667  night= false  nf= 0.74328022368945
+V090: dusk watch t+ 10 s hour= 19.0053559066667  night= false  nf= 0.74548870640575
+V090: dusk watch t+ 15 s hour= 19.0080119133333  night= false  nf= 0.74783360749202
+V090: dusk watch t+ 20 s hour= 19.0109063533333  night= false  nf= 0.7503816422506
+V090: dusk watch t+ 25 s hour= 19.0134662666667  night= false  nf= 0.75262871275212
+V090: dusk watch t+ 30 s hour= 19.0160128933333  night= false  nf= 0.7548580293483
+V090: FAIL  day->night transition happens (19:00 -> night) hour=19.0160128933333
+V090: jumped to 20:00, is_night= true  nf= 1.0  hour= 20.0026556866667
+V090: PASS  night state via set_time jump (20:00 = night) hour=20.0026556866667
+V090: at night beach_count= 7  night_factor= 1.0
+V090: FAIL  beach empties at night beach=7
+V090: PASS  night is dark (night_factor high) nf=1.0
+V090: PASS  flashlight toggles on (energy > 0) on=true
+V090: shot  v090_night_flashlight  err= 0  size= (1920, 1080)
+V090: PASS  screenshot saved v090_night_flashlight err=0 size=(1920, 1080)
+V090: night danger seen within 45 s wall:  false  danger_active= false  (timer runs on engine delta; W4 probe proved the trigger)
+V090: jumped to 05:00, is_night= true  hour= 5.00283036
+V090: FAIL  night->day transition happens (05:00 -> day) hour=5.00283036
+V090: back to day, hour= 10.0
+V090: SUMMARY pass= 7  fail= 3  gold= 0  active_idx= 0
+V090: DONE fails=  3

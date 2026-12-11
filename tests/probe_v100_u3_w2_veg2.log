@@ -1,0 +1,132 @@
+U3W2VEG2: audit+before run started (v1.0.0 Update 3 W2, Medium)
+U3W2VEG2: world built in  111 s
+U3W2VEG2: --- template AABBs (vegetation, exact) ---
+U3W2VEG2: TPL  handpainted_pine_tree.glb  groups= 1  aabb_pos_y=0.000  end_y=12.000  size_y=12.000  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  palm_trees.glb  groups= 4  aabb_pos_y=0.000  end_y=9.000  size_y=9.000  consistency=-0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  banana_tree_low_poly.glb  groups= 1  aabb_pos_y=0.000  end_y=5.944  size_y=5.944  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  bamboo_bush.glb  groups= 1  aabb_pos_y=0.000  end_y=3.000  size_y=3.000  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  jungle_tree.glb  groups= 1  aabb_pos_y=0.000  end_y=18.000  size_y=18.000  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  stylized_bush.glb  groups= 1  aabb_pos_y=0.000  end_y=1.200  size_y=1.200  consistency=-0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  fern_grass_02.glb  groups= 1  aabb_pos_y=0.000  end_y=0.600  size_y=0.600  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  birch_tree.glb  groups= 1  aabb_pos_y=0.000  end_y=10.000  size_y=10.000  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  cypress_tree.glb  groups= 1  aabb_pos_y=0.000  end_y=12.000  size_y=12.000  consistency=-0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  oak_tree.glb  groups= 1  aabb_pos_y=0.000  end_y=10.000  size_y=10.000  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  sakura_tree.glb  groups= 1  aabb_pos_y=0.000  end_y=9.000  size_y=9.000  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  maple_tree.glb  groups= 1  aabb_pos_y=0.000  end_y=12.000  size_y=12.000  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  tree_unknown.glb  groups= 1  aabb_pos_y=0.270  end_y=10.108  size_y=9.838  consistency=0.000  min_vertex_y=0.270  <-- FLOATS BY CONSTRUCTION min_vertex_y=0.27
+U3W2VEG2: TPL  pine_small.glb  groups= 1  aabb_pos_y=0.000  end_y=10.000  size_y=10.000  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  pine_tree.glb  groups= 1  aabb_pos_y=1.719  end_y=11.102  size_y=9.383  consistency=-0.000  min_vertex_y=1.719  <-- FLOATS BY CONSTRUCTION min_vertex_y=1.72
+U3W2VEG2: TPL  grass_pack_9_vars.glb  groups= 1  aabb_pos_y=0.000  end_y=0.800  size_y=0.800  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  grass_pack_4pcs.glb  groups= 4  aabb_pos_y=0.000  end_y=0.600  size_y=0.600  consistency=-0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  grass_patches.glb  groups= 1  aabb_pos_y=0.000  end_y=1.000  size_y=1.000  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  flowers_daisies.glb  groups= 1  aabb_pos_y=0.000  end_y=0.500  size_y=0.500  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  flowers_bunch.glb  groups= 1  aabb_pos_y=0.000  end_y=0.700  size_y=0.700  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  flower_single.glb  groups= 1  aabb_pos_y=0.000  end_y=0.600  size_y=0.600  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  bush_simple.glb  groups= 1  aabb_pos_y=0.045  end_y=1.155  size_y=1.111  consistency=0.000  min_vertex_y=0.045
+U3W2VEG2: TPL  bush_buxus.glb  groups= 1  aabb_pos_y=0.000  end_y=1.500  size_y=1.500  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  street_lights.glb  groups= 8  aabb_pos_y=0.000  end_y=6.000  size_y=6.000  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  tuft_of_grass.glb  groups= 1  aabb_pos_y=0.000  end_y=0.800  size_y=0.800  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  stylized_grass_tuft.glb  groups= 1  aabb_pos_y=0.000  end_y=0.700  size_y=0.700  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  stylized_flowers_dandelions.glb  groups= 1  aabb_pos_y=0.000  end_y=0.700  size_y=0.700  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  coconut_tree.glb  groups= 1  aabb_pos_y=0.000  end_y=9.000  size_y=9.000  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  mango_tree.glb  groups= 1  aabb_pos_y=0.000  end_y=10.000  size_y=10.000  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  grass_pack_15.glb  groups= 1  aabb_pos_y=0.000  end_y=0.800  size_y=0.800  consistency=-0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  big_old_tree.glb  groups= 1  aabb_pos_y=0.000  end_y=18.000  size_y=18.000  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  apple_tree.glb  groups= 1  aabb_pos_y=0.000  end_y=8.000  size_y=8.000  consistency=-0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  orange_tree.glb  groups= 1  aabb_pos_y=0.000  end_y=7.000  size_y=7.000  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  lemon_tree.glb  groups= 1  aabb_pos_y=0.000  end_y=8.000  size_y=8.000  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  papaya_tree.glb  groups= 1  aabb_pos_y=0.000  end_y=9.000  size_y=9.000  consistency=-0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  hero_flowers_pack.glb  groups= 1  aabb_pos_y=0.014  end_y=0.886  size_y=0.872  consistency=0.000  min_vertex_y=0.014
+U3W2VEG2: TPL  hero_flowers_pack2.glb  groups= 1  aabb_pos_y=0.000  end_y=0.700  size_y=0.700  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  hero_street_lamp.glb  groups= 1  aabb_pos_y=0.000  end_y=6.000  size_y=6.000  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  palm_tree_v090.glb  groups= 1  aabb_pos_y=0.000  end_y=9.000  size_y=9.000  consistency=-0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  tropical_palm_tree.glb  groups= 1  aabb_pos_y=0.000  end_y=9.000  size_y=9.000  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  willow_tree.glb  groups= 1  aabb_pos_y=0.573  end_y=11.913  size_y=11.340  consistency=-0.000  min_vertex_y=0.573  <-- FLOATS BY CONSTRUCTION min_vertex_y=0.57
+U3W2VEG2: TPL  banana_plant.glb  groups= 1  aabb_pos_y=0.000  end_y=6.000  size_y=6.000  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  pine_tree_v090.glb  groups= 1  aabb_pos_y=0.000  end_y=12.000  size_y=12.000  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: TPL  cherry_blossom_tree.glb  groups= 1  aabb_pos_y=0.000  end_y=8.181  size_y=8.181  consistency=0.000  min_vertex_y=0.000
+U3W2VEG2: --- map-wide floater census (all MM veg instances) ---
+U3W2VEG2: total MM veg instances= 10643  floating>0.5m= 303  buried<-1m= 0
+U3W2VEG2:   FLOATERS  pine_tree.glb  n= 294  float= 294  buried= 0  worst_abs= 2.0
+U3W2VEG2:   FLOATERS  willow_tree.glb  n= 14  float= 9  buried= 0  worst_abs= 0.0
+U3W2VEG2:   worst  pine_tree.glb  at  (566.8309, 178.3325, -2731.549)  clr=2.48  scale= (1.499987, 1.499987, 1.499987)
+U3W2VEG2:   worst  pine_tree.glb  at  (543.9897, 257.0336, -3250.961)  clr=2.47  scale= (1.494631, 1.494631, 1.494631)
+U3W2VEG2:   worst  pine_tree.glb  at  (355.2212, 247.7853, -2772.518)  clr=2.47  scale= (1.492792, 1.492791, 1.492792)
+U3W2VEG2:   worst  pine_tree.glb  at  (1252.337, 323.0779, -3594.665)  clr=2.46  scale= (1.489743, 1.489743, 1.489743)
+U3W2VEG2:   worst  pine_tree.glb  at  (-3506.542, 238.3193, -3341.339)  clr=2.46  scale= (1.487185, 1.487185, 1.487185)
+U3W2VEG2:   worst  pine_tree.glb  at  (2605.771, 262.0847, -3644.841)  clr=2.46  scale= (1.4865, 1.4865, 1.4865)
+U3W2VEG2:   worst  pine_tree.glb  at  (-1963.076, 340.2566, -2952.7)  clr=2.44  scale= (1.479324, 1.479324, 1.479324)
+U3W2VEG2:   worst  pine_tree.glb  at  (634.6901, 339.632, -2318.025)  clr=2.44  scale= (1.477502, 1.477502, 1.477502)
+U3W2VEG2:   worst  pine_tree.glb  at  (-1298.0, 353.9373, -3422.096)  clr=2.44  scale= (1.477501, 1.477501, 1.477501)
+U3W2VEG2:   worst  pine_tree.glb  at  (-2623.336, 326.8513, -3156.352)  clr=2.43  scale= (1.47431, 1.47431, 1.47431)
+U3W2VEG2:   worst  pine_tree.glb  at  (787.2056, 263.4023, -2840.965)  clr=2.43  scale= (1.474188, 1.474188, 1.474188)
+U3W2VEG2:   worst  pine_tree.glb  at  (-3125.284, 310.3441, -2050.812)  clr=2.43  scale= (1.47299, 1.47299, 1.47299)
+U3W2VEG2:   worst  pine_tree.glb  at  (698.3086, 270.776, -3038.89)  clr=2.43  scale= (1.471894, 1.471894, 1.471894)
+U3W2VEG2:   worst  pine_tree.glb  at  (588.3806, 184.5619, -3145.211)  clr=2.43  scale= (1.471114, 1.471114, 1.471114)
+U3W2VEG2:   worst  pine_tree.glb  at  (-1545.842, 352.6841, -3051.493)  clr=2.41  scale= (1.462093, 1.462093, 1.462093)
+U3W2VEG2: --- zone-centre census (350 m) ---
+U3W2VEG2:  meadow  n= 2453  float= 2  buried= 0
+U3W2VEG2:   worst  willow_tree.glb  at  (-1654.523, 4.665448, 1586.876)  clr=0.61  scale= (1.2408, 1.2408, 1.2408)
+U3W2VEG2:   worst  willow_tree.glb  at  (-1778.808, 10.85799, 1670.075)  clr=0.60  scale= (1.227067, 1.227067, 1.227067)
+U3W2VEG2:  jungle  n= 588  float= 0  buried= 0
+U3W2VEG2:  village  n= 1294  float= 0  buried= 0
+U3W2VEG2:  mountain  n= 34  float= 14  buried= 0
+U3W2VEG2:   worst  pine_tree.glb  at  (543.9897, 257.0336, -3250.961)  clr=2.47  scale= (1.494631, 1.494631, 1.494631)
+U3W2VEG2:   worst  pine_tree.glb  at  (588.3806, 184.5619, -3145.211)  clr=2.43  scale= (1.471114, 1.471114, 1.471114)
+U3W2VEG2:   worst  pine_tree.glb  at  (291.3376, 360.9227, -3228.196)  clr=2.38  scale= (1.442205, 1.442205, 1.442205)
+U3W2VEG2:   worst  pine_tree.glb  at  (508.9177, 196.5195, -3054.887)  clr=2.31  scale= (1.403308, 1.403308, 1.403308)
+U3W2VEG2:   worst  pine_tree.glb  at  (329.0728, 293.6574, -3191.271)  clr=2.28  scale= (1.382519, 1.382519, 1.382519)
+U3W2VEG2:  coast  n= 28  float= 0  buried= 0
+U3W2VEG2: --- MM veg labels within 60 m of meadow camera (-1800,1800) ---
+U3W2VEG2:    oak_tree.glb  count= 4
+U3W2VEG2:    maple_tree.glb  count= 1
+U3W2VEG2:    birch_tree.glb  count= 1
+U3W2VEG2:    grass_pack_9_vars.glb  count= 229
+U3W2VEG2:    flowers_daisies.glb  count= 177
+U3W2VEG2:    stylized_flowers_dandelions.glb  count= 25
+U3W2VEG2:    flowers_bunch.glb  count= 4
+U3W2VEG2:    stylized_grass_tuft.glb  count= 258
+U3W2VEG2:    grass_pack_15.glb  count= 4
+U3W2VEG2:    hero_flowers_pack2.glb  count= 24
+U3W2VEG2: canopy within 120 m of jungle camera:  391  within 40 m above eye-2m:  37  eye= 35.0
+U3W2VEG2: --- jungle seam grid (new terrain) x -2450..-2050 z -1500..-1100 ---
+U3W2VEG2: z=-1500 60066666066666666660066666666006660000066
+U3W2VEG2: z=-1480 66666666666666666666666661166666660000066
+U3W2VEG2: z=-1460 61166006666666666666066116666666600666666
+U3W2VEG2: z=-1440 66666066666666666666666666660666666666666
+U3W2VEG2: z=-1420 66666006666660066660066660061666666660066
+U3W2VEG2: z=-1400 60066006616666661666666006666660666666666
+U3W2VEG2: z=-1380 60066661100666611616666666666666611666666
+U3W2VEG2: z=-1360 66666666666006661666666611116666666666666
+U3W2VEG2: z=-1340 66666666666666666666666666666666666616666
+U3W2VEG2: z=-1320 66666666666666666666666666611666666116666
+U3W2VEG2: z=-1300 66666666600066666666666666666006666666666
+U3W2VEG2: z=-1280 22660616666000000666666666600666666006666
+U3W2VEG2: z=-1260 22666666600006000666666666666666666666666
+U3W2VEG2: z=-1240 22266666666600000066666661116666666666666
+U3W2VEG2: z=-1220 22226666066666066666666661616616666666666
+U3W2VEG2: z=-1200 62222266666006666660066666111166666006666
+U3W2VEG2: z=-1180 66222226666666666660066611111666600666666
+U3W2VEG2: z=-1160 66662222666666666661100661111160066666666
+U3W2VEG2: z=-1140 66666222226666666006666661611166666666600
+U3W2VEG2: z=-1120 60066622222666666666660666666666666660066
+U3W2VEG2: z=-1100 66666666222266666006666666666666600666600
+U3W2VEG2: --- ground heights (new terrain) ---
+U3W2VEG2:   ground  (-1800.0, 1800.0)  = 9.7
+U3W2VEG2:   ground  (-1850.0, 1650.0)  = 10.4
+U3W2VEG2:   ground  (-1880.0, 1700.0)  = 10.9
+U3W2VEG2:   ground  (-1950.0, 1800.0)  = 8.5
+U3W2VEG2:   ground  (-1800.0, 1600.0)  = 10.4
+U3W2VEG2:   ground  (-1700.0, 1950.0)  = 7.5
+U3W2VEG2:   ground  (544.0, -3251.0)  = 257.2
+U3W2VEG2:   ground  (500.0, -3200.0)  = 158.9
+U3W2VEG2:   ground  (480.0, -3180.0)  = 127.8
+U3W2VEG2:   ground  (-1779.0, 1670.0)  = 11.0
+U3W2VEG2:   ground  (-1795.0, 1655.0)  = 10.5
+U3W2VEG2:   ground  (-2400.0, -1300.0)  = 23.4
+U3W2VEG2: AUDIT DONE
+U3W2VEG2: shot  v100_u3_veg_pine_before  err= 0  size= (1920, 1080)
+U3W2VEG2: shot  v100_u3_veg_pine_before_b  err= 0  size= (1920, 1080)
+U3W2VEG2: shot  v100_u3_veg_meadow_new_test  err= 0  size= (1920, 1080)
+U3W2VEG2: shot  v100_u3_veg_meadow_new_test2  err= 0  size= (1920, 1080)
+U3W2VEG2: BEFORE shots done

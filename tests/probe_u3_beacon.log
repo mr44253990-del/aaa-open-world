@@ -1,0 +1,35 @@
+U3W1-BEACON: probe started
+U3W1-BEACON: world built in  106 s
+U3W1-BEACON: [ peak (500,-3400) ] idx= 3  target=( 500.0 , -3400.0 ) ground= 569.5  beacon_y= 569.5  visible= true
+U3W1-BEACON: PASS  peak (500,-3400) beacon sits on terrain (|beacon_y - ground| < 1.0) beacon_y=569.5 ground=569.5
+U3W1-BEACON: PASS  peak (500,-3400) beacon visible (player far away)
+U3W1-BEACON: PASS  peak (500,-3400) beacon NOT at the def's raw y=0 beacon_y=569.5 ground=569.5
+U3W1-BEACON: [ lighthouse (-1750,2950) ] idx= 4  target=( -1750.0 , 2950.0 ) ground= 0.75830078125  beacon_y= 0.75830078125  visible= true
+U3W1-BEACON: PASS  lighthouse (-1750,2950) beacon sits on terrain (|beacon_y - ground| < 1.0) beacon_y=0.75830078125 ground=0.75830078125
+U3W1-BEACON: PASS  lighthouse (-1750,2950) beacon visible (player far away)
+U3W1-BEACON: PASS  lighthouse (-1750,2950) beacon NOT at the def's raw y=0 beacon_y=0.75830078125 ground=0.75830078125
+U3W1-BEACON: PASS  city night mission found idx=100
+U3W1-BEACON: PASS  jungle night mission found idx=110
+U3W1-BEACON: [ night/City ] idx= 100  target=( 300.0 , 1400.0 ) ground= 12.4140625  beacon_y= 12.4140625  visible= true
+U3W1-BEACON: PASS  night/City beacon sits on terrain (|beacon_y - ground| < 1.0) beacon_y=12.4140625 ground=12.4140625
+U3W1-BEACON: PASS  night/City beacon visible (player far away)
+U3W1-BEACON: PASS  night/City beacon NOT at the def's raw y=0 beacon_y=12.4140625 ground=12.4140625
+U3W1-BEACON: [ night/Jungle ] idx= 110  target=( -2400.0 , -1400.0 ) ground= 15.6640625  beacon_y= 15.6640625  visible= true
+U3W1-BEACON: PASS  night/Jungle beacon sits on terrain (|beacon_y - ground| < 1.0) beacon_y=15.6640625 ground=15.6640625
+U3W1-BEACON: PASS  night/Jungle beacon visible (player far away)
+U3W1-BEACON: PASS  night/Jungle beacon NOT at the def's raw y=0 beacon_y=15.6640625 ground=15.6640625
+U3W1-BEACON: PASS  daytime: is_night() == false hour=12.0028395444444
+U3W1-BEACON: PASS  night mission NOT completed in daylight active_idx=100 completed=false
+U3W1-BEACON: PASS  night: is_night() == true hour=22.0032548533333
+U3W1-BEACON: PASS  night mission completes at night (player still on landmark) active_idx=101 completed=true
+U3W1-BEACON: PASS  effects node exists
+U3W1-BEACON: PASS  missions has no second chime player (MissionRealChime gone)
+U3W1-BEACON: PASS  effects MissionChime player exists
+U3W1-BEACON: PASS  MissionChime NOT muted (vol > -79 dB) vol=-14.0
+U3W1-BEACON: PASS  accept chime is real OGG (not synth WAV)
+U3W1-BEACON: PASS  progress chime is real OGG (not synth WAV)
+U3W1-BEACON: PASS  complete chime is real OGG (not synth WAV)
+U3W1-BEACON: PASS  accept/progress/complete share one recording
+U3W1-BEACON: PASS  real chime plays on accept
+U3W1-BEACON: SUMMARY pass= 27  fail= 0   PASS
+U3W1-BEACON: DONE

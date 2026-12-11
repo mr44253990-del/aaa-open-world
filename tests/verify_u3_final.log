@@ -1,0 +1,49 @@
+VRFY: verifier started (Update 3 final, Medium)
+VRFY: shot  v090_u3_home_vfy  err= 0
+VRFY: shot  v090_u3_loading_vfy  err= 0
+VRFY: world built in  94 s
+VRFY: PASS  Med bound terrain albedo width == 256 w=256
+VRFY: [ peak (500,-3400) ] idx= 3  ground= 569.5  beacon_y= 569.5  visible= true
+VRFY: PASS  peak (500,-3400) beacon on terrain (|dy| < 1.0) beacon_y=569.5 ground=569.5
+VRFY: PASS  peak (500,-3400) beacon visible (player far)
+VRFY: [ lighthouse (-1750,2950) ] idx= 4  ground= 0.75830078125  beacon_y= 0.75830078125  visible= true
+VRFY: PASS  lighthouse (-1750,2950) beacon on terrain (|dy| < 1.0) beacon_y=0.75830078125 ground=0.75830078125
+VRFY: PASS  lighthouse (-1750,2950) beacon visible (player far)
+VRFY: PASS  jungle night mission found idx=110
+VRFY: [ night/Jungle ] idx= 110  ground= 15.6640625  beacon_y= 15.6640625  visible= true
+VRFY: PASS  night/Jungle beacon on terrain (|dy| < 1.0) beacon_y=15.6640625 ground=15.6640625
+VRFY: PASS  night/Jungle beacon visible (player far)
+VRFY: PASS  night mission NOT completed in daylight active_idx=110
+VRFY: PASS  night mission completes at night (on landmark) active_idx=111
+VRFY: PASS  22:00 saved hour on disk == live at save disk=22.0054341666667 want=22.0054341666667
+VRFY: PASS  22:00 resumed hour == saved hour restored=22.01341114 want=22.0054341666667
+VRFY: PASS  03:30 saved hour on disk == live at save disk=3.50558721333333 want=3.50558721333333
+VRFY: PASS  03:30 resumed hour == saved hour restored=3.51326826 want=3.50558721333333
+VRFY: PASS  effects node exists
+VRFY: PASS  no second chime player
+VRFY: PASS  MissionChime exists
+VRFY: PASS  MissionChime NOT muted vol=-14.0
+VRFY: PASS  accept chime is real OGG
+VRFY: PASS  progress chime is real OGG
+VRFY: PASS  complete chime is real OGG
+VRFY: PASS  all three chimes share one recording
+VRFY: PASS  flashlight button exists in-world
+VRFY: PASS  flashlight button on-screen in-world rect=[P: (780.0, 276.0), S: (132.0, 56.0)]
+VRFY: PASS  flashlight starts OFF
+VRFY: PASS  button press turns flashlight ON label=🔦 ON
+VRFY: PASS  button label reads ON 🔦 ON
+VRFY: shot  v090_u3_town_vfy  err= 0
+VRFY: shot  v090_u3_meadow_vfy  err= 0
+VRFY: shot  v090_u3_peak_vfy  err= 0
+VRFY: shot  v090_u3_jungle_vfy  err= 0
+VRFY: shot  v090_u3_town_normal_vfy  err= 0
+VRFY: shot  v090_u3_meadow_normal_vfy  err= 0
+VRFY: shot  v090_u3_peak_normal_vfy  err= 0
+VRFY: shot  v090_u3_jungle_normal_vfy  err= 0
+VRFY: shot  v090_u3_water_foam_vfy  err= 0
+VRFY: shot  v090_u3_beach_vfy  err= 0
+VRFY: PASS  flashlight still ON at night
+VRFY: shot  v090_u3_night_flashlight_vfy  err= 0
+VRFY: shot  v090_u3_cinematic_mission_vfy  err= 0
+VRFY: SUMMARY pass= 28  fail= 0   PASS
+VRFY: DONE

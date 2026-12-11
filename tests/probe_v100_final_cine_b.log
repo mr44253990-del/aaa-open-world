@@ -1,0 +1,23 @@
+CINE-B: started (Porsche drive + Low guardrail)
+CINE-B: world built in  84 s
+CINE-B: PASS  entered Porsche by id
+CINE-B: PASS  car manager driving
+CINE-B: PASS  interior camera current
+CINE-B: driving top_speed= 46.5  fps_label=' FPS 7  •  16 km/h  •  Low 70% ' compass=' [center]E   SE   [color=#ffd24d][b]S[/b][/color]   SW   W  •  179°[/center] '
+CINE-B: PASS  car reached > 40 km/h while driving   top=46.5
+CINE-B: after 1 s settle: fps_label=' FPS 7  •  46 km/h  •  Low 70% ' compass=' [center]E   SE   [color=#ffd24d][b]S[/b][/color]   SW   W  •  179°[/center] '
+CINE-B: HUD speed parsed= 46.0  car speed now= 59.5
+CINE-B: PASS  HUD fps line shows live car speed (> 20 km/h)   hud=46.0
+CINE-B: PASS  HUD speed tracks live car speed (|hud - car| < 15)   hud=46.0 car=59.5
+CINE-B: shot  v100_final_porsche_interior  err= 0  size= (1920, 1080)
+CINE-B: env[Low + Booster] volfog=false ssao=false glow=false ssr=false beam=false shadows=false
+CINE-B: PASS  Low: volumetric fog OFF
+CINE-B: PASS  Low: SSAO OFF
+CINE-B: PASS  Low: glow OFF
+CINE-B: PASS  Low: SSR OFF
+CINE-B: PASS  Low: flashlight beam OFF
+CINE-B: PASS  Low: sun shadows OFF (booster)
+CINE-B: shot  v100_final_low_town  err= 0  size= (1920, 1080)
+CINE-B: Low town centre mean RGB sum= 1.08
+CINE-B: PASS  Low town renders (not black, mean > 0.15)   mean=1.08
+CINE-B: SUMMARY pass= 15  fail= 0   PASS

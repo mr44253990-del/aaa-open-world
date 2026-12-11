@@ -1,0 +1,54 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.5 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 20.1.2, 256 bits)
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+ERROR: Condition "status < 0" is true. Returning: ERR_CANT_OPEN
+   at: init_output_device (drivers/alsa/audio_driver_alsa.cpp:97)
+WARNING: All audio drivers failed, falling back to the dummy driver.
+     at: initialize (servers/audio/audio_server.cpp:258)
+
+TRAIL: probe started (from= 0  to= 99999 )
+TRAIL: loaded  693  centreline samples
+ERROR: Resource file not found: res:// (expected type: unknown)
+   at: _load (core/io/resource_loader.cpp:325)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://tests/probe_u3_trail.gd:108)
+ERROR: Error loading resource: ''.
+   at: load (core/core_bind.cpp:82)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://tests/probe_u3_trail.gd:108)
+WARNING: instance_reset_physics_interpolation() is deprecated.
+     at: _instance_reset_physics_interpolation_bind_compat_104269 (servers/rendering/rendering_server.compat.inc:62)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/probe_u3_trail.gd:108)
+ERROR: Terrain3D#7792:_grab_camera:155: Cannot find the active camera. Set it manually with Terrain3D.set_camera(). Stopping _physics_process()
+   at: push_error (core/variant/variant_utility.cpp:1023)
+TRAIL: terrain regions= 16  range= (-8.1875, 620.0)
+TRAIL: worst 10 m grade =  16.3 % at sample  399   (-897.0, 0.0, -2548.0)
+TRAIL: PASS  max centreline grade <= 20% worst=16.3%
+TRAIL: walk [ bottom ] start_sample= 10  covered= 45.0  m in  31  s wall, end_y= 21.1  ground= 21.1
+TRAIL: PASS  walk segment [bottom] >= 45 m without stalling covered=45.0 m
+TRAIL: walk [ middle ] start_sample= 346  covered= 45.0  m in  33  s wall, end_y= 244.7  ground= 244.7
+TRAIL: PASS  walk segment [middle] >= 45 m without stalling covered=45.0 m
+TRAIL: walk [ summit approach ] start_sample= 678  covered= 45.0  m in  36  s wall, end_y= 562.5  ground= 562.5
+TRAIL: PASS  walk segment [summit approach] >= 45 m without stalling covered=45.0 m
+TRAIL: teleport progress sample  0 / 692  pass= 1  fail= 0  fps~ 13.0
+TRAIL: teleport progress sample  100 / 692  pass= 51  fail= 0  fps~ 13.0
+TRAIL: teleport progress sample  200 / 692  pass= 101  fail= 0  fps~ 13.0
+TRAIL: teleport progress sample  300 / 692  pass= 151  fail= 0  fps~ 12.9
+TRAIL: teleport progress sample  400 / 692  pass= 201  fail= 0  fps~ 12.9
+TRAIL: teleport progress sample  500 / 692  pass= 251  fail= 0  fps~ 12.9
+TRAIL: teleport progress sample  600 / 692  pass= 301  fail= 0  fps~ 12.9
+TRAIL: teleport sweep pass= 347  fail= 0  worst_dy= 0.0  m
+TRAIL: PASS  teleport sweep: all sampled points grounded pass=347 fail=0
+TRAIL: SUMMARY pass= 5  fail= 0   PASS  wall_s= 135  frames= 1739
+TRAIL: DONE
+TRAIL_EXIT=0

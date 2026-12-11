@@ -1,0 +1,68 @@
+MECH: started, viewport= (1280.0, 720.0)
+MECH:  banner  rect= [P: (160.0, 488.0), S: (960.0, 44.0)]  size= (960.0, 44.0)  min= (960.0, 44.0)  visible= true
+MECH:  compass  rect= [P: (0.0, 0.0), S: (198.0, 28.0)]  size= (198.0, 28.0)  min= (198.0, 28.0)  visible= true
+MECH:  zone_label  rect= [P: (0.0, 0.0), S: (55.0, 42.0)]  size= (55.0, 42.0)  min= (55.0, 42.0)  visible= true
+MECH:  zone_sub  rect= [P: (0.0, 0.0), S: (383.0, 22.0)]  size= (383.0, 22.0)  min= (383.0, 22.0)  visible= true
+MECH:  minimap  rect= [P: (-90.0, -90.0), S: (360.0, 360.0)]  size= (360.0, 360.0)  min= (360.0, 360.0)  visible= true
+MECH:  fps_label  rect= [P: (0.0, 0.0), S: (42.0, 23.0)]  size= (42.0, 23.0)  min= (42.0, 23.0)  visible= true
+MECH:  mission_title  rect= [P: (0.0, 0.0), S: (155.0, 23.0)]  size= (155.0, 23.0)  min= (155.0, 23.0)  visible= true
+MECH:  toast  rect= [P: (340.0, 630.0), S: (600.0, 30.0)]  size= (600.0, 30.0)  min= (600.0, 30.0)  visible= true
+MECH:  talk  rect= [P: (280.0, 590.0), S: (720.0, 28.0)]  size= (720.0, 28.0)  min= (720.0, 28.0)  visible= true
+MECH:  touch_btn_0  rect= [P: (1156.0, 496.0), S: (104.0, 104.0)]  size= (104.0, 104.0)  min= (104.0, 104.0)  visible= true
+MECH:  touch_btn_1  rect= [P: (1032.0, 540.0), S: (120.0, 64.0)]  size= (120.0, 64.0)  min= (120.0, 64.0)  visible= true
+MECH:  touch_btn_2  rect= [P: (1128.0, 416.0), S: (132.0, 64.0)]  size= (132.0, 64.0)  min= (132.0, 64.0)  visible= true
+MECH: minimap_rect rect= [P: (-90.0, -90.0), S: (360.0, 360.0)]  size= (360.0, 360.0)  min= (360.0, 360.0)
+MECH: minimap_clip= Control  rect= [P: (0.0, 0.0), S: (180.0, 180.0)]  clip= true  children= 2
+MECH: minimap markers: back= (173.0, 173.0)  dot= (175.0, 175.0)  arrow= (170.0, 170.0)
+MECH:  banner_long  rect= [P: (160.0, 488.0), S: (960.0, 44.0)]  size= (960.0, 44.0)  min= (960.0, 44.0)  visible= true
+MECH: banner_long text_len= 105  font= 30
+MECH: saved v080_mech_banner_long.png size= (1920, 1080)
+MECH:  board_panel  rect= [P: (208.0, 40.0), S: (720.0, 640.0)]  size= (720.0, 640.0)  min= (662.0, 435.0)  visible= true
+MECH: board panel min= (662.0, 435.0)
+MECH: board vbox min= (638.0, 419.0)  size= (696.0, 624.0)
+MECH: board section  0   HBoxContainer  min= (638.0, 41.0)  size= (696.0, 41.0)
+MECH: board section  1   PanelContainer  min= (422.0, 200.0)  size= (696.0, 200.0)
+MECH: board section  2   Label  min= (125.0, 24.0)  size= (696.0, 24.0)
+MECH: board section  3   VBoxContainer  min= (23.0, 80.0)  size= (696.0, 80.0)
+MECH: board section  4   Label  min= (117.0, 24.0)  size= (696.0, 24.0)
+MECH: board section  5   ScrollContainer  min= (31.0, 0.0)  size= (696.0, 205.0)
+MECH: board current_box min= (398.0, 184.0)
+MECH: board next_box min= (23.0, 80.0)
+MECH: board done_box min= (23.0, 414.0)
+MECH: board header min= (638.0, 41.0)
+MECH: header child  0   Label  text=' MISSIONS • মিশন ' min= (206.0, 39.0)
+MECH: header child  1   Control  text=' ' min= (0.0, 0.0)
+MECH: header child  2   Label  text=' ★ 250 gold • সোনা ' min= (151.0, 28.0)
+MECH: header child  3   Label  text=' 16/100 • সম্পন্ন ' min= (120.0, 28.0)
+MECH: header child  4   Button  text=' ✕ Close • বন্ধ ' min= (121.0, 41.0)
+MECH: autowrap desc label min= (1.0, 23.0)
+MECH: clip+expand label min= (1.0, 25.0)
+MECH: ratchet test: panel size before churn= (720.0, 640.0)
+MECH: ratchet done-only cycle  0  panel size= (720.0, 640.0)  min= (662.0, 435.0)
+MECH: ratchet done-only cycle  1  panel size= (720.0, 640.0)  min= (662.0, 435.0)
+MECH: ratchet done-only cycle  2  panel size= (720.0, 640.0)  min= (662.0, 435.0)
+MECH: ratchet full cycle  0  SAME-FRAME panel size= (720.0, 640.0)  min= (662.0, 2592.0)
+MECH: ratchet full cycle  0  +1 frame panel size= (720.0, 640.0)  min= (662.0, 435.0)
+MECH: ratchet full cycle  0  +2 frames panel size= (720.0, 640.0)  min= (662.0, 435.0)
+MECH: ratchet full cycle  1  SAME-FRAME panel size= (720.0, 640.0)  min= (662.0, 2592.0)
+MECH: ratchet full cycle  1  +1 frame panel size= (720.0, 640.0)  min= (662.0, 435.0)
+MECH: ratchet full cycle  1  +2 frames panel size= (720.0, 640.0)  min= (662.0, 435.0)
+MECH: ratchet full cycle  2  SAME-FRAME panel size= (720.0, 640.0)  min= (662.0, 2592.0)
+MECH: ratchet full cycle  2  +1 frame panel size= (720.0, 640.0)  min= (662.0, 435.0)
+MECH: ratchet full cycle  2  +2 frames panel size= (720.0, 640.0)  min= (662.0, 435.0)
+MECH: board2 min right after populate (no layout yet)= (632.0, 2127.0)
+MECH: board2 SYNC place -> size= (720.0, 2127.0)  min= (632.0, 2127.0)
+MECH: board2 +1 frame size= (720.0, 2127.0)  min= (632.0, 408.0)
+MECH: board2 +2 frames size= (720.0, 2127.0)  min= (632.0, 408.0)
+MECH: board2 RETRY +1 frame size= (720.0, 640.0)  min= (632.0, 408.0)  visible= true
+MECH: board2 RETRY +2 frames size= (720.0, 640.0)  min= (632.0, 408.0)  visible= true
+MECH: board2 RETRY +3 frames size= (720.0, 640.0)  min= (632.0, 408.0)  visible= true
+MECH: board3 min right after populate= (632.0, 1377.0)
+MECH: board3 DEFERRED +1 frame size= (720.0, 640.0)  min= (632.0, 274.0)
+MECH: board3 DEFERRED +2 frames size= (720.0, 640.0)  min= (632.0, 274.0)
+MECH: board3 DEFERRED +3 frames size= (720.0, 640.0)  min= (632.0, 274.0)
+MECH: board4 (min-width pinned) min right after populate= (648.0, 408.0)
+MECH: board4 SYNC place -> size= (720.0, 640.0)  min= (648.0, 408.0)
+MECH: final banner rect= [P: (160.0, 488.0), S: (960.0, 44.0)]  alpha= 1.0
+MECH: saved v080_mech_hud.png size= (1920, 1080)
+MECH: DONE

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://aaa_probe_beam3"]
+
+[ext_resource type="Script" path="res://tests/probe_beam3.gd" id="1"]
+
+[node name="ProbeTexApi" type="Node"]
+script = ExtResource("1")

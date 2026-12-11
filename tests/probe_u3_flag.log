@@ -1,0 +1,14 @@
+FLAG: probe started (Medium)
+FLAG: world built in 80 s
+FLAG: TrailMarkers node: TrailMarkers:<Node3D#69172463932>
+FLAG: TrailMarkers children: 8
+FLAG: child MeshInstance3D at (500.0, 572.25, -3404.5)
+FLAG: child MeshInstance3D at (500.75, 574.0, -3404.5)
+FLAG: child MeshInstance3D at (503.0, 570.22, -3403.0)
+FLAG: child MeshInstance3D at (503.0, 570.67, -3403.0)
+FLAG: child MeshInstance3D at (503.0, 571.12, -3403.0)
+FLAG: child MeshInstance3D at (500.0, 13.86563, -1450.0)
+FLAG: child MeshInstance3D at (500.0, 14.96562, -1450.0)
+FLAG: child Label3D at (500.0, 14.96562, -1450.06)
+FLAG: shot v100_u3_summit_flag err=0
+FLAG: DONE

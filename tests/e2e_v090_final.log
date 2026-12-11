@@ -1,0 +1,121 @@
+F090: FINAL E2E started (v0.9.0 Update 4, Medium, full build, one run)
+F090: world built in  94 s
+F090: viewport= (1280.0, 720.0)  day_night= true  defs= 300  cars= 4
+F090: PASS  300 mission defs got=300
+F090: PASS  day/night node exists
+F090: PASS  4 cars spawned n=4
+F090: PASS  start hour is morning (10:00) hour=10.00249732
+F090: PASS  start: mission 0 is Welcome
+F090: PASS  orig 0 welcome (talk Rahim)
+F090: PASS  orig 1 delivery parcel picked up
+F090: PASS  orig 1 delivery (Karim->Jamal)
+F090: PASS  orig 2 herbs 5/5
+F090: PASS  orig 3 peak NOT done at 40 m (radius 25)
+F090: PASS  orig 3 peak
+F090: PASS  orig 4 lighthouse
+F090: PASS  orig 5 market stall step
+F090: PASS  orig 5 market done, gen 06 active
+F090: original 6 done, gold= 0
+F090: elapsed after orig6:  256 s
+F090: PASS  gen 06 Hear Rahim's Story (talk, City) gold=10
+F090: PASS  gen 07 Parcel: Karim → Amina (deliver, City) gold=50
+F090: PASS  gen 08 Collect 3 Coins in the City (collect, City) gold=80
+F090: PASS  gen 09 Visit North Square (reach, City) gold=95
+F090: PASS  gen 10 Tour: City Plaza & City Park (visit2, City) gold=120
+F090: PASS  gen 11 Help Karim: find the lost basket (help, City) gold=155
+F090: PASS  gen 12 Hear Sakib's Story (talk, Village) gold=165
+F090: PASS  gen 13 Parcel: Dadi → Arif (deliver, Village) gold=205
+F090: PASS  gen 14 Collect 3 Wheat in the Village (collect, Village) gold=235
+F090: PASS  gen 15 Visit Village Pond (reach, Village) gold=250
+F090: generated 6-15 done, active_idx= 16  gold= 250
+F090: elapsed after gen seq:  662 s
+F090: PASS  night mission played AT NIGHT (21:00 is night) hour=21.0080650133333 nf=1.0
+F090: PASS  night is dark during night mission nf=1.0
+F090: PASS  night mission completed while night hour=21.0214472733333
+F090: back to day after night mission, hour= 10.00788606
+F090: PASS  jump-play new 101 Shell Hunt: West Beach (beach, Coast) gold=305
+F090: PASS  jump-play new 102 Chain: Rahim → Amina → Arif (chain, City) gold=365
+F090: PASS  jump-play new 108 Help Dadi: find the lost basket (2 stops) (help2, Village) gold=410
+F090: PASS  jump-play new 114 Collect 5 Herbs in the Jungle (collect2, Jungle) gold=450
+F090: elapsed after new templates:  1141 s
+F090: pedestrians count= 14  sample= [{ "pos": (-16.40216, 12.01587, 892.0), "speed": 1.92507147750874, "wp": 1, "wait": 0.0, "file": "desi_villager.glb", "respawns": 16, "repaths": 0 }, { "pos": (-8.0, 11.9293, 914.8597), "speed": 1.57169281225382, "wp": 1, "wait": 0.0, "file": "low-poly_cartoon_boy_character.glb", "respawns": 16, "repaths": 0 }, { "pos": (8.0, 12.11317, 887.0634), "speed": 1.24194878512539, "wp": 1, "wait": 0.0, "file": "low-poly_cartoon_boy_character.glb", "respawns": 16, "repaths": 0 }]
+F090: pedestrians moved  0 / 14  in 5 s
+F090: FAIL  pedestrians walk (moved in 5 s) moved=0/14
+F090: PASS  beach people present (day) beach_count=7
+F090: PASS  beacon beam tamed to 8 m (was 40) beam_h=8.0
+F090: PASS  beacon label small (pixel_size 0.006) pixel=0.00600000005215
+F090: PASS  beacon label on screen (not cut off) scr=(637.5784, 422.5324)
+F090: FAIL  beauty mode hides beacon visible=true
+F090: PASS  board panel is exactly 720x640 size=(720.0, 640.0)
+F090: FAIL  board+minimap rects found panel=@PanelContainer@617:<PanelContainer#767456974498> minimap=<null>
+F090: PASS  mid-collect2 test: collect2 mission found
+F090: PASS  mid-collect2: 5 orbs built got=5
+F090: PASS  mid-collect2: 1 orb picked got=1
+F090: PASS  mid-collect2: save file keeps gen_collected==1 file=1
+F090: PASS  mid-collect2: save file keeps gen_taken (1 taken) [true, false, false, false, false]
+F090: PASS  mid-collect2 load: gen_collected==1 got=1
+F090: PASS  mid-collect2 load: 1 orb hidden got=1
+F090: PASS  mid-collect2 mission completes after load
+F090: PASS  save_game ok
+F090: PASS  save file keeps gold file gold=490 live=490
+F090: PASS  save file keeps active mission file=105 live=105
+F090: PASS  save has 300 completed entries got=300
+F090: PASS  load restores active_idx got=105
+F090: PASS  load restores gold got=490
+F090: jumped to 20:00, is_night= true  nf= 1.0  hour= 20.0082656066667
+F090: PASS  night state via set_time jump (20:00 = night) hour=20.0082656066667
+F090: PASS  beach empties at night (root hidden) visible=false
+F090: PASS  night is dark (night_factor high) nf=1.0
+F090: PASS  flashlight toggles on (energy > 0) on=true
+F090: shot  v090_final_night_flashlight  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_night_flashlight err=0 size=(1920, 1080)
+F090: jumped to 07:00, is_night= false  hour= 7.00770204666667
+F090: PASS  night->day via jump (07:00 = day) hour=7.00770204666667
+F090: PASS  beach people back at dawn (root visible) visible=true
+F090: back to day, hour= 10.0
+F090: elapsed after missions+night:  1504 s
+F090: === car  goblin  ===
+F090: shot  v090_final_goblin_parked  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_goblin_parked err=0 size=(1920, 1080)
+F090: PASS  goblin enter active=true
+F090: PASS  goblin engine_started pitch=0.85
+F090: PASS  goblin drive_forward speed=48.5 m/s (175 km/h) dist=117.0 m
+F090: PASS  goblin top_speed_near speed=48.5 top=62.0
+F090: PASS  goblin wheel_spin spin_delta=-313.9 rad dist=117.0
+F090: PASS  goblin engine_pitch_rises idle=0.85 now=1.76
+F090: PASS  goblin road_no_sink dy range -0.03..-0.03
+F090: shot  v090_final_car_driving  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_car_driving err=0 size=(1920, 1080)
+F090: shot  v090_final_goblin_interior  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_goblin_interior err=0 size=(1920, 1080)
+F090: PASS  goblin steer_left dyaw=0.37 rad
+F090: PASS  goblin steer_right dyaw=-0.31 rad
+F090: PASS  goblin brake_to_zero speed=0.09 m/s
+F090: PASS  goblin reverse speed=-7.45 m/s gear=R
+F090: PASS  goblin handbrake before=4.1 after=0.3
+F090: PASS  goblin door_open angle=1.00
+F090: PASS  goblin door_close angle=0.00
+F090: PASS  goblin camera_chase mode=chase
+F090: PASS  goblin camera_hood mode=hood
+F090: PASS  goblin camera_interior mode=interior
+F090: PASS  goblin camera_orbit mode=orbit
+F090: PASS  goblin horn_on
+F090: PASS  goblin horn_off
+F090: PASS  goblin exit driving=false
+F090: === car  roma  ===
+F090: shot  v090_final_roma_parked  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_roma_parked err=0 size=(1920, 1080)
+F090: PASS  roma enter active=true
+F090: PASS  roma engine_started pitch=0.89
+F090: PASS  roma drive_forward speed=42.6 m/s (153 km/h) dist=102.6 m
+F090: PASS  roma top_speed_near speed=42.6 top=55.0
+F090: PASS  roma wheel_spin spin_delta=291.2 rad dist=102.6
+F090: PASS  roma engine_pitch_rises idle=0.89 now=1.75
+F090: PASS  roma road_no_sink dy range -0.01..-0.01
+F090: shot  v090_final_roma_interior  err= 0  size= (1920, 1080)
+F090: PASS  screenshot saved v090_final_roma_interior err=0 size=(1920, 1080)
+F090: PASS  roma steer_left dyaw=0.46 rad
+F090: PASS  roma steer_right dyaw=-0.25 rad
+F090: PASS  roma brake_to_zero speed=-0.01 m/s
+F090: PASS  roma reverse speed=-7.31 m/s gear=R
+F090: PASS  roma handbrake before=2.9 after=0.3

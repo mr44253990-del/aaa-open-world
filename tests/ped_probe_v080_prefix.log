@@ -1,0 +1,116 @@
+PED-PROBE-V080: started (target  30.0  sim-s, Medium)
+PED-PROBE-V080: world built in  285 s  named NPCs= 10  peds= 20
+PED-PROBE-V080: Medium applied, peds= 20  player= (0.0, 11.74218, 1050.0)
+PED-PROBE-V080: total respawns since build (spawn storm check) =  36
+PED-PROBE-V080: ped  0  file= low_poly_farmer_man.glb  speed= 1.34  start= (-289.8, 12.4, 908.0)  wp= 1  wait= 0.0
+PED-PROBE-V080: ped  1  file= desi_villager.glb  speed= 1.32  start= (8.4, 12.1, 908.0)  wp= 1  wait= 0.0
+PED-PROBE-V080: ped  2  file= low_poly_farmer_man.glb  speed= 1.47  start= (8.0, 12.0, 1208.0)  wp= 1  wait= 0.7
+PED-PROBE-V080: ped  3  file= low_poly_farmer_man.glb  speed= 1.85  start= (-289.1, 12.8, 1208.0)  wp= 1  wait= 0.0
+PED-PROBE-V080: ped  4  file= desi_villager.glb  speed= 1.93  start= (-288.8, 12.8, 1208.0)  wp= 1  wait= 0.0
+PED-PROBE-V080: ped  5  file= desi_villager.glb  speed= 1.93  start= (8.0, 12.0, 1208.0)  wp= 1  wait= 0.0
+PED-PROBE-V080: ped  6  file= low-poly_cartoon_boy_character.glb  speed= 1.15  start= (-290.1, 12.8, 1208.0)  wp= 1  wait= 0.0
+PED-PROBE-V080: ped  7  file= low_poly_farmer_man.glb  speed= 1.5  start= (310.4, 12.0, 1208.0)  wp= 1  wait= 0.0
+PED-PROBE-V080: ped  8  file= low_poly_farmer_man.glb  speed= 1.11  start= (-290.3, 12.8, 1208.0)  wp= 1  wait= 0.0
+PED-PROBE-V080: ped  9  file= low-poly_cartoon_boy_character.glb  speed= 1.82  start= (11.0, 12.1, 908.0)  wp= 1  wait= 0.0
+PED-PROBE-V080: ped  10  file= low-poly_cartoon_boy_character.glb  speed= 1.19  start= (-290.1, 12.8, 1208.0)  wp= 1  wait= 0.0
+PED-PROBE-V080: ped  11  file= desi_villager.glb  speed= 1.62  start= (-292.0, 12.4, 908.0)  wp= 1  wait= 1.3
+PED-PROBE-V080: ped  12  file= low-poly_cartoon_boy_character.glb  speed= 1.11  start= (308.0, 11.9, 1208.0)  wp= 1  wait= 0.2
+PED-PROBE-V080: ped  13  file= low_poly_farmer_man.glb  speed= 1.44  start= (310.4, 11.3, 908.0)  wp= 1  wait= 0.0
+PED-PROBE-V080: ped  14  file= desi_villager.glb  speed= 1.83  start= (-291.3, 12.4, 908.0)  wp= 1  wait= 0.0
+PED-PROBE-V080: ped  15  file= low_poly_farmer_man.glb  speed= 1.51  start= (-292.0, 12.8, 1208.0)  wp= 1  wait= 0.9
+PED-PROBE-V080: ped  16  file= desi_villager.glb  speed= 1.95  start= (311.1, 11.3, 908.0)  wp= 1  wait= 0.0
+PED-PROBE-V080: ped  17  file= desi_villager.glb  speed= 1.18  start= (-290.2, 12.8, 1208.0)  wp= 1  wait= 0.0
+PED-PROBE-V080: ped  18  file= desi_villager.glb  speed= 1.16  start= (9.9, 12.0, 1208.0)  wp= 1  wait= 0.0
+PED-PROBE-V080: ped  19  file= low_poly_farmer_man.glb  speed= 1.18  start= (-290.0, 12.8, 1208.0)  wp= 1  wait= 0.0
+PED-PROBE-V080: ped  0  file= low_poly_farmer_man.glb  disp= 40.3 m path= 40.3 m teleports= 0  end= (-249.4, 12.3, 908.0)   OK
+PED-PROBE-V080: ped  1  file= desi_villager.glb  disp= 39.7 m path= 39.7 m teleports= 0  end= (48.2, 11.6, 908.0)   OK
+PED-PROBE-V080: ped  2  file= low_poly_farmer_man.glb  disp= 43.1 m path= 43.0 m teleports= 0  end= (51.1, 11.9, 1208.0)   OK
+PED-PROBE-V080: ped  3  file= low_poly_farmer_man.glb  disp= 55.6 m path= 55.6 m teleports= 0  end= (-233.4, 12.8, 1208.0)   OK
+PED-PROBE-V080: ped  4  file= desi_villager.glb  disp= 57.9 m path= 57.8 m teleports= 0  end= (-230.9, 12.8, 1208.0)   OK
+PED-PROBE-V080: ped  5  file= desi_villager.glb  disp= 57.9 m path= 57.8 m teleports= 0  end= (65.9, 11.9, 1208.0)   OK
+PED-PROBE-V080: ped  6  file= low-poly_cartoon_boy_character.glb  disp= 34.6 m path= 34.6 m teleports= 0  end= (-255.5, 12.9, 1208.0)   OK
+PED-PROBE-V080: ped  7  file= low_poly_farmer_man.glb  disp= 45.1 m path= 45.1 m teleports= 0  end= (355.5, 11.8, 1208.0)   OK
+PED-PROBE-V080: ped  8  file= low_poly_farmer_man.glb  disp= 33.3 m path= 33.3 m teleports= 0  end= (-256.9, 12.9, 1208.0)   OK
+PED-PROBE-V080: ped  9  file= low-poly_cartoon_boy_character.glb  disp= 54.7 m path= 54.6 m teleports= 0  end= (65.7, 11.6, 908.0)   OK
+PED-PROBE-V080: ped  10  file= low-poly_cartoon_boy_character.glb  disp= 35.8 m path= 35.8 m teleports= 0  end= (-254.4, 12.9, 1208.0)   OK
+PED-PROBE-V080: ped  11  file= desi_villager.glb  disp= 46.4 m path= 46.4 m teleports= 0  end= (-245.6, 12.3, 908.0)   OK
+PED-PROBE-V080: ped  12  file= low-poly_cartoon_boy_character.glb  disp= 32.9 m path= 32.9 m teleports= 0  end= (340.9, 11.8, 1208.0)   OK
+PED-PROBE-V080: ped  13  file= low_poly_farmer_man.glb  disp= 43.3 m path= 43.2 m teleports= 0  end= (353.7, 11.3, 908.0)   OK
+PED-PROBE-V080: ped  14  file= desi_villager.glb  disp= 54.8 m path= 54.8 m teleports= 0  end= (-236.5, 12.3, 908.0)   OK
+PED-PROBE-V080: ped  15  file= low_poly_farmer_man.glb  disp= 43.9 m path= 43.9 m teleports= 0  end= (-248.1, 13.0, 1208.0)   OK
+PED-PROBE-V080: ped  16  file= desi_villager.glb  disp= 58.6 m path= 58.6 m teleports= 0  end= (369.7, 11.5, 908.0)   OK
+PED-PROBE-V080: ped  17  file= desi_villager.glb  disp= 35.4 m path= 35.4 m teleports= 0  end= (-254.8, 12.9, 1208.0)   OK
+PED-PROBE-V080: ped  18  file= desi_villager.glb  disp= 34.9 m path= 34.9 m teleports= 0  end= (44.8, 11.9, 1208.0)   OK
+PED-PROBE-V080: ped  19  file= low_poly_farmer_man.glb  disp= 35.3 m path= 35.3 m teleports= 0  end= (-254.8, 12.9, 1208.0)   OK
+PED-PROBE-V080: window sim= 30.0 s wall= 32.0 s frames= 3259  avg_delta= 0.008 s delta_min= 0.0  delta_max= 0.152  sim/wall= 0.95
+PED-PROBE-V080: moved>1m:  20 / 20  respawns_in_window= 0  repaths_in_window= 0  diorama_walkers= 0
+PED-PROBE-V080: STRESS teleport  0  ->  (800, 2200)  batch_respawns= 32  settle_respawns= 14  max_teleports_per_ped= 5
+PED-PROBE-V080: [ STRESS-settle ] ped  0  path= 6.7 m teleports= 4
+PED-PROBE-V080: [ STRESS-settle ] ped  1  path= 6.6 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  2  path= 7.3 m teleports= 3
+PED-PROBE-V080: [ STRESS-settle ] ped  3  path= 9.2 m teleports= 4
+PED-PROBE-V080: [ STRESS-settle ] ped  4  path= 9.6 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  5  path= 6.5 m teleports= 2
+PED-PROBE-V080: [ STRESS-settle ] ped  6  path= 5.8 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  7  path= 4.2 m teleports= 5
+PED-PROBE-V080: [ STRESS-settle ] ped  8  path= 5.5 m teleports= 2
+PED-PROBE-V080: [ STRESS-settle ] ped  9  path= 9.1 m teleports= 2
+PED-PROBE-V080: [ STRESS-settle ] ped  10  path= 4.6 m teleports= 3
+PED-PROBE-V080: [ STRESS-settle ] ped  11  path= 8.1 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  12  path= 2.5 m teleports= 3
+PED-PROBE-V080: [ STRESS-settle ] ped  13  path= 3.6 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  14  path= 9.1 m teleports= 4
+PED-PROBE-V080: [ STRESS-settle ] ped  15  path= 7.5 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  16  path= 5.0 m teleports= 2
+PED-PROBE-V080: [ STRESS-settle ] ped  17  path= 5.9 m teleports= 2
+PED-PROBE-V080: [ STRESS-settle ] ped  18  path= 3.5 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  19  path= 2.7 m teleports= 1
+PED-PROBE-V080: STRESS teleport  1  ->  (-800, 200)  batch_respawns= 20  settle_respawns= 0  max_teleports_per_ped= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  0  path= 6.7 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  1  path= 6.6 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  2  path= 7.4 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  3  path= 6.7 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  4  path= 9.7 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  5  path= 9.7 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  6  path= 2.4 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  7  path= 3.4 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  8  path= 5.6 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  9  path= 9.1 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  10  path= 6.0 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  11  path= 8.1 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  12  path= 5.5 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  13  path= 7.2 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  14  path= 4.5 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  15  path= 5.6 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  16  path= 9.8 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  17  path= 5.9 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  18  path= 5.8 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  19  path= 3.9 m teleports= 1
+PED-PROBE-V080: STRESS teleport  2  ->  (0, 1050)  batch_respawns= 26  settle_respawns= 4  max_teleports_per_ped= 3
+PED-PROBE-V080: [ STRESS-settle ] ped  0  path= 6.7 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  1  path= 6.6 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  2  path= 7.4 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  3  path= 9.2 m teleports= 3
+PED-PROBE-V080: [ STRESS-settle ] ped  4  path= 9.5 m teleports= 3
+PED-PROBE-V080: [ STRESS-settle ] ped  5  path= 9.7 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  6  path= 3.5 m teleports= 2
+PED-PROBE-V080: [ STRESS-settle ] ped  7  path= 3.4 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  8  path= 5.6 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  9  path= 9.1 m teleports= 2
+PED-PROBE-V080: [ STRESS-settle ] ped  10  path= 6.0 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  11  path= 8.1 m teleports= 2
+PED-PROBE-V080: [ STRESS-settle ] ped  12  path= 5.5 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  13  path= 7.2 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  14  path= 9.2 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  15  path= 3.8 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  16  path= 9.8 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  17  path= 5.8 m teleports= 3
+PED-PROBE-V080: [ STRESS-settle ] ped  18  path= 5.8 m teleports= 1
+PED-PROBE-V080: [ STRESS-settle ] ped  19  path= 5.9 m teleports= 1
+PED-PROBE-V080: FINAL-WALK moved>1m:  20 / 20  max_walker_dist_from_player= 362.654327392578 m
+PED-PROBE-V080: named  Rahim  pos= (10.0, 11.7, 1020.0)  dxz_from_def= 0.0  lines= 3   OK
+PED-PROBE-V080: named  Karim  pos= (300.0, 11.8, 1520.0)  dxz_from_def= 0.0  lines= 3   OK
+PED-PROBE-V080: named  Arif  pos= (-2500.0, 24.2, -1000.0)  dxz_from_def= 0.0  lines= 3   OK
+PED-PROBE-V080: quest-mark Karim visible= true   OK
+PED-PROBE-V080: VERDICT FAIL (moved 20/20, respawns 0, diorama 0, named_npcs OK, storm YES, final_walk 20/20)
+PED-PROBE-V080: DONE

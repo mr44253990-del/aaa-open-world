@@ -1,0 +1,941 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.5 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 20.1.2, 256 bits)
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+ERROR: Condition "status < 0" is true. Returning: ERR_CANT_OPEN
+   at: init_output_device (drivers/alsa/audio_driver_alsa.cpp:97)
+WARNING: All audio drivers failed, falling back to the dummy driver.
+     at: initialize (servers/audio/audio_server.cpp:258)
+
+M070: runner started (v0.7.0 missions)
+WARNING: Terrain3DAssets#9818:_update_texture_files:276: ID 0 albedo texture is not connected to a file.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:108)
+         [1] build (res://scripts/world.gd:57)
+WARNING: Terrain3DAssets#9818:_update_texture_files:276: ID 1 albedo texture is not connected to a file.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:108)
+         [1] build (res://scripts/world.gd:57)
+WARNING: Terrain3DAssets#9818:_update_texture_files:276: ID 2 albedo texture is not connected to a file.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:108)
+         [1] build (res://scripts/world.gd:57)
+WARNING: Terrain3DAssets#9818:_update_texture_files:276: ID 3 albedo texture is not connected to a file.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:108)
+         [1] build (res://scripts/world.gd:57)
+WARNING: Terrain3DAssets#9818:_update_texture_files:276: ID 4 albedo texture is not connected to a file.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:108)
+         [1] build (res://scripts/world.gd:57)
+WARNING: Terrain3DAssets#9818:_update_texture_files:276: ID 5 albedo texture is not connected to a file.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:108)
+         [1] build (res://scripts/world.gd:57)
+WARNING: Terrain3DAssets#9818:_update_texture_files:276: ID 6 albedo texture is not connected to a file.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:108)
+         [1] build (res://scripts/world.gd:57)
+WARNING: Terrain3DAssets#9818:_update_texture_files:276: ID 7 albedo texture is not connected to a file.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:108)
+         [1] build (res://scripts/world.gd:57)
+WARNING: Terrain3DAssets#9818:_update_texture_files:307: ID 0 normal texture is not connected to a file.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:108)
+         [1] build (res://scripts/world.gd:57)
+WARNING: Terrain3DAssets#9818:_update_texture_files:307: ID 1 normal texture is not connected to a file.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:108)
+         [1] build (res://scripts/world.gd:57)
+WARNING: Terrain3DAssets#9818:_update_texture_files:307: ID 2 normal texture is not connected to a file.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:108)
+         [1] build (res://scripts/world.gd:57)
+WARNING: Terrain3DAssets#9818:_update_texture_files:307: ID 3 normal texture is not connected to a file.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:108)
+         [1] build (res://scripts/world.gd:57)
+WARNING: Terrain3DAssets#9818:_update_texture_files:307: ID 4 normal texture is not connected to a file.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:108)
+         [1] build (res://scripts/world.gd:57)
+WARNING: Terrain3DAssets#9818:_update_texture_files:307: ID 5 normal texture is not connected to a file.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:108)
+         [1] build (res://scripts/world.gd:57)
+WARNING: Terrain3DAssets#9818:_update_texture_files:307: ID 6 normal texture is not connected to a file.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:108)
+         [1] build (res://scripts/world.gd:57)
+WARNING: Terrain3DAssets#9818:_update_texture_files:307: ID 7 normal texture is not connected to a file.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:108)
+         [1] build (res://scripts/world.gd:57)
+WARNING: instance_reset_physics_interpolation() is deprecated.
+     at: _instance_reset_physics_interpolation_bind_compat_104269 (servers/rendering/rendering_server.compat.inc:62)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:108)
+         [1] build (res://scripts/world.gd:57)
+WORLD: terrain regions=16 range=(-8.1875, 620.0)
+PROPS: autumn_house.glb -> 1 template(s), tris=7761
+PROPS: simple_low_poly_village_buildings.glb -> 3 template(s), tris=36052
+PROPS: low_poly_-_soviet__apartment_building_8k.glb -> 1 template(s), tris=10392
+PROPS: low_poly_night_city_building_skyline.glb -> 1 template(s), tris=6076
+PROPS: asian_shop_pack_free_gameready.glb -> 1 template(s), tris=38870
+PROPS: low_poly__school_building.glb -> 1 template(s), tris=4284
+PROPS: mosque_low_poly.glb -> 1 template(s), tris=7610
+PROPS: bridge.glb -> 1 template(s), tris=9934
+PROPS: stylized_rowboat__wooden_dock.glb -> 1 template(s), tris=22170
+PROPS: boat.glb -> 1 template(s), tris=939
+PROPS: fountain.glb -> 1 template(s), tris=2984
+PROPS: low_poly_waterfall_diorama.glb -> 1 template(s), tris=8280
+PROPS: the_lighthouse.glb -> 1 template(s), tris=13300
+PROPS: mountain_low_poly_for_distant_mountains.glb -> 1 template(s), tris=5000
+PROPS: cliff.glb -> 1 template(s), tris=5746
+PROPS: low_poly_stone_cave.glb -> 1 template(s), tris=4994
+PROPS: handpainted_pine_tree.glb -> 1 template(s), tris=219
+PROPS: palm_trees.glb -> 4 template(s), tris=2857
+PROPS: free_pack_-_stylized_hay_bale.glb -> 1 template(s), tris=4362
+PROPS: banana_tree_low_poly.glb -> 1 template(s), tris=9300
+PROPS: bamboo_bush.glb -> 1 template(s), tris=1098
+PROPS: jungle_tree.glb -> 1 template(s), tris=13724
+PROPS: stylized_bush.glb -> 1 template(s), tris=988
+PROPS: fern_grass_02.glb -> 1 template(s), tris=2128
+PROPS: old_well_with_hanging_bucket.glb -> 1 template(s), tris=7286
+PROPS: low_poly_wooden_cart.glb -> 1 template(s), tris=16520
+PROPS: fence_pack_-_low_poly_game_ready.glb -> 72 template(s), tris=13384
+PROPS: low_poly_traditional_market_stall.glb -> 1 template(s), tris=8373
+PROPS: birch_tree.glb -> 1 template(s), tris=2352
+PROPS: cypress_tree.glb -> 1 template(s), tris=1765
+PROPS: oak_tree.glb -> 1 template(s), tris=936
+PROPS: sakura_tree.glb -> 1 template(s), tris=7007
+PROPS: maple_tree.glb -> 1 template(s), tris=12533
+PROPS: tree_unknown.glb -> 1 template(s), tris=3201
+PROPS: pine_small.glb -> 1 template(s), tris=708
+PROPS: pine_tree.glb -> 1 template(s), tris=334
+PROPS: grass_pack_9_vars.glb -> 1 template(s), tris=92
+PROPS: grass_pack_4pcs.glb -> 4 template(s), tris=130
+PROPS: grass_patches.glb -> 1 template(s), tris=1910
+PROPS: flowers_daisies.glb -> 1 template(s), tris=176
+PROPS: flowers_bunch.glb -> 1 template(s), tris=1681
+PROPS: flower_single.glb -> 1 template(s), tris=896
+PROPS: houses_free.glb -> 6 template(s), tris=11206
+PROPS: house_single.glb -> 1 template(s), tris=796
+PROPS: house_pack_8.glb -> 20 template(s), tris=68575
+PROPS: city_buildings.glb -> 1 template(s), tris=7150
+PROPS: bush_simple.glb -> 1 template(s), tris=176
+PROPS: bush_buxus.glb -> 1 template(s), tris=1080
+PROPS: rocks_lowpoly.glb -> 1 template(s), tris=650
+PROPS: street_lights.glb -> 8 template(s), tris=10931
+PROPS: tuft_of_grass.glb -> 1 template(s), tris=28688
+PROPS: stylized_grass_tuft.glb -> 1 template(s), tris=224
+PROPS: spring_lungwort.glb -> 1 template(s), tris=35096
+PROPS: stylized_flowers_dandelions.glb -> 1 template(s), tris=1816
+PROPS: coconut_tree.glb -> 1 template(s), tris=1412
+PROPS: mango_tree.glb -> 1 template(s), tris=1476
+PROPS: medieval_house.glb -> 1 template(s), tris=693
+PROPS: farmhouse.glb -> 1 template(s), tris=2479
+PROPS: log_cabin.glb -> 1 template(s), tris=8776
+PROPS: barn.glb -> 1 template(s), tris=253
+PROPS: windmill.glb -> 1 template(s), tris=704
+PROPS: stone_lantern.glb -> 1 template(s), tris=3140
+PROPS: park_bench.glb -> 1 template(s), tris=4796
+PROPS: grass_pack_15.glb -> 1 template(s), tris=513
+PROPS: big_old_tree.glb -> 1 template(s), tris=31532
+PROPS: aztec_temple.glb -> 1 template(s), tris=24416
+PROPS: stone_pack.glb -> 20 template(s), tris=46704
+PROPS: hero_house_1.glb -> 1 template(s), tris=4742
+PROPS: hero_house_2.glb -> 1 template(s), tris=1979
+PROPS: hero_house_3.glb -> 1 template(s), tris=4278
+PROPS: hero_house_4.glb -> 1 template(s), tris=4503
+PROPS: hero_house_5.glb -> 1 template(s), tris=4690
+PROPS: hero_house_sweet.glb -> 1 template(s), tris=3700
+PROPS: hero_house_small.glb -> 1 template(s), tris=2012
+PROPS: apple_tree.glb -> 1 template(s), tris=2532
+PROPS: orange_tree.glb -> 1 template(s), tris=508
+PROPS: lemon_tree.glb -> 1 template(s), tris=14275
+PROPS: papaya_tree.glb -> 1 template(s), tris=7975
+PROPS: hero_flowers_pack.glb -> 1 template(s), tris=7200
+PROPS: hero_flowers_pack2.glb -> 1 template(s), tris=216
+PROPS: hero_street_lamp.glb -> 1 template(s), tris=852
+PROPS: hero_traffic_light.glb -> 1 template(s), tris=4128
+PROPS: hero_fire_hydrant.glb -> 1 template(s), tris=13812
+PROPS: city street frontage + lamps placed
+PROPS: city blocks houses=2447 glb_houses=594 street_trees=862
+PROPS: pines=240 palms=72
+PROPS: stylized_bush.glb instances=90
+PROPS: jungle_tree.glb instances=30
+PROPS: banana_tree_low_poly.glb instances=57
+PROPS: bamboo_bush.glb instances=156
+PROPS: fern_grass_02.glb instances=240
+PROPS: oak_tree.glb instances=120
+PROPS: birch_tree.glb instances=36
+PROPS: maple_tree.glb instances=7
+PROPS: palm_trees.glb instances=1
+PROPS: cluster palm_trees.glb instances=7
+PROPS: bush_simple.glb instances=360
+PROPS: bush_buxus.glb instances=150
+PROPS: cluster jungle_tree.glb instances=10
+PROPS: cluster banana_tree_low_poly.glb instances=15
+PROPS: cluster bamboo_bush.glb instances=27
+PROPS: cluster oak_tree.glb instances=17
+PROPS: cluster fern_grass_02.glb instances=60
+PROPS: cluster mango_tree.glb instances=7
+PROPS: cluster coconut_tree.glb instances=5
+PROPS: cluster jungle_tree.glb instances=2
+PROPS: cluster banana_tree_low_poly.glb instances=4
+PROPS: cluster bamboo_bush.glb instances=33
+PROPS: cluster fern_grass_02.glb instances=33
+PROPS: cluster oak_tree.glb instances=33
+PROPS: cluster mango_tree.glb instances=6
+PROPS: cluster bush_simple.glb instances=66
+PROPS: cluster coconut_tree.glb instances=5
+PROPS: cluster bush_buxus.glb instances=24
+PROPS: cluster fern_grass_02.glb instances=18
+PROPS: cluster bush_simple.glb instances=30
+PROPS: cluster bamboo_bush.glb instances=9
+PROPS: jungle village houses=8 path segments=4
+PROPS: cluster oak_tree.glb instances=4
+PROPS: cluster maple_tree.glb instances=1
+PROPS: cluster birch_tree.glb instances=2
+PROPS: cluster sakura_tree.glb instances=2
+PROPS: pine_tree.glb instances=210
+PROPS: pine_small.glb instances=90
+PROPS: cypress_tree.glb instances=30
+PROPS: rocks_lowpoly.glb instances=18
+PROPS: cluster pine_tree.glb instances=48
+PROPS: cluster pine_small.glb instances=24
+PROPS: cluster cypress_tree.glb instances=12
+PROPS: cluster pine_tree.glb instances=36
+PROPS: cluster pine_small.glb instances=12
+PROPS: cluster cypress_tree.glb instances=6
+PROPS: cluster rocks_lowpoly.glb instances=24
+PROPS: oak_tree.glb instances=54
+PROPS: birch_tree.glb instances=30
+PROPS: cypress_tree.glb instances=18
+PROPS: sakura_tree.glb instances=6
+PROPS: houses_free.glb instances=24
+PROPS: house_pack_8.glb instances=12
+PROPS: city_buildings.glb instances=9
+PROPS: city street GLB trees oak=144 cypress=88
+PROPS: oak_tree.glb instances=54
+PROPS: birch_tree.glb instances=12
+PROPS: maple_tree.glb instances=4
+PROPS: tree_unknown.glb instances=12
+PROPS: oak_tree.glb instances=18
+PROPS: house_single.glb instances=21
+PROPS: cluster house_single.glb instances=14
+PROPS: cluster houses_free.glb instances=6
+PROPS: cluster house_single.glb instances=5
+PROPS: cluster houses_free.glb instances=2
+PROPS: cluster mango_tree.glb instances=10
+PROPS: cluster oak_tree.glb instances=7
+PROPS: cluster birch_tree.glb instances=4
+PROPS: cluster banana_tree_low_poly.glb instances=2
+PROPS: cluster coconut_tree.glb instances=4
+PROPS: grass_pack_9_vars.glb instances=1080
+PROPS: grass_pack_4pcs.glb instances=600
+PROPS: grass_patches.glb instances=24
+PROPS: flowers_daisies.glb instances=300
+PROPS: flowers_bunch.glb instances=36
+PROPS: flower_single.glb instances=36
+PROPS: rocks_lowpoly.glb instances=8
+PROPS: bush_simple.glb instances=2
+PROPS: rocks_lowpoly.glb instances=48
+PROPS: bush_simple.glb instances=19
+PROPS: cluster rocks_lowpoly.glb instances=5
+PROPS: cluster bush_simple.glb instances=5
+PROPS: cluster rocks_lowpoly.glb instances=5
+PROPS: cluster bush_simple.glb instances=5
+PROPS: cluster rocks_lowpoly.glb instances=5
+PROPS: cluster bush_simple.glb instances=5
+PROPS: cluster rocks_lowpoly.glb instances=5
+PROPS: cluster bush_simple.glb instances=5
+PROPS: cluster rocks_lowpoly.glb instances=5
+PROPS: cluster bush_simple.glb instances=5
+PROPS: cluster rocks_lowpoly.glb instances=6
+PROPS: cluster bush_simple.glb instances=6
+PROPS: street_lights instances=71
+PROPS: canopy layer instances=8799 tris=52794
+PROPS: medieval_house.glb instances=5
+PROPS: farmhouse.glb instances=4
+PROPS: log_cabin.glb instances=2
+PROPS: barn.glb instances=4
+PROPS: cluster medieval_house.glb instances=4
+PROPS: cluster farmhouse.glb instances=4
+PROPS: cluster log_cabin.glb instances=2
+PROPS: cluster barn.glb instances=3
+PROPS: cluster flowers_daisies.glb instances=300
+PROPS: cluster stylized_flowers_dandelions.glb instances=48
+PROPS: cluster flowers_bunch.glb instances=24
+PROPS: cluster stylized_grass_tuft.glb instances=480
+PROPS: cluster grass_pack_15.glb instances=90
+PROPS: cluster grass_pack_9_vars.glb instances=600
+PROPS: cluster flowers_daisies.glb instances=180
+PROPS: cluster stylized_flowers_dandelions.glb instances=24
+PROPS: cluster stylized_grass_tuft.glb instances=240
+PROPS: cluster grass_pack_9_vars.glb instances=300
+PROPS: cluster flowers_daisies.glb instances=180
+PROPS: cluster stylized_flowers_dandelions.glb instances=24
+PROPS: cluster stylized_grass_tuft.glb instances=240
+PROPS: cluster grass_pack_9_vars.glb instances=180
+PROPS: cluster flowers_daisies.glb instances=120
+PROPS: cluster stylized_grass_tuft.glb instances=180
+PROPS: cluster grass_pack_9_vars.glb instances=240
+PROPS: cluster oak_tree.glb instances=5
+PROPS: v060 meadow clusters placed
+PROPS: coconut_tree.glb instances=5
+PROPS: coconut_tree.glb instances=2
+PROPS: cluster coconut_tree.glb instances=7
+PROPS: cluster coconut_tree.glb instances=5
+PROPS: cluster coconut_tree.glb instances=5
+PROPS: mango_tree.glb instances=15
+PROPS: mango_tree.glb instances=9
+PROPS: mango_tree.glb instances=6
+PROPS: cluster big_old_tree.glb instances=1
+PROPS: cluster big_old_tree.glb instances=1
+PROPS: stylized_grass_tuft.glb instances=600
+PROPS: grass_pack_15.glb instances=210
+PROPS: stylized_flowers_dandelions.glb instances=120
+PROPS: mixed stone_pack.glb instances=7 templates_used=16
+PROPS: mixed stone_pack.glb instances=7 templates_used=16
+PROPS: v060 placed
+PROPS: apple_tree.glb instances=15
+PROPS: orange_tree.glb instances=24
+PROPS: apple_tree.glb instances=12
+PROPS: orange_tree.glb instances=15
+PROPS: apple_tree.glb instances=6
+PROPS: orange_tree.glb instances=9
+PROPS: cluster papaya_tree.glb instances=4
+PROPS: cluster papaya_tree.glb instances=2
+PROPS: cluster papaya_tree.glb instances=2
+PROPS: cluster hero_flowers_pack2.glb instances=240
+PROPS: cluster hero_flowers_pack2.glb instances=120
+PROPS: hero_flowers_pack2.glb instances=180
+PROPS: v070 hero placed
+PROPS: roof pyramids=44
+STREAM: chunks=9 +9 -0 player_chunk=(4, 4) ahead=(0, 0) r=1
+NPC: model low_poly_queenskings_guard_fixed.glb raw_h=19.54 scale=0.09 centre=(0.214011, -15.02503, -0.050947)
+NPC: Rahim (City Guard, low_poly_queenskings_guard_fixed.glb) at (10.0, 11.625, 1020.0) zone=City
+NPC: model the_noble_craftsman.glb raw_h=54.12 scale=0.03 centre=(-3.105649, -0.000413, 7.709169)
+NPC: Karim (Shopkeeper, the_noble_craftsman.glb) at (300.0, 11.77344, 1520.0) zone=City
+NPC: model simple_low-poly_woman_villager.glb raw_h=395.45 scale=0.0 centre=(0.0, 2.499842, 3.612171)
+NPC: Amina (Village Woman, simple_low-poly_woman_villager.glb) at (2880.0, 18.03125, 1180.0) zone=Village
+NPC: model desi_villager.glb raw_h=3.48 scale=0.52 centre=(0.11663, 0.001868, 0.072067)
+NPC: Sakib (Village Man, desi_villager.glb) at (2600.0, 17.0, 800.0) zone=Village
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=0.98 centre=(0.005119, 0.001098, -0.016232)
+NPC: Jamal (Farmer, low_poly_farmer_man.glb) at (2700.0, 28.10938, 500.0) zone=Village
+NPC: model fisherman_low_poly.glb raw_h=4.9 scale=0.37 centre=(0.120997, 0.004402, 0.261503)
+NPC: Rafiq (Fisherman, fisherman_low_poly.glb) at (-1800.0, 1.668945, 2850.0) zone=Coast
+NPC: model hiker.glb raw_h=182.03 scale=0.01 centre=(-0.242929, 0.0, 3.625519)
+NPC: Tenzing (Mountaineer, hiker.glb) at (0.0, 55.96875, -1750.0) zone=Mountain
+NPC: model the_adventurer.glb raw_h=212.01 scale=0.01 centre=(-265.3098, -185.7605, 7.091654)
+NPC: Arif (Jungle Explorer, the_adventurer.glb) at (-2500.0, 24.26562, -1000.0) zone=Jungle
+NPC: low-poly_cartoon_boy_character.glb degenerate h=0.03531722351909 — resetting 0.01 ancestor scale
+NPC: reset scale on 1ac3e80c427a4bbcb7c8d4b554ba62da_fbx
+NPC: model low-poly_cartoon_boy_character.glb raw_h=3.53 scale=0.35 centre=(-0.003667, 4.385011, -0.060342)
+NPC: Rafi (Village Child, low-poly_cartoon_boy_character.glb) at (2750.0, 20.25, 900.0) zone=Village
+NPC: model old_village_granny.glb raw_h=3.07 scale=0.52 centre=(-0.028318, -3.162714, -0.004436)
+NPC: Dadi (Village Elder, old_village_granny.glb) at (2930.0, 17.01562, 1240.0) zone=Village
+NPC: model the_noble_craftsman.glb raw_h=54.12 scale=0.03 centre=(-3.105649, -0.000413, 7.709169)
+NPC: model desi_villager.glb raw_h=3.48 scale=0.49 centre=(0.11663, 0.001868, 0.072067)
+NPC: low-poly_cartoon_boy_character.glb degenerate h=0.03531722351909 — resetting 0.01 ancestor scale
+NPC: reset scale on 1ac3e80c427a4bbcb7c8d4b554ba62da_fbx
+NPC: model low-poly_cartoon_boy_character.glb raw_h=3.53 scale=0.35 centre=(-0.003667, 4.385011, -0.060342)
+NPC: model the_adventurer.glb raw_h=212.01 scale=0.01 centre=(-265.3098, -185.7605, 7.091654)
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=0.97 centre=(0.005119, 0.001098, -0.016232)
+NPC: low-poly_cartoon_boy_character.glb degenerate h=0.03531722351909 — resetting 0.01 ancestor scale
+NPC: reset scale on 1ac3e80c427a4bbcb7c8d4b554ba62da_fbx
+NPC: model low-poly_cartoon_boy_character.glb raw_h=3.53 scale=0.36 centre=(-0.003667, 4.385011, -0.060342)
+NPC: model the_adventurer.glb raw_h=212.01 scale=0.01 centre=(-265.3098, -185.7605, 7.091654)
+NPC: model the_noble_craftsman.glb raw_h=54.12 scale=0.03 centre=(-3.105649, -0.000413, 7.709169)
+NPC: model desi_villager.glb raw_h=3.48 scale=0.49 centre=(0.11663, 0.001868, 0.072067)
+NPC: low-poly_cartoon_boy_character.glb degenerate h=0.03531722351909 — resetting 0.01 ancestor scale
+NPC: reset scale on 1ac3e80c427a4bbcb7c8d4b554ba62da_fbx
+NPC: model low-poly_cartoon_boy_character.glb raw_h=3.53 scale=0.33 centre=(-0.003667, 4.385011, -0.060342)
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=0.92 centre=(0.005119, 0.001098, -0.016232)
+NPC: model the_noble_craftsman.glb raw_h=54.12 scale=0.03 centre=(-3.105649, -0.000413, 7.709169)
+NPC: low-poly_cartoon_boy_character.glb degenerate h=0.03531722351909 — resetting 0.01 ancestor scale
+NPC: reset scale on 1ac3e80c427a4bbcb7c8d4b554ba62da_fbx
+NPC: model low-poly_cartoon_boy_character.glb raw_h=3.53 scale=0.35 centre=(-0.003667, 4.385011, -0.060342)
+NPC: model the_adventurer.glb raw_h=212.01 scale=0.01 centre=(-265.3098, -185.7605, 7.091654)
+NPC: model the_noble_craftsman.glb raw_h=54.12 scale=0.03 centre=(-3.105649, -0.000413, 7.709169)
+NPC: model the_noble_craftsman.glb raw_h=54.12 scale=0.03 centre=(-3.105649, -0.000413, 7.709169)
+NPC: model the_adventurer.glb raw_h=212.01 scale=0.01 centre=(-265.3098, -185.7605, 7.091654)
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=0.91 centre=(0.005119, 0.001098, -0.016232)
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=0.99 centre=(0.005119, 0.001098, -0.016232)
+NPC: low-poly_cartoon_boy_character.glb degenerate h=0.03531722351909 — resetting 0.01 ancestor scale
+NPC: reset scale on 1ac3e80c427a4bbcb7c8d4b554ba62da_fbx
+NPC: model low-poly_cartoon_boy_character.glb raw_h=3.53 scale=0.33 centre=(-0.003667, 4.385011, -0.060342)
+NPC: pedestrians spawned=20
+MISSIONS: herbs placed=5
+BOARD: ready, open button at top-left, panel centred 720.0x640.0
+EFFECTS: ready, quality=1
+EFFECTS: accept burst at (10.0, 11.625, 1020.0)
+MISSIONS: 100 missions ready (6 original + 94 generated), active=Welcome to the City
+WORLD: quality=Medium density=0.6
+PROPS: city street frontage + lamps placed
+PROPS: city blocks houses=2447 glb_houses=594 street_trees=862
+PROPS: pines=400 palms=93
+PROPS: stylized_bush.glb instances=150
+PROPS: jungle_tree.glb instances=50
+PROPS: banana_tree_low_poly.glb instances=95
+PROPS: bamboo_bush.glb instances=260
+PROPS: fern_grass_02.glb instances=400
+PROPS: oak_tree.glb instances=200
+PROPS: birch_tree.glb instances=60
+PROPS: maple_tree.glb instances=12
+PROPS: palm_trees.glb instances=4
+PROPS: cluster palm_trees.glb instances=12
+PROPS: bush_simple.glb instances=600
+PROPS: bush_buxus.glb instances=250
+PROPS: cluster jungle_tree.glb instances=16
+PROPS: cluster banana_tree_low_poly.glb instances=25
+PROPS: cluster bamboo_bush.glb instances=45
+PROPS: cluster oak_tree.glb instances=28
+PROPS: cluster fern_grass_02.glb instances=100
+PROPS: cluster mango_tree.glb instances=12
+PROPS: cluster coconut_tree.glb instances=8
+PROPS: cluster jungle_tree.glb instances=4
+PROPS: cluster banana_tree_low_poly.glb instances=6
+PROPS: cluster bamboo_bush.glb instances=55
+PROPS: cluster fern_grass_02.glb instances=55
+PROPS: cluster oak_tree.glb instances=55
+PROPS: cluster mango_tree.glb instances=10
+PROPS: cluster bush_simple.glb instances=110
+PROPS: cluster coconut_tree.glb instances=8
+PROPS: cluster bush_buxus.glb instances=40
+PROPS: cluster fern_grass_02.glb instances=30
+PROPS: cluster bush_simple.glb instances=50
+PROPS: cluster bamboo_bush.glb instances=15
+PROPS: jungle village houses=8 path segments=4
+PROPS: cluster oak_tree.glb instances=6
+PROPS: cluster maple_tree.glb instances=2
+PROPS: cluster birch_tree.glb instances=3
+PROPS: cluster sakura_tree.glb instances=3
+PROPS: pine_tree.glb instances=350
+PROPS: pine_small.glb instances=150
+PROPS: cypress_tree.glb instances=50
+PROPS: rocks_lowpoly.glb instances=30
+PROPS: cluster pine_tree.glb instances=80
+PROPS: cluster pine_small.glb instances=40
+PROPS: cluster cypress_tree.glb instances=20
+PROPS: cluster pine_tree.glb instances=60
+PROPS: cluster pine_small.glb instances=20
+PROPS: cluster cypress_tree.glb instances=10
+PROPS: cluster rocks_lowpoly.glb instances=40
+PROPS: oak_tree.glb instances=90
+PROPS: birch_tree.glb instances=50
+PROPS: cypress_tree.glb instances=30
+PROPS: sakura_tree.glb instances=10
+PROPS: houses_free.glb instances=40
+PROPS: house_pack_8.glb instances=20
+PROPS: city_buildings.glb instances=15
+PROPS: city street GLB trees oak=144 cypress=88
+PROPS: oak_tree.glb instances=90
+PROPS: birch_tree.glb instances=20
+PROPS: maple_tree.glb instances=6
+PROPS: tree_unknown.glb instances=20
+PROPS: oak_tree.glb instances=30
+PROPS: house_single.glb instances=35
+PROPS: cluster house_single.glb instances=24
+PROPS: cluster houses_free.glb instances=10
+PROPS: cluster house_single.glb instances=8
+PROPS: cluster houses_free.glb instances=4
+PROPS: cluster mango_tree.glb instances=16
+PROPS: cluster oak_tree.glb instances=12
+PROPS: cluster birch_tree.glb instances=6
+PROPS: cluster banana_tree_low_poly.glb instances=4
+PROPS: cluster coconut_tree.glb instances=6
+PROPS: grass_pack_9_vars.glb instances=1800
+PROPS: grass_pack_4pcs.glb instances=1000
+PROPS: grass_patches.glb instances=40
+PROPS: flowers_daisies.glb instances=500
+PROPS: flowers_bunch.glb instances=60
+PROPS: flower_single.glb instances=60
+PROPS: rocks_lowpoly.glb instances=13
+PROPS: bush_simple.glb instances=4
+PROPS: rocks_lowpoly.glb instances=80
+PROPS: bush_simple.glb instances=37
+PROPS: cluster rocks_lowpoly.glb instances=8
+PROPS: cluster bush_simple.glb instances=8
+PROPS: cluster rocks_lowpoly.glb instances=8
+PROPS: cluster bush_simple.glb instances=8
+PROPS: cluster rocks_lowpoly.glb instances=8
+PROPS: cluster bush_simple.glb instances=8
+PROPS: cluster rocks_lowpoly.glb instances=8
+PROPS: cluster bush_simple.glb instances=8
+PROPS: cluster rocks_lowpoly.glb instances=8
+PROPS: cluster bush_simple.glb instances=8
+PROPS: cluster rocks_lowpoly.glb instances=10
+PROPS: cluster bush_simple.glb instances=10
+PROPS: street_lights instances=126
+PROPS: canopy layer instances=14454 tris=86724
+PROPS: medieval_house.glb instances=8
+PROPS: farmhouse.glb instances=6
+PROPS: log_cabin.glb instances=3
+PROPS: barn.glb instances=6
+PROPS: cluster medieval_house.glb instances=6
+PROPS: cluster farmhouse.glb instances=6
+PROPS: cluster log_cabin.glb instances=3
+PROPS: cluster barn.glb instances=5
+PROPS: cluster flowers_daisies.glb instances=500
+PROPS: cluster stylized_flowers_dandelions.glb instances=80
+PROPS: cluster flowers_bunch.glb instances=40
+PROPS: cluster stylized_grass_tuft.glb instances=800
+PROPS: cluster grass_pack_15.glb instances=150
+PROPS: cluster grass_pack_9_vars.glb instances=1000
+PROPS: cluster flowers_daisies.glb instances=300
+PROPS: cluster stylized_flowers_dandelions.glb instances=40
+PROPS: cluster stylized_grass_tuft.glb instances=400
+PROPS: cluster grass_pack_9_vars.glb instances=500
+PROPS: cluster flowers_daisies.glb instances=300
+PROPS: cluster stylized_flowers_dandelions.glb instances=40
+PROPS: cluster stylized_grass_tuft.glb instances=400
+PROPS: cluster grass_pack_9_vars.glb instances=300
+PROPS: cluster flowers_daisies.glb instances=200
+PROPS: cluster stylized_grass_tuft.glb instances=300
+PROPS: cluster grass_pack_9_vars.glb instances=400
+PROPS: cluster oak_tree.glb instances=8
+PROPS: v060 meadow clusters placed
+PROPS: coconut_tree.glb instances=10
+PROPS: coconut_tree.glb instances=3
+PROPS: cluster coconut_tree.glb instances=12
+PROPS: cluster coconut_tree.glb instances=8
+PROPS: cluster coconut_tree.glb instances=8
+PROPS: mango_tree.glb instances=25
+PROPS: mango_tree.glb instances=15
+PROPS: mango_tree.glb instances=10
+PROPS: cluster big_old_tree.glb instances=1
+PROPS: cluster big_old_tree.glb instances=1
+PROPS: stylized_grass_tuft.glb instances=1000
+PROPS: grass_pack_15.glb instances=350
+PROPS: stylized_flowers_dandelions.glb instances=200
+PROPS: mixed stone_pack.glb instances=12 templates_used=16
+PROPS: mixed stone_pack.glb instances=12 templates_used=16
+PROPS: v060 placed
+PROPS: apple_tree.glb instances=25
+PROPS: orange_tree.glb instances=40
+PROPS: apple_tree.glb instances=20
+PROPS: orange_tree.glb instances=25
+PROPS: apple_tree.glb instances=10
+PROPS: orange_tree.glb instances=15
+PROPS: cluster papaya_tree.glb instances=6
+PROPS: cluster papaya_tree.glb instances=4
+PROPS: cluster papaya_tree.glb instances=4
+PROPS: cluster hero_flowers_pack2.glb instances=400
+PROPS: cluster hero_flowers_pack2.glb instances=200
+PROPS: hero_flowers_pack2.glb instances=300
+PROPS: v070 hero placed
+PROPS: roof pyramids=44
+PROPS: rebuilt prop_scale=1.0 mm_buckets=923 inst_chunks=33 mesh_chunks=35
+STREAM: chunks=25 +25 -0 player_chunk=(4, 5) ahead=(0, 0) r=2
+STREAM: rebuilt chunks at density=1.0 radius=2 eff_radius=2 ultra=false
+WORLD: quality=High density=1.0
+WORLD: quality=High density=1.0
+WORLD: fps_booster=false
+M070: world built in  89 s
+PROPS: city street frontage + lamps placed
+PROPS: city blocks houses=2447 glb_houses=594 street_trees=862
+PROPS: pines=240 palms=72
+PROPS: stylized_bush.glb instances=90
+PROPS: jungle_tree.glb instances=30
+PROPS: banana_tree_low_poly.glb instances=57
+PROPS: bamboo_bush.glb instances=156
+PROPS: fern_grass_02.glb instances=240
+PROPS: oak_tree.glb instances=120
+PROPS: birch_tree.glb instances=36
+PROPS: maple_tree.glb instances=7
+PROPS: palm_trees.glb instances=1
+PROPS: cluster palm_trees.glb instances=7
+PROPS: bush_simple.glb instances=360
+PROPS: bush_buxus.glb instances=150
+PROPS: cluster jungle_tree.glb instances=10
+PROPS: cluster banana_tree_low_poly.glb instances=15
+PROPS: cluster bamboo_bush.glb instances=27
+PROPS: cluster oak_tree.glb instances=17
+PROPS: cluster fern_grass_02.glb instances=60
+PROPS: cluster mango_tree.glb instances=7
+PROPS: cluster coconut_tree.glb instances=5
+PROPS: cluster jungle_tree.glb instances=2
+PROPS: cluster banana_tree_low_poly.glb instances=4
+PROPS: cluster bamboo_bush.glb instances=33
+PROPS: cluster fern_grass_02.glb instances=33
+PROPS: cluster oak_tree.glb instances=33
+PROPS: cluster mango_tree.glb instances=6
+PROPS: cluster bush_simple.glb instances=66
+PROPS: cluster coconut_tree.glb instances=5
+PROPS: cluster bush_buxus.glb instances=24
+PROPS: cluster fern_grass_02.glb instances=18
+PROPS: cluster bush_simple.glb instances=30
+PROPS: cluster bamboo_bush.glb instances=9
+PROPS: jungle village houses=8 path segments=4
+PROPS: cluster oak_tree.glb instances=4
+PROPS: cluster maple_tree.glb instances=1
+PROPS: cluster birch_tree.glb instances=2
+PROPS: cluster sakura_tree.glb instances=2
+PROPS: pine_tree.glb instances=210
+PROPS: pine_small.glb instances=90
+PROPS: cypress_tree.glb instances=30
+PROPS: rocks_lowpoly.glb instances=18
+PROPS: cluster pine_tree.glb instances=48
+PROPS: cluster pine_small.glb instances=24
+PROPS: cluster cypress_tree.glb instances=12
+PROPS: cluster pine_tree.glb instances=36
+PROPS: cluster pine_small.glb instances=12
+PROPS: cluster cypress_tree.glb instances=6
+PROPS: cluster rocks_lowpoly.glb instances=24
+PROPS: oak_tree.glb instances=54
+PROPS: birch_tree.glb instances=30
+PROPS: cypress_tree.glb instances=18
+PROPS: sakura_tree.glb instances=6
+PROPS: houses_free.glb instances=24
+PROPS: house_pack_8.glb instances=12
+PROPS: city_buildings.glb instances=9
+PROPS: city street GLB trees oak=144 cypress=88
+PROPS: oak_tree.glb instances=54
+PROPS: birch_tree.glb instances=12
+PROPS: maple_tree.glb instances=4
+PROPS: tree_unknown.glb instances=12
+PROPS: oak_tree.glb instances=18
+PROPS: house_single.glb instances=21
+PROPS: cluster house_single.glb instances=14
+PROPS: cluster houses_free.glb instances=6
+PROPS: cluster house_single.glb instances=5
+PROPS: cluster houses_free.glb instances=2
+PROPS: cluster mango_tree.glb instances=10
+PROPS: cluster oak_tree.glb instances=7
+PROPS: cluster birch_tree.glb instances=4
+PROPS: cluster banana_tree_low_poly.glb instances=2
+PROPS: cluster coconut_tree.glb instances=4
+PROPS: grass_pack_9_vars.glb instances=1080
+PROPS: grass_pack_4pcs.glb instances=600
+PROPS: grass_patches.glb instances=24
+PROPS: flowers_daisies.glb instances=300
+PROPS: flowers_bunch.glb instances=36
+PROPS: flower_single.glb instances=36
+PROPS: rocks_lowpoly.glb instances=8
+PROPS: bush_simple.glb instances=2
+PROPS: rocks_lowpoly.glb instances=48
+PROPS: bush_simple.glb instances=19
+PROPS: cluster rocks_lowpoly.glb instances=5
+PROPS: cluster bush_simple.glb instances=5
+PROPS: cluster rocks_lowpoly.glb instances=5
+PROPS: cluster bush_simple.glb instances=5
+PROPS: cluster rocks_lowpoly.glb instances=5
+PROPS: cluster bush_simple.glb instances=5
+PROPS: cluster rocks_lowpoly.glb instances=5
+PROPS: cluster bush_simple.glb instances=5
+PROPS: cluster rocks_lowpoly.glb instances=5
+PROPS: cluster bush_simple.glb instances=5
+PROPS: cluster rocks_lowpoly.glb instances=6
+PROPS: cluster bush_simple.glb instances=6
+PROPS: street_lights instances=71
+PROPS: canopy layer instances=8799 tris=52794
+PROPS: medieval_house.glb instances=5
+PROPS: farmhouse.glb instances=4
+PROPS: log_cabin.glb instances=2
+PROPS: barn.glb instances=4
+PROPS: cluster medieval_house.glb instances=4
+PROPS: cluster farmhouse.glb instances=4
+PROPS: cluster log_cabin.glb instances=2
+PROPS: cluster barn.glb instances=3
+PROPS: cluster flowers_daisies.glb instances=300
+PROPS: cluster stylized_flowers_dandelions.glb instances=48
+PROPS: cluster flowers_bunch.glb instances=24
+PROPS: cluster stylized_grass_tuft.glb instances=480
+PROPS: cluster grass_pack_15.glb instances=90
+PROPS: cluster grass_pack_9_vars.glb instances=600
+PROPS: cluster flowers_daisies.glb instances=180
+PROPS: cluster stylized_flowers_dandelions.glb instances=24
+PROPS: cluster stylized_grass_tuft.glb instances=240
+PROPS: cluster grass_pack_9_vars.glb instances=300
+PROPS: cluster flowers_daisies.glb instances=180
+PROPS: cluster stylized_flowers_dandelions.glb instances=24
+PROPS: cluster stylized_grass_tuft.glb instances=240
+PROPS: cluster grass_pack_9_vars.glb instances=180
+PROPS: cluster flowers_daisies.glb instances=120
+PROPS: cluster stylized_grass_tuft.glb instances=180
+PROPS: cluster grass_pack_9_vars.glb instances=240
+PROPS: cluster oak_tree.glb instances=5
+PROPS: v060 meadow clusters placed
+PROPS: coconut_tree.glb instances=5
+PROPS: coconut_tree.glb instances=2
+PROPS: cluster coconut_tree.glb instances=7
+PROPS: cluster coconut_tree.glb instances=5
+PROPS: cluster coconut_tree.glb instances=5
+PROPS: mango_tree.glb instances=15
+PROPS: mango_tree.glb instances=9
+PROPS: mango_tree.glb instances=6
+PROPS: cluster big_old_tree.glb instances=1
+PROPS: cluster big_old_tree.glb instances=1
+PROPS: stylized_grass_tuft.glb instances=600
+PROPS: grass_pack_15.glb instances=210
+PROPS: stylized_flowers_dandelions.glb instances=120
+PROPS: mixed stone_pack.glb instances=7 templates_used=16
+PROPS: mixed stone_pack.glb instances=7 templates_used=16
+PROPS: v060 placed
+PROPS: apple_tree.glb instances=15
+PROPS: orange_tree.glb instances=24
+PROPS: apple_tree.glb instances=12
+PROPS: orange_tree.glb instances=15
+PROPS: apple_tree.glb instances=6
+PROPS: orange_tree.glb instances=9
+PROPS: cluster papaya_tree.glb instances=4
+PROPS: cluster papaya_tree.glb instances=2
+PROPS: cluster papaya_tree.glb instances=2
+PROPS: cluster hero_flowers_pack2.glb instances=240
+PROPS: cluster hero_flowers_pack2.glb instances=120
+PROPS: hero_flowers_pack2.glb instances=180
+PROPS: v070 hero placed
+PROPS: roof pyramids=44
+PROPS: rebuilt prop_scale=0.6 mm_buckets=843 inst_chunks=33 mesh_chunks=35
+STREAM: chunks=9 +9 -0 player_chunk=(4, 5) ahead=(0, 0) r=1
+STREAM: rebuilt chunks at density=0.6 radius=1 eff_radius=1 ultra=false
+WORLD: quality=Medium density=0.6
+NPC: lowered guard shoulder Shoulder.l_17
+NPC: lowered guard shoulder Shoulder.r_29
+NPC: lowered shoulder mixamorig_LeftShoulder_010 on NPC_Tenzing
+NPC: lowered shoulder mixamorig_RightShoulder_034 on NPC_Tenzing
+NPC: Dadi playing anim ArmatureAction_001
+M070: PASS  total missions == 100 got=100
+M070: PASS  generated == 94 got=94
+M070: PASS  original 6 ids/order untouched
+M070: PASS  generated defs valid (ids/text/types/zones/npcs/land) bad=0
+M070: per-zone  { "City": 22, "Village": 18, "Jungle": 18, "Mountain": 18, "Coast": 18 }  per-type  { "talk": 16, "deliver": 16, "collect": 16, "reach": 16, "visit2": 15, "help": 15 }
+M070: PASS  all 5 zones covered { "City": 22, "Village": 18, "Jungle": 18, "Mountain": 18, "Coast": 18 }
+M070: PASS  all 6 templates used { "talk": 16, "deliver": 16, "collect": 16, "reach": 16, "visit2": 15, "help": 15 }
+M070: PASS  start: mission 0 is Welcome
+BOARD: opened, active=0
+M070: shot saved  mission_board_start
+BOARD: closed
+M070: PASS  board opens/closes on original mission 0
+STREAM: chunks=9 +3 -3 player_chunk=(4, 5) ahead=(0, -1) r=1
+STREAM: chunks=9 +3 -3 player_chunk=(4, 5) ahead=(0, 0) r=1
+EFFECTS: complete burst at (10.0, 13.43833, 1018.0) confetti=true
+MISSIONS: completed welcome (1/100) gold=0
+EFFECTS: accept burst at (300.0, 11.77344, 1520.0)
+M070: dialogue open= true  active= 1
+M070: PASS  orig 0 welcome (talk Rahim)
+EFFECTS: progress puff 'Parcel +1' at (300.0, 11.77344, 1520.0)
+M070: delivery parcel= true  progress= 1
+M070: PASS  orig 1 delivery parcel picked up
+STREAM: chunks=9 +7 -7 player_chunk=(6, 4) ahead=(0, 0) r=1
+EFFECTS: complete burst at (2700.0, 30.03208, 490.0) confetti=true
+MISSIONS: completed delivery (2/100) gold=0
+EFFECTS: accept burst at (-2700.0, 34.0625, -1200.0)
+M070: PASS  orig 1 delivery (Karim->Jamal)
+STREAM: chunks=9 +9 -9 player_chunk=(1, 2) ahead=(0, 0) r=1
+EFFECTS: progress puff 'Herb +1  1/5' at (-2700.0, 34.0625, -1200.0)
+EFFECTS: progress puff 'Herb +1  2/5' at (-2400.0, 15.66406, -1400.0)
+EFFECTS: progress puff 'Herb +1  3/5' at (-2100.0, 27.64062, -1100.0)
+EFFECTS: progress puff 'Herb +1  4/5' at (-2900.0, 38.5625, -1500.0)
+STREAM: chunks=9 +3 -3 player_chunk=(2, 2) ahead=(0, 0) r=1
+EFFECTS: progress puff 'Herb +1  5/5' at (-1900.0, 24.0625, -1500.0)
+EFFECTS: complete burst at (-1900.0, 26.0625, -1506.0) confetti=true
+MISSIONS: completed herbs (3/100) gold=0
+EFFECTS: accept burst at (500.0, 0.0, -3400.0)
+M070: herbs collected= 5 /5
+M070: PASS  orig 2 herbs 5/5
+M070: shot saved  mission_herbs_v070
+STREAM: chunks=6 +5 -8 player_chunk=(4, 0) ahead=(0, 0) r=1
+M070: PASS  orig 3 peak NOT done at 40 m (radius 25)
+STREAM: chunks=3 +0 -3 player_chunk=(4, 0) ahead=(0, -1) r=1
+EFFECTS: complete burst at (499.9904, 571.5, -3394.0) confetti=true
+MISSIONS: completed peak (4/100) gold=0
+EFFECTS: accept burst at (-1750.0, 0.0, 2950.0)
+STREAM: chunks=6 +3 -0 player_chunk=(4, 0) ahead=(0, 0) r=1
+M070: PASS  orig 3 peak
+STREAM: chunks=9 +9 -6 player_chunk=(2, 6) ahead=(0, 0) r=1
+EFFECTS: complete burst at (-1750.0, 2.758301, 2944.0) confetti=true
+MISSIONS: completed lighthouse (5/100) gold=0
+EFFECTS: accept burst at (2860.0, 0.0, 1140.0)
+M070: PASS  orig 4 lighthouse
+STREAM: chunks=9 +9 -9 player_chunk=(6, 5) ahead=(0, 0) r=1
+EFFECTS: progress puff 'Stall +1  1/2' at (2860.0, 0.0, 1140.0)
+M070: PASS  orig 5 market stall step
+STREAM: chunks=6 +2 -5 player_chunk=(6, 5) ahead=(1, 1) r=1
+EFFECTS: complete burst at (2900.0, 20.14062, 1200.0) confetti=true
+MISSIONS: completed market (6/100) gold=0
+EFFECTS: accept burst at (10.0, 11.625, 1020.0)
+STREAM: chunks=9 +5 -2 player_chunk=(6, 5) ahead=(0, 0) r=1
+M070: PASS  orig 5 market done, gen 06 active
+STREAM: chunks=9 +6 -6 player_chunk=(4, 5) ahead=(0, 0) r=1
+EFFECTS: complete burst at (12.0, 13.43833, 1014.0) confetti=true
+MISSIONS: completed gen_06 (7/100) gold=10
+EFFECTS: accept burst at (300.0, 11.77344, 1520.0)
+M070: PASS  gen 06 Hear Rahim's Story (talk, City) gold=10
+EFFECTS: progress puff 'Parcel +1' at (300.0, 11.77344, 1520.0)
+STREAM: chunks=9 +6 -6 player_chunk=(6, 5) ahead=(0, 0) r=1
+EFFECTS: complete burst at (2882.0, 19.89146, 1174.0) confetti=true
+MISSIONS: completed gen_07 (8/100) gold=50
+MISSIONS: gen collectibles placed=3 for gen_08
+EFFECTS: accept burst at (14.0, 11.92188, 1060.0)
+M070: PASS  gen 07 Parcel: Karim → Amina (deliver, City) gold=50
+STREAM: chunks=9 +6 -6 player_chunk=(4, 5) ahead=(0, 0) r=1
+EFFECTS: progress puff '+1  1/3' at (14.0, 11.92188, 1060.0)
+STREAM: chunks=9 +6 -6 player_chunk=(3, 5) ahead=(-1, 0) r=1
+STREAM: chunks=9 +3 -3 player_chunk=(3, 5) ahead=(0, 0) r=1
+EFFECTS: progress puff '+1  2/3' at (-16.0, 11.89062, 1058.0)
+STREAM: chunks=9 +7 -7 player_chunk=(4, 5) ahead=(1, -1) r=1
+STREAM: chunks=9 +5 -5 player_chunk=(4, 5) ahead=(0, 0) r=1
+EFFECTS: progress puff '+1  3/3' at (8.0, 11.63281, 1032.0)
+EFFECTS: complete burst at (8.0, 13.63281, 1026.0) confetti=true
+MISSIONS: completed gen_08 (9/100) gold=80
+EFFECTS: accept burst at (0.0, 0.0, 500.0)
+M070: PASS  gen 08 Collect 3 Coins in the City (collect, City) gold=80
+STREAM: chunks=9 +3 -3 player_chunk=(4, 4) ahead=(0, 0) r=1
+EFFECTS: complete burst at (0.0, 14.63281, 494.0) confetti=true
+MISSIONS: completed gen_09 (10/100) gold=95
+EFFECTS: accept burst at (0.0, 0.0, 1050.0)
+M070: PASS  gen 09 Visit North Square (reach, City) gold=95
+STREAM: chunks=9 +3 -3 player_chunk=(4, 5) ahead=(0, 0) r=1
+EFFECTS: progress puff 'Stop +1  1/2' at (0.0, 0.0, 1050.0)
+STREAM: chunks=9 +3 -3 player_chunk=(3, 5) ahead=(0, 0) r=1
+EFFECTS: complete burst at (-600.0, 13.49219, 1194.0) confetti=true
+MISSIONS: completed gen_10 (11/100) gold=120
+EFFECTS: accept burst at (300.0, 11.77344, 1520.0)
+M070: PASS  gen 10 Tour: City Plaza & City Park (visit2, City) gold=120
+STREAM: chunks=9 +3 -3 player_chunk=(4, 5) ahead=(0, 0) r=1
+EFFECTS: progress puff 'Step +1  1/2' at (300.0, 11.77344, 1520.0)
+STREAM: chunks=9 +3 -3 player_chunk=(3, 5) ahead=(0, 0) r=1
+EFFECTS: complete burst at (-600.0, 13.49219, 1194.0) confetti=true
+MISSIONS: completed gen_11 (12/100) gold=155
+EFFECTS: accept burst at (2600.0, 17.0, 800.0)
+M070: PASS  gen 11 Help Karim: find the lost basket (help, City) gold=155
+STREAM: chunks=9 +9 -9 player_chunk=(6, 4) ahead=(0, 0) r=1
+EFFECTS: complete burst at (2602.0, 18.74437, 794.0) confetti=true
+MISSIONS: completed gen_12 (13/100) gold=165
+EFFECTS: accept burst at (2930.0, 17.01562, 1240.0)
+M070: PASS  gen 12 Hear Sakib's Story (talk, Village) gold=165
+STREAM: chunks=9 +3 -3 player_chunk=(6, 5) ahead=(0, 0) r=1
+EFFECTS: progress puff 'Parcel +1' at (2930.0, 17.01562, 1240.0)
+STREAM: chunks=9 +9 -9 player_chunk=(1, 3) ahead=(0, 0) r=1
+EFFECTS: complete burst at (-2498.0, 26.18187, -1006.0) confetti=true
+MISSIONS: completed gen_13 (14/100) gold=205
+MISSIONS: gen collectibles placed=3 for gen_14
+EFFECTS: accept burst at (2714.0, 27.78125, 510.0)
+M070: PASS  gen 13 Parcel: Dadi → Arif (deliver, Village) gold=205
+STREAM: chunks=9 +9 -9 player_chunk=(6, 4) ahead=(0, 0) r=1
+EFFECTS: progress puff '+1  1/3' at (2714.0, 27.78125, 510.0)
+STREAM: chunks=9 +3 -3 player_chunk=(6, 4) ahead=(-1, 0) r=1
+EFFECTS: progress puff '+1  2/3' at (2684.0, 27.64062, 508.0)
+STREAM: chunks=9 +3 -3 player_chunk=(6, 4) ahead=(0, 0) r=1
+STREAM: chunks=6 +2 -5 player_chunk=(6, 4) ahead=(1, -1) r=1
+EFFECTS: progress puff '+1  3/3' at (2708.0, 28.34375, 482.0)
+EFFECTS: complete burst at (2708.0, 30.34375, 476.0) confetti=true
+MISSIONS: completed gen_14 (15/100) gold=235
+EFFECTS: accept burst at (2600.0, 0.0, 800.0)
+STREAM: chunks=9 +5 -2 player_chunk=(6, 4) ahead=(0, 0) r=1
+M070: PASS  gen 14 Collect 3 Wheat in the Village (collect, Village) gold=235
+EFFECTS: complete burst at (2600.0, 19.0, 794.0) confetti=true
+MISSIONS: completed gen_15 (16/100) gold=250
+EFFECTS: accept burst at (2900.0, 0.0, 1200.0)
+M070: PASS  gen 15 Visit Village Pond (reach, Village) gold=250
+M070: sequence done, active_idx= 16  gold= 250
+MISSIONS: gen collectibles placed=3 for gen_20
+EFFECTS: accept burst at (-2486.0, 20.125, -990.0)
+STREAM: chunks=9 +9 -9 player_chunk=(1, 3) ahead=(0, 0) r=1
+EFFECTS: progress puff '+1  1/3' at (-2486.0, 20.125, -990.0)
+EFFECTS: progress puff '+1  2/3' at (-2516.0, 19.125, -992.0)
+STREAM: chunks=9 +6 -6 player_chunk=(1, 2) ahead=(0, -1) r=1
+STREAM: chunks=9 +3 -3 player_chunk=(1, 2) ahead=(0, 0) r=1
+EFFECTS: progress puff '+1  3/3' at (-2492.0, 29.73438, -1018.0)
+EFFECTS: complete burst at (-2492.0, 31.73438, -1024.0) confetti=true
+MISSIONS: completed gen_20 (21/100) gold=280
+EFFECTS: accept burst at (-2900.0, 0.0, -1500.0)
+M070: PASS  jump-play gen 20 Collect 3 Herbs in the Jungle (collect, Jungle) gold=280
+EFFECTS: accept burst at (-1000.0, 0.0, -2800.0)
+STREAM: chunks=9 +7 -7 player_chunk=(3, 1) ahead=(0, 0) r=1
+EFFECTS: complete burst at (-1000.0, 546.0, -2806.0) confetti=true
+MISSIONS: completed gen_27 (28/100) gold=295
+EFFECTS: accept burst at (500.0, 0.0, -3400.0)
+M070: PASS  jump-play gen 27 Visit High Pass (reach, Mountain) gold=295
+EFFECTS: accept burst at (-1800.0, 1.668945, 2850.0)
+STREAM: chunks=9 +3 -3 player_chunk=(2, 1) ahead=(0, 0) r=1
+STREAM: chunks=9 +9 -9 player_chunk=(2, 6) ahead=(0, 0) r=1
+EFFECTS: progress puff 'Parcel +1' at (-1800.0, 1.668945, 2850.0)
+STREAM: chunks=9 +7 -7 player_chunk=(4, 5) ahead=(0, 0) r=1
+EFFECTS: complete burst at (302.0, 13.60239, 1514.0) confetti=true
+MISSIONS: completed gen_31 (32/100) gold=335
+MISSIONS: gen collectibles placed=3 for gen_32
+EFFECTS: accept burst at (-1786.0, 1.608398, 2810.0)
+M070: PASS  jump-play gen 31 Parcel: Rafiq → Karim (deliver, Coast) gold=335
+EFFECTS: accept burst at (-2700.0, 0.0, -1200.0)
+STREAM: chunks=9 +9 -9 player_chunk=(1, 2) ahead=(0, 0) r=1
+EFFECTS: progress puff 'Stop +1  1/2' at (-2700.0, 0.0, -1200.0)
+EFFECTS: complete burst at (-2100.0, 29.64062, -1106.0) confetti=true
+MISSIONS: completed gen_22 (23/100) gold=360
+EFFECTS: accept burst at (-2500.0, 24.26562, -1000.0)
+M070: PASS  jump-play gen 22 Tour: Herb Clearing & Lake Shore (visit2, Jungle) gold=360
+M070: PASS  save has 100 completed entries got=100
+M070: PASS  save has gold > 0 gold=360
+MISSIONS: loaded state, active=23 herbs=5 gold=360
+M070: PASS  load restores active_idx got=23
+M070: PASS  load restores gold got=360
+MISSIONS: gen collectibles placed=3 for gen_26
+EFFECTS: accept burst at (14.0, 45.9375, -1740.0)
+STREAM: chunks=9 +9 -9 player_chunk=(4, 2) ahead=(0, 0) r=1
+EFFECTS: progress puff '+1  1/3' at (14.0, 45.9375, -1740.0)
+M070: PASS  mid-collect: 1 orb picked got=1
+MISSIONS: gen collectibles placed=3 for gen_26
+MISSIONS: loaded state, active=26 herbs=5 gold=360
+M070: PASS  mid-collect load: gen_collected==1 got=1
+M070: PASS  mid-collect load: 1 orb hidden got=1
+STREAM: chunks=9 +6 -6 player_chunk=(3, 2) ahead=(-1, 0) r=1
+STREAM: chunks=9 +3 -3 player_chunk=(3, 2) ahead=(0, 0) r=1
+EFFECTS: progress puff '+1  2/3' at (-16.0, 52.625, -1742.0)
+STREAM: chunks=9 +7 -7 player_chunk=(4, 2) ahead=(1, -1) r=1
+STREAM: chunks=9 +3 -3 player_chunk=(4, 2) ahead=(0, -1) r=1
+EFFECTS: progress puff '+1  3/3' at (8.0, 63.09375, -1768.0)
+EFFECTS: complete burst at (8.0, 65.09375, -1774.0) confetti=true
+MISSIONS: completed gen_26 (27/100) gold=390
+EFFECTS: accept burst at (-1000.0, 0.0, -2800.0)
+STREAM: chunks=9 +3 -3 player_chunk=(4, 2) ahead=(0, 0) r=1
+M070: PASS  mid-collect mission completes after load
+M070: PASS  board exists
+BOARD: opened, active=27
+M070: board panel rect= [P: (208.0, 40.0), S: (720.0, 2915.0)]  minimap rect= [P: (932.0, 61.0), S: (300.0, 180.0)]
+M070: PASS  board panel does NOT cover minimap
+M070: PASS  board panel does NOT cover INTERACT/JUMP/SPRINT
+M070: PASS  board open button visible
+M070: shot saved  mission_board
+BOARD: closed
+M070: PASS  board closes cleanly
+STREAM: chunks=9 +5 -5 player_chunk=(3, 1) ahead=(0, 0) r=1
+EFFECTS: complete burst at (-1000.0, 546.0, -2806.0) confetti=true
+MISSIONS: completed gen_27 (28/100) gold=405
+EFFECTS: accept burst at (500.0, 0.0, -3400.0)
+M070: PASS  one more mission completes for banner shot active was 27
+STREAM: chunks=9 +3 -3 player_chunk=(2, 1) ahead=(0, 0) r=1
+M070: shot saved  mission_complete
+BOARD: opened, active=28
+M070: shot saved  mission_board_done
+BOARD: closed
+M070: SUMMARY pass= 45  fail= 0  gold= 405  active_idx= 28
+M070: DONE

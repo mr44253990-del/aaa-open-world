@@ -1,0 +1,6 @@
+=== Zip A (same exclusions as before) ===
+A bytes=556668521
+=== Zip B (also exclude regenerable loose GLB textures) ===
+B bytes=357140004
+u2a_measure_A.zip entries= 2461 testzip= None
+u2a_measure_B.zip entries= 1427 testzip= None

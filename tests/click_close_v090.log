@@ -1,0 +1,10 @@
+V090-CLICK: minimal CLOSE/Back button test started, viewport=(1280, 720)
+V090-CLICK: fmap layer=20 visible=false
+V090-CLICK-CHECK: CLOSE pressed.emit() runs close()   PASS   
+V090-CLICK: CLOSE rect=[P: (1156.0, 10.0), S: (108.0, 46.0)] click=(1210.0, 33.0)
+V090-CLICK: hovered before click= is CLOSE=false
+V090-CLICK-CHECK: real click on CLOSE closes the map   PASS   rect=[P: (1156.0, 10.0), S: (108.0, 46.0)]
+V090-CLICK: Back rect=[P: (1170.0, 664.0), S: (94.0, 44.0)] click=(1217.0, 686.0)
+V090-CLICK-CHECK: real click on Back closes the map   PASS   rect=[P: (1170.0, 664.0), S: (94.0, 44.0)]
+V090-CLICK-CHECK: real click on + zooms (control)   PASS   1.0 -> 1.25
+V090-CLICK: DONE fails=0

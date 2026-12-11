@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://aaa_probe_bridge_drive"]
+
+[ext_resource type="Script" path="res://tests/probe_bridge_drive.gd" id="1"]
+
+[node name="ProbeBridgeDrive" type="Node"]
+script = ExtResource("1")

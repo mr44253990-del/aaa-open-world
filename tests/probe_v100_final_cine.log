@@ -1,0 +1,35 @@
+CINE-A: started (v1.0.0 Final cinematic, Medium, booster OFF)
+CINE-A: world built in  83 s
+CINE-A: env[Med 10:00] exposure=1.05 white=6.0 fog=0.00008 aerial=0.35 volfog=true ssao=true glow=true/0.60 ssr=false sat=1.12 blur=2.0 beam=true
+CINE-A: PASS  Med: volumetric fog ON
+CINE-A: PASS  Med: SSAO ON
+CINE-A: PASS  Med: glow ON intensity 0.6
+CINE-A: PASS  Med: SSR OFF
+CINE-A: PASS  Med: tonemap white 6.0
+CINE-A: PASS  Med: aerial perspective 0.35
+CINE-A: PASS  Med: flashlight beam enabled
+CINE-A: FAIL  cinematic camera has DoF far enabled   attrs=false
+CINE-A: PASS  player camera has NO DoF attributes
+CINE-A: shot  compare_v100_final_town  err= 0  size= (1920, 1080)
+CINE-A: shot  compare_v100_final_meadow  err= 0  size= (1920, 1080)
+CINE-A: shot  compare_v100_final_peak  err= 0  size= (1920, 1080)
+CINE-A: shot  compare_v100_final_jungle  err= 0  size= (1920, 1080)
+CINE-A: env[Med 17.8 golden] exposure=0.96 white=6.0 fog=0.00012 aerial=0.50 volfog=true ssao=true glow=true/0.60 ssr=false sat=1.18 blur=3.5 beam=true
+CINE-A: FAIL  golden: exposure 0.95
+CINE-A: PASS  golden: saturation > noon (1.18)
+CINE-A: FAIL  golden: shadow blur softer than noon (3.5)
+CINE-A: shot  compare_v100_final_golden  err= 0  size= (1920, 1080)
+CINE-A: beach people= 7   [{ "name": "Maya", "behaviour": "walk", "pos": (-1803.027, 0.848184, 2705.491) }, { "name": "Arman", "behaviour": "walk", "pos": (-1680.486, 3.380216, 2919.776) }, { "name": "Nusrat", "behaviour": "walk", "pos": (-1829.931, 1.23352, 2849.556) }, { "name": "Tanvir", "behaviour": "run", "pos": (-1651.177, 5.363029, 2819.216) }, { "name": "Kalam", "behaviour": "sit", "pos": (-1836.0, 1.082068, 2800.8) }, { "name": "Volley_-1", "behaviour": "volley", "pos": (-1755.0, 3.136664, 2880.0) }, { "name": "Volley_1", "behaviour": "volley", "pos": (-1745.0, 2.816003, 2880.0) }]
+CINE-A: PASS  beach people spawned (7 = 5 + 2 volley)   n=7
+CINE-A: shot  v100_final_beach_west  err= 0  size= (1920, 1080)
+CINE-A: shot  v100_final_beach_east  err= 0  size= (1920, 1080)
+CINE-A: bridge river_x=-1712.5 place_y=-2.61 deck_ends=16.89 banks E=11.41 W=7.29
+CINE-A: shot  v100_final_bridge  err= 0  size= (1920, 1080)
+CINE-A: shot  v100_final_flash_off  err= 0  size= (1920, 1080)
+CINE-A: flash OFF pool= [0.05650108924653, 0.09380265237084, 0.17610260402543]  beam-region= [0.08013090952524, 0.18144753409969, 0.19879561978233]
+CINE-A: flash ON pool= [0.61885069488414, 0.53639766349287, 0.46457061398164]  beam-region= [0.69069218755973, 0.66708048577131, 0.59453028512329]
+CINE-A: PASS  flashlight ON brightens the pool   off=[0.05650108924653, 0.09380265237084, 0.17610260402543] on=[0.61885069488414, 0.53639766349287, 0.46457061398164]
+CINE-A: PASS  flashlight beam brightens the air above the pool   off=[0.08013090952524, 0.18144753409969, 0.19879561978233] on=[0.69069218755973, 0.66708048577131, 0.59453028512329]
+CINE-A: PASS  flashlight pool is warm (R > B)   on=[0.61885069488414, 0.53639766349287, 0.46457061398164]
+CINE-A: shot  v100_final_night_flashlight  err= 0  size= (1920, 1080)
+CINE-A: SUMMARY pass= 23  fail= 3   FAIL

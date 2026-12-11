@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://aaa_vrfy_u3_final"]
+
+[ext_resource type="Script" path="res://tests/verify_u3_final.gd" id="1"]
+
+[node name="VerifyU3Final" type="Node"]
+script = ExtResource("1")

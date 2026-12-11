@@ -1,0 +1,13 @@
+U2BV2: VERIFY started (visual fixes round 2)
+U2BV2: world built in  30 s
+U2BV2: shot  v100_u2c_bazaar  err= 0  size= (1920, 1080)
+U2BV2: PASS  screenshot saved v100_u2c_bazaar
+U2BV2: shot  v100_u2c_playground  err= 0  size= (1920, 1080)
+U2BV2: PASS  screenshot saved v100_u2c_playground
+U2BV2: PASS  viewpoint photo retaken (south-facing) photos=1
+U2BV2: photo luminance stddev= 0.15525236861318
+U2BV2: FAIL  viewpoint photo is a real vista, not a blur (stddev > 20) stddev=0.15525236861318
+U2BV2: shot  v100_u2c_viewpoint  err= 0  size= (1920, 1080)
+U2BV2: PASS  screenshot saved v100_u2c_viewpoint
+U2BV2: SUMMARY pass=4 fail=1
+U2BV2: DONE fails=  1

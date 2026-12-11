@@ -1,0 +1,60 @@
+M070: runner started (v0.7.0 missions)
+M070: world built in  89 s
+M070: PASS  total missions == 100 got=100
+M070: PASS  generated == 94 got=94
+M070: PASS  original 6 ids/order untouched
+M070: PASS  generated defs valid (ids/text/types/zones/npcs/land) bad=0
+M070: per-zone  { "City": 22, "Village": 18, "Jungle": 18, "Mountain": 18, "Coast": 18 }  per-type  { "talk": 16, "deliver": 16, "collect": 16, "reach": 16, "visit2": 15, "help": 15 }
+M070: PASS  all 5 zones covered { "City": 22, "Village": 18, "Jungle": 18, "Mountain": 18, "Coast": 18 }
+M070: PASS  all 6 templates used { "talk": 16, "deliver": 16, "collect": 16, "reach": 16, "visit2": 15, "help": 15 }
+M070: PASS  start: mission 0 is Welcome
+M070: shot saved  mission_board_start
+M070: PASS  board opens/closes on original mission 0
+M070: dialogue open= true  active= 1
+M070: PASS  orig 0 welcome (talk Rahim)
+M070: delivery parcel= true  progress= 1
+M070: PASS  orig 1 delivery parcel picked up
+M070: PASS  orig 1 delivery (Karim->Jamal)
+M070: herbs collected= 5 /5
+M070: PASS  orig 2 herbs 5/5
+M070: shot saved  mission_herbs_v070
+M070: PASS  orig 3 peak NOT done at 40 m (radius 25)
+M070: PASS  orig 3 peak
+M070: PASS  orig 4 lighthouse
+M070: PASS  orig 5 market stall step
+M070: PASS  orig 5 market done, gen 06 active
+M070: PASS  gen 06 Hear Rahim's Story (talk, City) gold=10
+M070: PASS  gen 07 Parcel: Karim → Amina (deliver, City) gold=50
+M070: PASS  gen 08 Collect 3 Coins in the City (collect, City) gold=80
+M070: PASS  gen 09 Visit North Square (reach, City) gold=95
+M070: PASS  gen 10 Tour: City Plaza & City Park (visit2, City) gold=120
+M070: PASS  gen 11 Help Karim: find the lost basket (help, City) gold=155
+M070: PASS  gen 12 Hear Sakib's Story (talk, Village) gold=165
+M070: PASS  gen 13 Parcel: Dadi → Arif (deliver, Village) gold=205
+M070: PASS  gen 14 Collect 3 Wheat in the Village (collect, Village) gold=235
+M070: PASS  gen 15 Visit Village Pond (reach, Village) gold=250
+M070: sequence done, active_idx= 16  gold= 250
+M070: PASS  jump-play gen 20 Collect 3 Herbs in the Jungle (collect, Jungle) gold=280
+M070: PASS  jump-play gen 27 Visit High Pass (reach, Mountain) gold=295
+M070: PASS  jump-play gen 31 Parcel: Rafiq → Karim (deliver, Coast) gold=335
+M070: PASS  jump-play gen 22 Tour: Herb Clearing & Lake Shore (visit2, Jungle) gold=360
+M070: PASS  save has 100 completed entries got=100
+M070: PASS  save has gold > 0 gold=360
+M070: PASS  load restores active_idx got=23
+M070: PASS  load restores gold got=360
+M070: PASS  mid-collect: 1 orb picked got=1
+M070: PASS  mid-collect load: gen_collected==1 got=1
+M070: PASS  mid-collect load: 1 orb hidden got=1
+M070: PASS  mid-collect mission completes after load
+M070: PASS  board exists
+M070: board panel rect= [P: (208.0, 40.0), S: (720.0, 2915.0)]  minimap rect= [P: (932.0, 61.0), S: (300.0, 180.0)]
+M070: PASS  board panel does NOT cover minimap
+M070: PASS  board panel does NOT cover INTERACT/JUMP/SPRINT
+M070: PASS  board open button visible
+M070: shot saved  mission_board
+M070: PASS  board closes cleanly
+M070: PASS  one more mission completes for banner shot active was 27
+M070: shot saved  mission_complete
+M070: shot saved  mission_board_done
+M070: SUMMARY pass= 45  fail= 0  gold= 405  active_idx= 28
+M070: DONE

@@ -1,0 +1,7 @@
+U2ATEXQ: level= 2  ( low )
+U2ATEXQ: world built in  30 s
+U2ATEXQ: bound albedo width= 128  want= 128  normal_present= false
+U2ATEXQ: RESULT width_ok= true  normal_ok= true
+U2ATEXQ: shot  v100_u2a_texq_low_meadow  err= 0
+U2ATEXQ: shot  v100_u2a_texq_low_town  err= 0
+U2ATEXQ: DONE level= 2

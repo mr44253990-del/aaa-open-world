@@ -1,0 +1,86 @@
+[gd_resource type="Terrain3DAssets" format=3]
+
+[ext_resource type="Texture2D" uid="uid://bta12mv4vw4tt" path="res://terrain/textures/sand_n.png" id="1_png01"]
+[ext_resource type="Texture2D" uid="uid://eay5sa765bay" path="res://terrain/textures/jungle_n.png" id="1_png02"]
+[ext_resource type="Texture2D" uid="uid://c0wwmhcsc8mca" path="res://terrain/textures/dirt.png" id="1_png03"]
+[ext_resource type="Texture2D" uid="uid://b5e77k8y20m1m" path="res://terrain/textures/jungle.png" id="1_png04"]
+[ext_resource type="Texture2D" uid="uid://kdeh0d6xitog" path="res://terrain/textures/drygrass.png" id="1_png05"]
+[ext_resource type="Texture2D" uid="uid://r27n1f2wi10q" path="res://terrain/textures/drygrass_n.png" id="1_png06"]
+[ext_resource type="Texture2D" uid="uid://diyaqtvij6xgt" path="res://terrain/textures/asphalt_n.png" id="1_png07"]
+[ext_resource type="Texture2D" uid="uid://dd3y1s64c160k" path="res://terrain/textures/sand.png" id="1_png08"]
+[ext_resource type="Texture2D" uid="uid://cppxm5seqmn8g" path="res://terrain/textures/rock.png" id="1_png09"]
+[ext_resource type="Texture2D" uid="uid://6n7r374hy761" path="res://terrain/textures/grass_n.png" id="1_png10"]
+[ext_resource type="Texture2D" uid="uid://c6ww34hoqbgam" path="res://terrain/textures/snow_n.png" id="1_png11"]
+[ext_resource type="Texture2D" uid="uid://jap7rfp1jobo" path="res://terrain/textures/dirt_n.png" id="1_png12"]
+[ext_resource type="Texture2D" uid="uid://d1tiv7ain2t1x" path="res://terrain/textures/snow.png" id="1_png13"]
+[ext_resource type="Texture2D" uid="uid://ymem6n3pedqc" path="res://terrain/textures/grass.png" id="1_png14"]
+[ext_resource type="Texture2D" uid="uid://c0bcom10sgarb" path="res://terrain/textures/rock_n.png" id="1_png15"]
+[ext_resource type="Texture2D" uid="uid://drfxuq5uh1ml" path="res://terrain/textures/asphalt.png" id="1_png16"]
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_lt3of"]
+name = "grass"
+albedo_texture = ExtResource("1_png14")
+normal_texture = ExtResource("1_png10")
+normal_depth = 0.9
+roughness = 0.95
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_jlkbp"]
+name = "dirt"
+id = 1
+albedo_texture = ExtResource("1_png03")
+normal_texture = ExtResource("1_png12")
+normal_depth = 1.0
+roughness = 1.0
+uv_scale = 0.12
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_agc40"]
+name = "sand"
+id = 2
+albedo_texture = ExtResource("1_png08")
+normal_texture = ExtResource("1_png01")
+normal_depth = 0.7
+roughness = 0.95
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_641sk"]
+name = "rock"
+id = 3
+albedo_texture = ExtResource("1_png09")
+normal_texture = ExtResource("1_png15")
+normal_depth = 1.2
+roughness = 0.95
+uv_scale = 0.14
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_pcbs5"]
+name = "snow"
+id = 4
+albedo_texture = ExtResource("1_png13")
+normal_texture = ExtResource("1_png11")
+roughness = 0.85
+uv_scale = 0.08
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_8k7of"]
+name = "asphalt"
+id = 5
+albedo_texture = ExtResource("1_png16")
+normal_texture = ExtResource("1_png07")
+roughness = 0.95
+uv_scale = 0.12
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_olmyt"]
+name = "jungle"
+id = 6
+albedo_texture = ExtResource("1_png04")
+normal_texture = ExtResource("1_png02")
+normal_depth = 1.0
+roughness = 0.95
+
+[sub_resource type="Terrain3DTextureAsset" id="Terrain3DTextureAsset_4echy"]
+name = "drygrass"
+id = 7
+albedo_texture = ExtResource("1_png05")
+normal_texture = ExtResource("1_png06")
+normal_depth = 0.9
+roughness = 0.95
+
+[resource]
+texture_list = Array[Terrain3DTextureAsset]([SubResource("Terrain3DTextureAsset_lt3of"), SubResource("Terrain3DTextureAsset_jlkbp"), SubResource("Terrain3DTextureAsset_agc40"), SubResource("Terrain3DTextureAsset_641sk"), SubResource("Terrain3DTextureAsset_pcbs5"), SubResource("Terrain3DTextureAsset_8k7of"), SubResource("Terrain3DTextureAsset_olmyt"), SubResource("Terrain3DTextureAsset_4echy")])

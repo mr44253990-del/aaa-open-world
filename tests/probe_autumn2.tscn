@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://aaa_probe_autumn2"]
+
+[ext_resource type="Script" path="res://tests/probe_autumn2.gd" id="1"]
+
+[node name="ProbeAutumn2" type="Node"]
+script = ExtResource("1")

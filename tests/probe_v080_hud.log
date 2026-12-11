@@ -1,0 +1,37 @@
+V080: probe started
+V080: world built in  86 s  world.quality= 0  hud_gfx_quality= 2  viewport_scale= 0.60000002384186
+V080: banner rect= [P: (160.0, 488.0), S: (960.0, 44.0)]  alpha= 1.0
+V080: [ PASS ]  banner width capped at 960   (960.0, 44.0)
+V080: [ PASS ]  banner in lower-centre band y 488-532   (160.0, 488.0)
+V080: [ PASS ]  banner alpha 1 while showing   1.0
+V080: saved  res://screenshots/v080_banner_long.png  err= 0  size= (1920, 1080)
+V080: saved  res://screenshots/v080_banner_complete.png  err= 0  size= (1920, 1080)
+V080: banner during dialogue: alpha= 0.0  pending_t= 0.37  pending_text=' ★ Mission Complete! '
+V080: [ PASS ]  banner hidden while dialogue open   0.0
+V080: saved  res://screenshots/v080_banner_dialogue.png  err= 0  size= (1920, 1080)
+V080: banner after dialogue closed: alpha= 1.0  text=' ★ Mission Complete! '
+V080: [ PASS ]  banner fires after dialogue closes   ★ Mission Complete!
+V080: saved  res://screenshots/v080_banner_after_dialogue.png  err= 0  size= (1920, 1080)
+V080: label after world forced to Med: ' FPS 7  •  0 km/h  •  Med 80% ' world.quality= 1  viewport_scale= 0.80000001192093
+V080: [ PASS ]  label reads live Med (not saved High)   FPS 7  •  0 km/h  •  Med 80%
+V080: [ PASS ]  label shows real res 80%   FPS 7  •  0 km/h  •  Med 80%
+V080: saved  res://screenshots/v080_quality_med.png  err= 0  size= (1920, 1080)
+V080: label after real High apply: ' FPS 7  •  0 km/h  •  High 100% ' world.quality= 2  viewport_scale= 1.0
+V080: [ PASS ]  label reads High after real apply   FPS 7  •  0 km/h  •  High 100%
+V080: [ PASS ]  label shows real res 100%   FPS 7  •  0 km/h  •  High 100%
+V080: saved  res://screenshots/v080_quality_high.png  err= 0  size= (1920, 1080)
+V080: board panel rect= [P: (208.0, 40.0), S: (720.0, 640.0)]  min= (648.0, 435.0)  header min= (608.0, 41.0)
+V080: [ PASS ]  board panel is exactly 720x640   (720.0, 640.0)
+V080: [ PASS ]  board panel top at y 40   (208.0, 40.0)
+V080: [ PASS ]  next-row titles elide with ellipsis
+V080: [ PASS ]  current-card titles fit the card width
+V080: saved  res://screenshots/v080_board_open.png  err= 0  size= (1920, 1080)
+V080: live target pos= (10.0, 11.625, 1020.0)  live_uv= (0.501221, 0.624512)
+V080: minimap pan off= (-133.9453, -142.7344)  player uv= (0.62207, 0.646484)  marker centre (clip)= (90.0, 90.0)  objective marker pos (content)= (195.6, 210.0)  arrow pos (content)= (213.9453, 222.7344)
+V080: [ PASS ]  player marker centred in dial   (90.0, 90.0)
+V080: [ PASS ]  objective diamond inside dial   (67.65469, 73.26564)
+V080: [ FAIL ]  objective diamond at zoomed uv   (195.6, 210.0)
+V080: mission distance label=' Objective: 31 m '
+V080: saved  res://screenshots/v080_minimap.png  err= 0  size= (1920, 1080)
+V080: saved  res://screenshots/v080_buttons.png  err= 0  size= (1920, 1080)
+V080: DONE fails= 1

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://aaa_v070_regen_tex"]
+
+[ext_resource type="Script" path="res://tests/regen_textures_v070.gd" id="1"]
+
+[node name="RegenTexturesV070" type="Node"]
+script = ExtResource("1")

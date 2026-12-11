@@ -1,0 +1,73 @@
+U2B: VERIFY started (v1.0.0 Update 2 Part B, Medium)
+U2B: home menu_card rect= [P: (0.0, 0.0), S: (1280.0, 720.0)]  viewport= (1280.0, 720.0)
+U2B: PASS  home menu fills screen width card_w=1280.0 vp_w=1280.0
+U2B: PASS  home menu fills screen height card_h=720.0 vp_h=720.0
+U2B: PASS  home menu starts at screen origin pos=(0.0, 0.0)
+U2B: PASS  pic button play has artwork
+U2B: PASS  pic button settings has artwork
+U2B: PASS  pic button garage has artwork
+U2B: PASS  pic button missions has artwork
+U2B: PASS  PLAY button is big on fullscreen home play_w=680.0
+U2B: shot  v100_u2_home_after  err= 0  size= (1920, 1080)
+U2B: PASS  screenshot saved v100_u2_home_after err=0 size=(1920, 1080)
+U2B: world built in  92 s
+U2B: PASS  300 mission defs got=300
+U2B: PASS  day/night node exists
+U2B: PASS  4 cars spawned n=4
+U2B: PASS  activities node built
+U2B: PASS  activities has 4 spots
+U2B: activities= @Node3D@661:<Node3D#696254469944>  gold start= 0
+U2B: PASS  walk forward moves the player moved=2.9 m
+U2B: walk moved 2.9 m in 40 phys frames
+U2B: PASS  texture quality Low applies via settings tq=2
+U2B: PASS  texture quality back to Med tq=1
+U2B: PASS  night via set_time jump (20:00 = night) hour=20.00785766
+U2B: PASS  day via set_time jump (10:00 = day) hour=10.0083333333333
+U2B: test gold set to 100
+U2B: === FISHING ===
+U2B: PASS  fishing spot idle at start
+U2B: PASS  fishing cast -> waiting
+U2B: PASS  fishing bobber visible after cast
+U2B: PASS  fishing too-soon press scares fish (idle)
+U2B: PASS  fishing too-soon gives no catch
+U2B: PASS  fishing bite state after force
+U2B: PASS  fishing catch counts caught=1
+U2B: PASS  fishing catch pays +5 gold gold 100 -> 105
+U2B: last catch= Tilapia 0.7 kg  total kg= 0.68061790466309
+U2B: shot  v100_u2_fishing  err= 0  size= (1920, 1080)
+U2B: PASS  screenshot saved v100_u2_fishing err=0 size=(1920, 1080)
+U2B: === BAZAAR ===
+U2B: PASS  bazaar buy mango bought=1
+U2B: PASS  bazaar mango costs 10 gold gold 105 -> 95
+U2B: PASS  bazaar buy fish bought=1
+U2B: PASS  bazaar fish costs 15 gold gold 95 -> 80
+U2B: PASS  bazaar buy flower bought=1
+U2B: PASS  bazaar flower costs 8 gold gold 80 -> 72
+U2B: PASS  bazaar refuses sale with 5 gold bought=1 gold=5
+U2B: shot  v100_u2_bazaar  err= 0  size= (1920, 1080)
+U2B: PASS  screenshot saved v100_u2_bazaar err=0 size=(1920, 1080)
+U2B: === PLAYGROUND ===
+U2B: PASS  swing push 1 counts pushes=1
+U2B: PASS  swing amplitude rises after push amp=0.17755105408777
+U2B: PASS  swing push 3 counts
+U2B: PASS  swing amplitude high after 3 pushes amp=0.52597717665068
+U2B: PASS  football kick counts kicks=1
+U2B: PASS  football leaves the ground
+U2B: PASS  football flight finishes frames=7
+U2B: PASS  football goal scores goals=1
+U2B: PASS  football goal pays +3 gold gold 72 -> 75
+U2B: shot  v100_u2_playground  err= 0  size= (1920, 1080)
+U2B: PASS  screenshot saved v100_u2_playground err=0 size=(1920, 1080)
+U2B: === VIEWPOINT ===
+U2B: PASS  viewpoint photo counts photos=1
+U2B: PASS  viewpoint photo file saved
+U2B: PASS  viewpoint photo pays +2 gold gold 75 -> 77
+U2B: shot  v100_u2_viewpoint  err= 0  size= (1920, 1080)
+U2B: PASS  screenshot saved v100_u2_viewpoint err=0 size=(1920, 1080)
+U2B: === ACTIVITY SAVE/LOAD ===
+U2B: PASS  save_state carries activities
+U2B: PASS  save_state fish_caught==1 { "fish_caught": 1, "fish_total_kg": 0.68061790466309, "last_catch": "Tilapia 0.7 kg", "market_bought": { "mango": 1, "fish": 1, "flower": 1 }, "swing_pushes": 3, "goals_scored": 1, "kicks_taken": 1, "photos_taken": 1 }
+U2B: PASS  load_state restores fish_caught caught=1
+U2B: PASS  load_state restores goals goals=1
+U2B: SUMMARY pass=54 fail=0 gold=77 wall=772 s
+U2B: DONE fails=  0

@@ -1,0 +1,11 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+TEXV090: grass albedo=true normal=true uv_scale=0.25 albedo_color=(0.5, 0.5, 0.5, 1.0) roughness=0.94999998807907
+TEXV090: dirt albedo=true normal=true uv_scale=0.20000000298023 albedo_color=(0.8, 0.8, 0.8, 1.0) roughness=1.0
+TEXV090: sand albedo=true normal=true uv_scale=0.15000000596046 albedo_color=(0.9, 0.9, 0.9, 1.0) roughness=0.94999998807907
+TEXV090: rock albedo=true normal=true uv_scale=0.20000000298023 albedo_color=(1.0, 1.0, 1.0, 1.0) roughness=0.94999998807907
+TEXV090: snow albedo=true normal=true uv_scale=0.07999999821186 albedo_color=(1.0, 1.0, 1.0, 1.0) roughness=0.85000002384186
+TEXV090: asphalt albedo=true normal=true uv_scale=0.18000000715256 albedo_color=(1.0, 1.0, 1.0, 1.0) roughness=0.89999997615814
+TEXV090: jungle albedo=true normal=true uv_scale=0.11999999731779 albedo_color=(1.0, 1.0, 1.0, 1.0) roughness=0.94999998807907
+TEXV090: drygrass albedo=true normal=true uv_scale=0.11999999731779 albedo_color=(1.0, 1.0, 1.0, 1.0) roughness=0.94999998807907
+TEXV090: DONE

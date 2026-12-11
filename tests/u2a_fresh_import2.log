@@ -1,0 +1,2308 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Unable to open Android 'build-tools' directory.
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started Project initialization (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Scanning file structure...[39m[0m
+[  16% ] [90m[1mfirst_scan_filesystem[22m | Loading global class names...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | Verifying GDExtensions...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | Creating autoload scripts...[39m[0m
+[  66% ] [90m[1mfirst_scan_filesystem[22m | Initializing plugins...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | Starting file scan...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | Started Registering global classes... (209 steps)[39m[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   1% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   1% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   2% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   2% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   3% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   3% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   4% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   4% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   5% ] [90m[1mupdate_scripts_classes[22m | DoubleSlider[39m[0m
+[   5% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   6% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   6% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   7% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   7% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   8% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   8% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   9% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   9% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  10% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  10% ] [90m[1mupdate_scripts_classes[22m | Terrain3DObjects[39m[0m
+[  10% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  11% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  11% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  12% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  12% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  13% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  13% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  14% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  14% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  15% ] [90m[1mupdate_scripts_classes[22m | Activities[39m[0m
+[  15% ] [90m[1mupdate_scripts_classes[22m | BeautyMode[39m[0m
+[  16% ] [90m[1mupdate_scripts_classes[22m | CarData[39m[0m
+[  16% ] [90m[1mupdate_scripts_classes[22m | CarManager[39m[0m
+[  17% ] [90m[1mupdate_scripts_classes[22m | CinematicCamera[39m[0m
+[  17% ] [90m[1mupdate_scripts_classes[22m | DayNight[39m[0m
+[  18% ] [90m[1mupdate_scripts_classes[22m | DriveCar[39m[0m
+[  18% ] [90m[1mupdate_scripts_classes[22m | FullscreenMap[39m[0m
+[  19% ] [90m[1mupdate_scripts_classes[22m | Home[39m[0m
+[  19% ] [90m[1mupdate_scripts_classes[22m | HUD[39m[0m
+[  20% ] [90m[1mupdate_scripts_classes[22m | Main[39m[0m
+[  20% ] [90m[1mupdate_scripts_classes[22m | Missions[39m[0m
+[  20% ] [90m[1mupdate_scripts_classes[22m | MissionsData[39m[0m
+[  21% ] [90m[1mupdate_scripts_classes[22m | MissionBoard[39m[0m
+[  21% ] [90m[1mupdate_scripts_classes[22m | MissionEffects[39m[0m
+[  22% ] [90m[1mupdate_scripts_classes[22m | NPCBuilder[39m[0m
+[  22% ] [90m[1mupdate_scripts_classes[22m | Player[39m[0m
+[  23% ] [90m[1mupdate_scripts_classes[22m | PropsBuilder[39m[0m
+[  23% ] [90m[1mupdate_scripts_classes[22m | SaveSystem[39m[0m
+[  24% ] [90m[1mupdate_scripts_classes[22m | SoundSystem[39m[0m
+[  24% ] [90m[1mupdate_scripts_classes[22m | ChunkStreamer[39m[0m
+[  25% ] [90m[1mupdate_scripts_classes[22m | TextureQuality[39m[0m
+[  25% ] [90m[1mupdate_scripts_classes[22m | TouchControls[39m[0m
+[  26% ] [90m[1mupdate_scripts_classes[22m | VegetationBuilder[39m[0m
+[  26% ] [90m[1mupdate_scripts_classes[22m | WaterFX[39m[0m
+[  27% ] [90m[1mupdate_scripts_classes[22m | World[39m[0m
+[  27% ] [90m[1mupdate_scripts_classes[22m | ZoneLogic[39m[0m
+[  28% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  28% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  29% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  29% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  30% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  30% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  30% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  31% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  31% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  32% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  32% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  33% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  33% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  34% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  34% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  35% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  35% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  36% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  36% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  37% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  37% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  38% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  38% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  39% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  39% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  40% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  40% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  40% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  41% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  41% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  42% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  42% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  43% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  43% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  44% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  44% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  45% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  45% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  46% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  46% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  47% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  47% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  48% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  48% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  49% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  49% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  50% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  50% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  50% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  51% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  51% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  52% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  52% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  53% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  53% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  54% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  54% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  55% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  55% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  56% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  56% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  57% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  57% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  58% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  58% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  59% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  59% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  60% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  60% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  60% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  61% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  61% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  62% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  62% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  63% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  63% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  64% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  64% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  65% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  65% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  66% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  66% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  67% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  67% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  68% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  68% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  69% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  69% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  70% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  70% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  70% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  71% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  71% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  72% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  72% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  73% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  73% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  74% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  74% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  75% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  75% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  76% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  76% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  77% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  77% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  78% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  78% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  79% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  79% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  80% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  80% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  80% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  81% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  81% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  82% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  82% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  83% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  83% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  84% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  84% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  85% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  85% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  86% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  86% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  87% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  87% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  88% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  88% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  89% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  89% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  90% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  90% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  90% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  91% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  91% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  92% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  92% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  93% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  93% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  94% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  94% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  95% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  95% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  96% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  96% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  97% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  97% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  98% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  98% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  99% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[92m[ DONE ][39m [1mupdate_scripts_classes[22m
+[0m
+[   0% ] [90m[1m_update_scan_actions[22m | Started Scanning actions... (818 steps)[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | autoshader.svg[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | color_paint.svg[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | height_add.svg[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | height_div.svg[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | height_flat.svg[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | height_mul.svg[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | height_slope.svg[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | height_smooth.svg[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | height_sub.svg[39m[0m
+[   1% ] [90m[1m_update_scan_actions[22m | holes.svg[39m[0m
+[   1% ] [90m[1m_update_scan_actions[22m | layers.svg[39m[0m
+[   1% ] [90m[1m_update_scan_actions[22m | multimesh.svg[39m[0m
+[   1% ] [90m[1m_update_scan_actions[22m | navigation.svg[39m[0m
+[   1% ] [90m[1m_update_scan_actions[22m | picker_checked.svg[39m[0m
+[   1% ] [90m[1m_update_scan_actions[22m | region_add.svg[39m[0m
+[   1% ] [90m[1m_update_scan_actions[22m | region_remove.svg[39m[0m
+[   1% ] [90m[1m_update_scan_actions[22m | terrain3d.svg[39m[0m
+[   2% ] [90m[1m_update_scan_actions[22m | texture_paint.svg[39m[0m
+[   2% ] [90m[1m_update_scan_actions[22m | texture_spray.svg[39m[0m
+[   2% ] [90m[1m_update_scan_actions[22m | wetness.svg[39m[0m
+[   2% ] [90m[1m_update_scan_actions[22m | goblin_fixed.glb[39m[0m
+[   2% ] [90m[1m_update_scan_actions[22m | jeep.glb[39m[0m
+[   2% ] [90m[1m_update_scan_actions[22m | porsche.glb[39m[0m
+[   2% ] [90m[1m_update_scan_actions[22m | roma.glb[39m[0m
+[   2% ] [90m[1m_update_scan_actions[22m | child_base_model.glb[39m[0m
+[   3% ] [90m[1m_update_scan_actions[22m | desi_villager.glb[39m[0m
+[   3% ] [90m[1m_update_scan_actions[22m | fisherman_low_poly.glb[39m[0m
+[   3% ] [90m[1m_update_scan_actions[22m | hiker.glb[39m[0m
+[   3% ] [90m[1m_update_scan_actions[22m | low-poly_cartoon_boy_character.glb[39m[0m
+[   3% ] [90m[1m_update_scan_actions[22m | low_poly_african_girl.glb[39m[0m
+[   3% ] [90m[1m_update_scan_actions[22m | low_poly_farmer_man.glb[39m[0m
+[   3% ] [90m[1m_update_scan_actions[22m | low_poly_queenskings_guard.glb[39m[0m
+[   3% ] [90m[1m_update_scan_actions[22m | low_poly_queenskings_guard_fixed.glb[39m[0m
+[   4% ] [90m[1m_update_scan_actions[22m | male_character_ps1.glb[39m[0m
+[   4% ] [90m[1m_update_scan_actions[22m | man_sitting.glb[39m[0m
+[   4% ] [90m[1m_update_scan_actions[22m | old_village_granny.glb[39m[0m
+[   4% ] [90m[1m_update_scan_actions[22m | simple_low-poly_woman_villager.glb[39m[0m
+[   4% ] [90m[1m_update_scan_actions[22m | the_adventurer.glb[39m[0m
+[   4% ] [90m[1m_update_scan_actions[22m | the_noble_craftsman.glb[39m[0m
+[   4% ] [90m[1m_update_scan_actions[22m | volleyball_player.glb[39m[0m
+[   4% ] [90m[1m_update_scan_actions[22m | woman_walking.glb[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | apple_tree.glb[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | apple_tree_0.jpg[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | asian_shop_pack_free_gameready.glb[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | asian_shop_pack_free_gameready_0.png[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | asian_shop_pack_free_gameready_1.jpg[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | asian_shop_pack_free_gameready_2.png[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | asian_shop_pack_free_gameready_3.jpg[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | asian_shop_pack_free_gameready_4.png[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | asian_shop_pack_free_gameready_5.jpg[39m[0m
+[   6% ] [90m[1m_update_scan_actions[22m | asian_shop_pack_free_gameready_6.png[39m[0m
+[   6% ] [90m[1m_update_scan_actions[22m | asian_shop_pack_free_gameready_7.jpg[39m[0m
+[   6% ] [90m[1m_update_scan_actions[22m | asian_shop_pack_free_gameready_8.png[39m[0m
+[   6% ] [90m[1m_update_scan_actions[22m | asian_shop_pack_free_gameready_9.jpg[39m[0m
+[   6% ] [90m[1m_update_scan_actions[22m | asian_shop_pack_free_gameready_10.jpg[39m[0m
+[   6% ] [90m[1m_update_scan_actions[22m | asian_shop_pack_free_gameready_11.png[39m[0m
+[   6% ] [90m[1m_update_scan_actions[22m | autumn_house.glb[39m[0m
+[   6% ] [90m[1m_update_scan_actions[22m | aztec_temple.glb[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | bamboo_bush.glb[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | banana_plant.glb[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | banana_tree_low_poly.glb[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | banyan_tree.glb[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | barn.glb[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | big_old_tree.glb[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | birch_tree.glb[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | boat.glb[39m[0m
+[   8% ] [90m[1m_update_scan_actions[22m | bridge.glb[39m[0m
+[   8% ] [90m[1m_update_scan_actions[22m | bush_buxus.glb[39m[0m
+[   8% ] [90m[1m_update_scan_actions[22m | bush_simple.glb[39m[0m
+[   8% ] [90m[1m_update_scan_actions[22m | cherry_blossom_tree.glb[39m[0m
+[   8% ] [90m[1m_update_scan_actions[22m | city_buildings.glb[39m[0m
+[   8% ] [90m[1m_update_scan_actions[22m | cliff.glb[39m[0m
+[   8% ] [90m[1m_update_scan_actions[22m | coconut_tree.glb[39m[0m
+[   8% ] [90m[1m_update_scan_actions[22m | cypress_tree.glb[39m[0m
+[   9% ] [90m[1m_update_scan_actions[22m | farmhouse.glb[39m[0m
+[   9% ] [90m[1m_update_scan_actions[22m | fence_pack_-_low_poly_game_ready.glb[39m[0m
+[   9% ] [90m[1m_update_scan_actions[22m | fern_grass_02.glb[39m[0m
+[   9% ] [90m[1m_update_scan_actions[22m | flowers_bunch.glb[39m[0m
+[   9% ] [90m[1m_update_scan_actions[22m | flowers_daisies.glb[39m[0m
+[   9% ] [90m[1m_update_scan_actions[22m | flower_single.glb[39m[0m
+[   9% ] [90m[1m_update_scan_actions[22m | fountain.glb[39m[0m
+[   9% ] [90m[1m_update_scan_actions[22m | free_pack_-_stylized_hay_bale.glb[39m[0m
+[  10% ] [90m[1m_update_scan_actions[22m | grass_pack_4pcs.glb[39m[0m
+[  10% ] [90m[1m_update_scan_actions[22m | grass_pack_9_vars.glb[39m[0m
+[  10% ] [90m[1m_update_scan_actions[22m | grass_pack_15.glb[39m[0m
+[  10% ] [90m[1m_update_scan_actions[22m | grass_patches.glb[39m[0m
+[  10% ] [90m[1m_update_scan_actions[22m | handpainted_pine_tree.glb[39m[0m
+[  10% ] [90m[1m_update_scan_actions[22m | hero_fire_hydrant.glb[39m[0m
+[  10% ] [90m[1m_update_scan_actions[22m | hero_flowers_pack2.glb[39m[0m
+[  10% ] [90m[1m_update_scan_actions[22m | hero_flowers_pack.glb[39m[0m
+[  10% ] [90m[1m_update_scan_actions[22m | hero_house_1.glb[39m[0m
+[  11% ] [90m[1m_update_scan_actions[22m | hero_house_2.glb[39m[0m
+[  11% ] [90m[1m_update_scan_actions[22m | hero_house_3.glb[39m[0m
+[  11% ] [90m[1m_update_scan_actions[22m | hero_house_4.glb[39m[0m
+[  11% ] [90m[1m_update_scan_actions[22m | hero_house_5.glb[39m[0m
+[  11% ] [90m[1m_update_scan_actions[22m | hero_house_forest.glb[39m[0m
+[  11% ] [90m[1m_update_scan_actions[22m | hero_house_small.glb[39m[0m
+[  11% ] [90m[1m_update_scan_actions[22m | hero_house_sweet.glb[39m[0m
+[  11% ] [90m[1m_update_scan_actions[22m | hero_street_lamp.glb[39m[0m
+[  12% ] [90m[1m_update_scan_actions[22m | hero_traffic_light.glb[39m[0m
+[  12% ] [90m[1m_update_scan_actions[22m | hero_traffic_sign.glb[39m[0m
+[  12% ] [90m[1m_update_scan_actions[22m | houses_free.glb[39m[0m
+[  12% ] [90m[1m_update_scan_actions[22m | house_pack_8.glb[39m[0m
+[  12% ] [90m[1m_update_scan_actions[22m | house_single.glb[39m[0m
+[  12% ] [90m[1m_update_scan_actions[22m | jungle_tree.glb[39m[0m
+[  12% ] [90m[1m_update_scan_actions[22m | lemon_tree.glb[39m[0m
+[  12% ] [90m[1m_update_scan_actions[22m | log_cabin.glb[39m[0m
+[  13% ] [90m[1m_update_scan_actions[22m | low_poly_-_soviet__apartment_building_8k.glb[39m[0m
+[  13% ] [90m[1m_update_scan_actions[22m | low_poly_night_city_building_skyline.glb[39m[0m
+[  13% ] [90m[1m_update_scan_actions[22m | low_poly_stone_cave.glb[39m[0m
+[  13% ] [90m[1m_update_scan_actions[22m | low_poly_traditional_market_stall.glb[39m[0m
+[  13% ] [90m[1m_update_scan_actions[22m | low_poly_waterfall_diorama.glb[39m[0m
+[  13% ] [90m[1m_update_scan_actions[22m | low_poly_wooden_cart.glb[39m[0m
+[  13% ] [90m[1m_update_scan_actions[22m | low_poly__school_building.glb[39m[0m
+[  13% ] [90m[1m_update_scan_actions[22m | mango_tree.glb[39m[0m
+[  14% ] [90m[1m_update_scan_actions[22m | maple_tree.glb[39m[0m
+[  14% ] [90m[1m_update_scan_actions[22m | medieval_house.glb[39m[0m
+[  14% ] [90m[1m_update_scan_actions[22m | mosque_low_poly.glb[39m[0m
+[  14% ] [90m[1m_update_scan_actions[22m | mountain_low_poly_for_distant_mountains.glb[39m[0m
+[  14% ] [90m[1m_update_scan_actions[22m | oak_tree.glb[39m[0m
+[  14% ] [90m[1m_update_scan_actions[22m | old_well_with_hanging_bucket.glb[39m[0m
+[  14% ] [90m[1m_update_scan_actions[22m | orange_tree.glb[39m[0m
+[  14% ] [90m[1m_update_scan_actions[22m | palm_trees.glb[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | palm_tree_v090.glb[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | papaya_tree.glb[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | park_bench.glb[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | pine_small.glb[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | pine_tree.glb[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | pine_tree_v090.glb[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | rocks_lowpoly.glb[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | sakura_tree.glb[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | simple_low_poly_village_buildings.glb[39m[0m
+[  16% ] [90m[1m_update_scan_actions[22m | spring_lungwort.glb[39m[0m
+[  16% ] [90m[1m_update_scan_actions[22m | stone_lantern.glb[39m[0m
+[  16% ] [90m[1m_update_scan_actions[22m | stone_pack.glb[39m[0m
+[  16% ] [90m[1m_update_scan_actions[22m | street_lights.glb[39m[0m
+[  16% ] [90m[1m_update_scan_actions[22m | stylized_bush.glb[39m[0m
+[  16% ] [90m[1m_update_scan_actions[22m | stylized_flowers_dandelions.glb[39m[0m
+[  16% ] [90m[1m_update_scan_actions[22m | stylized_grass_tuft.glb[39m[0m
+[  16% ] [90m[1m_update_scan_actions[22m | stylized_rowboat__wooden_dock.glb[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | the_lighthouse.glb[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | tree_unknown.glb[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | tropical_palm_tree.glb[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | tuft_of_grass.glb[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | willow_tree.glb[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | windmill.glb[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | ambient_birds.ogg[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | ambient_city.ogg[39m[0m
+[  18% ] [90m[1m_update_scan_actions[22m | ambient_crickets.ogg[39m[0m
+[  18% ] [90m[1m_update_scan_actions[22m | ambient_drone_night.ogg[39m[0m
+[  18% ] [90m[1m_update_scan_actions[22m | ambient_forest.ogg[39m[0m
+[  18% ] [90m[1m_update_scan_actions[22m | ambient_river.ogg[39m[0m
+[  18% ] [90m[1m_update_scan_actions[22m | ambient_waves_calm.ogg[39m[0m
+[  18% ] [90m[1m_update_scan_actions[22m | ambient_waves_rough.ogg[39m[0m
+[  18% ] [90m[1m_update_scan_actions[22m | ambient_wind.ogg[39m[0m
+[  18% ] [90m[1m_update_scan_actions[22m | engine_goblin.ogg[39m[0m
+[  19% ] [90m[1m_update_scan_actions[22m | engine_jeep.ogg[39m[0m
+[  19% ] [90m[1m_update_scan_actions[22m | engine_porsche.ogg[39m[0m
+[  19% ] [90m[1m_update_scan_actions[22m | engine_roma.ogg[39m[0m
+[  19% ] [90m[1m_update_scan_actions[22m | footsteps_grass.ogg[39m[0m
+[  19% ] [90m[1m_update_scan_actions[22m | footsteps_road.ogg[39m[0m
+[  19% ] [90m[1m_update_scan_actions[22m | horn_classic.ogg[39m[0m
+[  19% ] [90m[1m_update_scan_actions[22m | horn_double.ogg[39m[0m
+[  19% ] [90m[1m_update_scan_actions[22m | horn_single.ogg[39m[0m
+[  20% ] [90m[1m_update_scan_actions[22m | mission_complete.ogg[39m[0m
+[  20% ] [90m[1m_update_scan_actions[22m | music_serene_view.ogg[39m[0m
+[  20% ] [90m[1m_update_scan_actions[22m | start.ogg[39m[0m
+[  20% ] [90m[1m_update_scan_actions[22m | ui_click.ogg[39m[0m
+[  20% ] [90m[1m_update_scan_actions[22m | backdrop_beach.png[39m[0m
+[  20% ] [90m[1m_update_scan_actions[22m | backdrop_jungle.png[39m[0m
+[  20% ] [90m[1m_update_scan_actions[22m | backdrop_meadow.png[39m[0m
+[  20% ] [90m[1m_update_scan_actions[22m | backdrop_peak.png[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | backdrop_town.png[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | btn_garage_btn.png[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | btn_missions_btn.png[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | btn_play_btn.png[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | btn_settings_btn.png[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | canopy_leaf.png[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | RockA.glb[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | RockB.glb[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | RockC.glb[39m[0m
+[  22% ] [90m[1m_update_scan_actions[22m | Tunnel.glb[39m[0m
+[  22% ] [90m[1m_update_scan_actions[22m | ground037_alb_ht.png[39m[0m
+[  22% ] [90m[1m_update_scan_actions[22m | ground037_nrm_rgh.png[39m[0m
+[  22% ] [90m[1m_update_scan_actions[22m | rock023_alb_ht.png[39m[0m
+[  22% ] [90m[1m_update_scan_actions[22m | rock023_nrm_rgh.png[39m[0m
+[  22% ] [90m[1m_update_scan_actions[22m | media-generation-realistic-aerial-town-0-72ecaadc-3da9-4b95-b988-59e79f5e2d0b.webp[39m[0m
+[  22% ] [90m[1m_update_scan_actions[22m | media-generation-realistic-jungle-village-0-da6c1a3e-e1af-4427-99fb-066a3f4e282c.webp[39m[0m
+[  22% ] [90m[1m_update_scan_actions[22m | media-generation-realistic-meadow-flowers-0-bffa59e8-711e-4d4f-a766-9f1f6ad78538.webp[39m[0m
+[  23% ] [90m[1m_update_scan_actions[22m | media-generation-realistic-mountain-peak-0-c287fcf1-72b6-49e9-ac45-50f0236f6461.webp[39m[0m
+[  23% ] [90m[1m_update_scan_actions[22m | amina.png[39m[0m
+[  23% ] [90m[1m_update_scan_actions[22m | arif.png[39m[0m
+[  23% ] [90m[1m_update_scan_actions[22m | dadi.png[39m[0m
+[  23% ] [90m[1m_update_scan_actions[22m | guard_colors.png[39m[0m
+[  23% ] [90m[1m_update_scan_actions[22m | guard_fixed_front.png[39m[0m
+[  23% ] [90m[1m_update_scan_actions[22m | guard_fixed_side.png[39m[0m
+[  23% ] [90m[1m_update_scan_actions[22m | guard_mesh_00.png[39m[0m
+[  24% ] [90m[1m_update_scan_actions[22m | guard_mesh_01.png[39m[0m
+[  24% ] [90m[1m_update_scan_actions[22m | guard_mesh_02.png[39m[0m
+[  24% ] [90m[1m_update_scan_actions[22m | guard_mesh_03.png[39m[0m
+[  24% ] [90m[1m_update_scan_actions[22m | guard_mesh_04.png[39m[0m
+[  24% ] [90m[1m_update_scan_actions[22m | guard_mesh_05.png[39m[0m
+[  24% ] [90m[1m_update_scan_actions[22m | guard_mesh_06.png[39m[0m
+[  24% ] [90m[1m_update_scan_actions[22m | guard_mesh_07.png[39m[0m
+[  24% ] [90m[1m_update_scan_actions[22m | guard_mesh_08.png[39m[0m
+[  25% ] [90m[1m_update_scan_actions[22m | guard_mesh_09.png[39m[0m
+[  25% ] [90m[1m_update_scan_actions[22m | guard_mesh_10.png[39m[0m
+[  25% ] [90m[1m_update_scan_actions[22m | guard_nopose_front.png[39m[0m
+[  25% ] [90m[1m_update_scan_actions[22m | guard_nopose_side.png[39m[0m
+[  25% ] [90m[1m_update_scan_actions[22m | jamal.png[39m[0m
+[  25% ] [90m[1m_update_scan_actions[22m | karim.png[39m[0m
+[  25% ] [90m[1m_update_scan_actions[22m | rafi.png[39m[0m
+[  25% ] [90m[1m_update_scan_actions[22m | rafiq.png[39m[0m
+[  26% ] [90m[1m_update_scan_actions[22m | rahim.png[39m[0m
+[  26% ] [90m[1m_update_scan_actions[22m | sakib.png[39m[0m
+[  26% ] [90m[1m_update_scan_actions[22m | tenzing.png[39m[0m
+[  26% ] [90m[1m_update_scan_actions[22m | aztec_temple.png[39m[0m
+[  26% ] [90m[1m_update_scan_actions[22m | barn.png[39m[0m
+[  26% ] [90m[1m_update_scan_actions[22m | big_old_tree.png[39m[0m
+[  26% ] [90m[1m_update_scan_actions[22m | coconut_tree.png[39m[0m
+[  26% ] [90m[1m_update_scan_actions[22m | farmhouse.png[39m[0m
+[  26% ] [90m[1m_update_scan_actions[22m | grass_pack_15.png[39m[0m
+[  27% ] [90m[1m_update_scan_actions[22m | grass_pack_15_fixed.png[39m[0m
+[  27% ] [90m[1m_update_scan_actions[22m | log_cabin.png[39m[0m
+[  27% ] [90m[1m_update_scan_actions[22m | mango_tree.png[39m[0m
+[  27% ] [90m[1m_update_scan_actions[22m | medieval_house.png[39m[0m
+[  27% ] [90m[1m_update_scan_actions[22m | park_bench.png[39m[0m
+[  27% ] [90m[1m_update_scan_actions[22m | side_autumn_house_noplat.png[39m[0m
+[  27% ] [90m[1m_update_scan_actions[22m | spring_lungwort.png[39m[0m
+[  27% ] [90m[1m_update_scan_actions[22m | stone_lantern.png[39m[0m
+[  28% ] [90m[1m_update_scan_actions[22m | stone_pack.png[39m[0m
+[  28% ] [90m[1m_update_scan_actions[22m | stylized_flowers_dandelions.png[39m[0m
+[  28% ] [90m[1m_update_scan_actions[22m | stylized_grass_tuft.png[39m[0m
+[  28% ] [90m[1m_update_scan_actions[22m | top_autumn_house.png[39m[0m
+[  28% ] [90m[1m_update_scan_actions[22m | top_autumn_house_noplat.png[39m[0m
+[  28% ] [90m[1m_update_scan_actions[22m | top_farmhouse.png[39m[0m
+[  28% ] [90m[1m_update_scan_actions[22m | top_log_cabin.png[39m[0m
+[  28% ] [90m[1m_update_scan_actions[22m | top_simple_low_poly_village_buildings.png[39m[0m
+[  29% ] [90m[1m_update_scan_actions[22m | tuft_of_grass.png[39m[0m
+[  29% ] [90m[1m_update_scan_actions[22m | windmill.png[39m[0m
+[  29% ] [90m[1m_update_scan_actions[22m | u4_bridge_drive2.png[39m[0m
+[  29% ] [90m[1m_update_scan_actions[22m | u4_bridge_drive.png[39m[0m
+[  29% ] [90m[1m_update_scan_actions[22m | u4_bridge_drive_FAIL_run6.png[39m[0m
+[  29% ] [90m[1m_update_scan_actions[22m | u4_goblin_door_open.png[39m[0m
+[  29% ] [90m[1m_update_scan_actions[22m | u4_goblin_driving.png[39m[0m
+[  29% ] [90m[1m_update_scan_actions[22m | u4_goblin_interior.png[39m[0m
+[  30% ] [90m[1m_update_scan_actions[22m | u4_goblin_parked.png[39m[0m
+[  30% ] [90m[1m_update_scan_actions[22m | u4_jeep_driving.png[39m[0m
+[  30% ] [90m[1m_update_scan_actions[22m | u4_jeep_interior.png[39m[0m
+[  30% ] [90m[1m_update_scan_actions[22m | u4_jeep_parked.png[39m[0m
+[  30% ] [90m[1m_update_scan_actions[22m | u4_porsche_driving.png[39m[0m
+[  30% ] [90m[1m_update_scan_actions[22m | u4_porsche_interior.png[39m[0m
+[  30% ] [90m[1m_update_scan_actions[22m | u4_porsche_parked.png[39m[0m
+[  30% ] [90m[1m_update_scan_actions[22m | u4_roma_driving.png[39m[0m
+[  31% ] [90m[1m_update_scan_actions[22m | u4_roma_interior.png[39m[0m
+[  31% ] [90m[1m_update_scan_actions[22m | u4_roma_parked.png[39m[0m
+[  31% ] [90m[1m_update_scan_actions[22m | u4_bridge_drive2.png[39m[0m
+[  31% ] [90m[1m_update_scan_actions[22m | u4_bridge_drive.png[39m[0m
+[  31% ] [90m[1m_update_scan_actions[22m | u4_goblin_door_open.png[39m[0m
+[  31% ] [90m[1m_update_scan_actions[22m | u4_goblin_driving.png[39m[0m
+[  31% ] [90m[1m_update_scan_actions[22m | u4_goblin_interior.png[39m[0m
+[  31% ] [90m[1m_update_scan_actions[22m | u4_goblin_parked.png[39m[0m
+[  31% ] [90m[1m_update_scan_actions[22m | u4_jeep_driving.png[39m[0m
+[  32% ] [90m[1m_update_scan_actions[22m | u4_jeep_interior.png[39m[0m
+[  32% ] [90m[1m_update_scan_actions[22m | u4_jeep_parked.png[39m[0m
+[  32% ] [90m[1m_update_scan_actions[22m | u4_porsche_driving.png[39m[0m
+[  32% ] [90m[1m_update_scan_actions[22m | u4_porsche_interior.png[39m[0m
+[  32% ] [90m[1m_update_scan_actions[22m | u4_porsche_parked.png[39m[0m
+[  32% ] [90m[1m_update_scan_actions[22m | u4_roma_driving.png[39m[0m
+[  32% ] [90m[1m_update_scan_actions[22m | u4_roma_interior.png[39m[0m
+[  32% ] [90m[1m_update_scan_actions[22m | u4_roma_parked.png[39m[0m
+[  33% ] [90m[1m_update_scan_actions[22m | mission_board.png[39m[0m
+[  33% ] [90m[1m_update_scan_actions[22m | mission_board_start.png[39m[0m
+[  33% ] [90m[1m_update_scan_actions[22m | mission_complete.png[39m[0m
+[  33% ] [90m[1m_update_scan_actions[22m | mission_herbs_v070.png[39m[0m
+[  33% ] [90m[1m_update_scan_actions[22m | aerial_city.png[39m[0m
+[  33% ] [90m[1m_update_scan_actions[22m | city_spawn.png[39m[0m
+[  33% ] [90m[1m_update_scan_actions[22m | coast.png[39m[0m
+[  33% ] [90m[1m_update_scan_actions[22m | field_meadow.png[39m[0m
+[  34% ] [90m[1m_update_scan_actions[22m | jungle.png[39m[0m
+[  34% ] [90m[1m_update_scan_actions[22m | meadow_flowers.png[39m[0m
+[  34% ] [90m[1m_update_scan_actions[22m | topdown_city.png[39m[0m
+[  34% ] [90m[1m_update_scan_actions[22m | village.png[39m[0m
+[  34% ] [90m[1m_update_scan_actions[22m | aerial_city.png[39m[0m
+[  34% ] [90m[1m_update_scan_actions[22m | beam2_a_control.png[39m[0m
+[  34% ] [90m[1m_update_scan_actions[22m | beam2_b_nomtn.png[39m[0m
+[  34% ] [90m[1m_update_scan_actions[22m | beam2_c_noprops.png[39m[0m
+[  35% ] [90m[1m_update_scan_actions[22m | beam2_d_nowater.png[39m[0m
+[  35% ] [90m[1m_update_scan_actions[22m | beam3_a_control.png[39m[0m
+[  35% ] [90m[1m_update_scan_actions[22m | beam3_b_nofarmtn.png[39m[0m
+[  35% ] [90m[1m_update_scan_actions[22m | beam3_c_nocliff.png[39m[0m
+[  35% ] [90m[1m_update_scan_actions[22m | beam3_d_noskyline.png[39m[0m
+[  35% ] [90m[1m_update_scan_actions[22m | beam3_e_none.png[39m[0m
+[  35% ] [90m[1m_update_scan_actions[22m | beam4_a_control.png[39m[0m
+[  35% ] [90m[1m_update_scan_actions[22m | beam4_b_noroofs.png[39m[0m
+[  36% ] [90m[1m_update_scan_actions[22m | beam4_c_noblocks.png[39m[0m
+[  36% ] [90m[1m_update_scan_actions[22m | beam4_d_nolamps.png[39m[0m
+[  36% ] [90m[1m_update_scan_actions[22m | beam4_e_nocars.png[39m[0m
+[  36% ] [90m[1m_update_scan_actions[22m | beam_a_glow_on.png[39m[0m
+[  36% ] [90m[1m_update_scan_actions[22m | beam_b_glow_off.png[39m[0m
+[  36% ] [90m[1m_update_scan_actions[22m | beam_c_nomtn.png[39m[0m
+[  36% ] [90m[1m_update_scan_actions[22m | beam_d_nostreamer.png[39m[0m
+[  36% ] [90m[1m_update_scan_actions[22m | bridge.png[39m[0m
+[  36% ] [90m[1m_update_scan_actions[22m | city_core.png[39m[0m
+[  37% ] [90m[1m_update_scan_actions[22m | city_spawn.png[39m[0m
+[  37% ] [90m[1m_update_scan_actions[22m | coast.png[39m[0m
+[  37% ] [90m[1m_update_scan_actions[22m | compare_jungle.png[39m[0m
+[  37% ] [90m[1m_update_scan_actions[22m | compare_jungle_v080.png[39m[0m
+[  37% ] [90m[1m_update_scan_actions[22m | compare_jungle_v080_hud.png[39m[0m
+[  37% ] [90m[1m_update_scan_actions[22m | compare_meadow.png[39m[0m
+[  37% ] [90m[1m_update_scan_actions[22m | compare_meadow_v080.png[39m[0m
+[  37% ] [90m[1m_update_scan_actions[22m | compare_meadow_v080_hud.png[39m[0m
+[  38% ] [90m[1m_update_scan_actions[22m | compare_peak.png[39m[0m
+[  38% ] [90m[1m_update_scan_actions[22m | compare_peak_v080.png[39m[0m
+[  38% ] [90m[1m_update_scan_actions[22m | compare_peak_v080_hud.png[39m[0m
+[  38% ] [90m[1m_update_scan_actions[22m | compare_town.png[39m[0m
+[  38% ] [90m[1m_update_scan_actions[22m | compare_town_v080.png[39m[0m
+[  38% ] [90m[1m_update_scan_actions[22m | compare_town_v080_hud.png[39m[0m
+[  38% ] [90m[1m_update_scan_actions[22m | compare_v090_final_jungle.png[39m[0m
+[  38% ] [90m[1m_update_scan_actions[22m | compare_v090_final_jungle_normal.png[39m[0m
+[  39% ] [90m[1m_update_scan_actions[22m | compare_v090_final_meadow.png[39m[0m
+[  39% ] [90m[1m_update_scan_actions[22m | compare_v090_final_meadow_normal.png[39m[0m
+[  39% ] [90m[1m_update_scan_actions[22m | compare_v090_final_peak.png[39m[0m
+[  39% ] [90m[1m_update_scan_actions[22m | compare_v090_final_peak_normal.png[39m[0m
+[  39% ] [90m[1m_update_scan_actions[22m | compare_v090_final_town.png[39m[0m
+[  39% ] [90m[1m_update_scan_actions[22m | compare_v090_final_town_normal.png[39m[0m
+[  39% ] [90m[1m_update_scan_actions[22m | compare_v090_jungle.png[39m[0m
+[  39% ] [90m[1m_update_scan_actions[22m | compare_v090_jungle_hud.png[39m[0m
+[  40% ] [90m[1m_update_scan_actions[22m | compare_v090_meadow.png[39m[0m
+[  40% ] [90m[1m_update_scan_actions[22m | compare_v090_meadow_hud.png[39m[0m
+[  40% ] [90m[1m_update_scan_actions[22m | compare_v090_peak.png[39m[0m
+[  40% ] [90m[1m_update_scan_actions[22m | compare_v090_peak_hud.png[39m[0m
+[  40% ] [90m[1m_update_scan_actions[22m | compare_v090_town.png[39m[0m
+[  40% ] [90m[1m_update_scan_actions[22m | compare_v090_town_hud.png[39m[0m
+[  40% ] [90m[1m_update_scan_actions[22m | compare_v090_u3_jungle.png[39m[0m
+[  40% ] [90m[1m_update_scan_actions[22m | compare_v090_u3_jungle_normal.png[39m[0m
+[  41% ] [90m[1m_update_scan_actions[22m | compare_v090_u3_meadow.png[39m[0m
+[  41% ] [90m[1m_update_scan_actions[22m | compare_v090_u3_meadow_normal.png[39m[0m
+[  41% ] [90m[1m_update_scan_actions[22m | compare_v090_u3_peak.png[39m[0m
+[  41% ] [90m[1m_update_scan_actions[22m | compare_v090_u3_peak_normal.png[39m[0m
+[  41% ] [90m[1m_update_scan_actions[22m | compare_v090_u3_town.png[39m[0m
+[  41% ] [90m[1m_update_scan_actions[22m | compare_v090_u3_town_normal.png[39m[0m
+[  41% ] [90m[1m_update_scan_actions[22m | compare_v100_u1_jungle.png[39m[0m
+[  41% ] [90m[1m_update_scan_actions[22m | compare_v100_u1_meadow.png[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | compare_v100_u1_peak.png[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | compare_v100_u1_town.png[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | field_meadow.png[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | ground_closeup.png[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | herbs.png[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | home.png[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | jungle.png[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | jungle_path.png[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | jungle_slab.png[39m[0m
+[  43% ] [90m[1m_update_scan_actions[22m | low_city_spawn.png[39m[0m
+[  43% ] [90m[1m_update_scan_actions[22m | low_field_meadow.png[39m[0m
+[  43% ] [90m[1m_update_scan_actions[22m | low_jungle.png[39m[0m
+[  43% ] [90m[1m_update_scan_actions[22m | meadow_20m.png[39m[0m
+[  43% ] [90m[1m_update_scan_actions[22m | meadow_flowers.png[39m[0m
+[  43% ] [90m[1m_update_scan_actions[22m | mission_board.png[39m[0m
+[  43% ] [90m[1m_update_scan_actions[22m | mission_board_299done.png[39m[0m
+[  43% ] [90m[1m_update_scan_actions[22m | mission_board_done.png[39m[0m
+[  44% ] [90m[1m_update_scan_actions[22m | mission_board_open.png[39m[0m
+[  44% ] [90m[1m_update_scan_actions[22m | mission_board_start.png[39m[0m
+[  44% ] [90m[1m_update_scan_actions[22m | mission_board_start_v090.png[39m[0m
+[  44% ] [90m[1m_update_scan_actions[22m | mission_board_v090.png[39m[0m
+[  44% ] [90m[1m_update_scan_actions[22m | mission_complete.png[39m[0m
+[  44% ] [90m[1m_update_scan_actions[22m | mission_complete_v090.png[39m[0m
+[  44% ] [90m[1m_update_scan_actions[22m | mission_delivery.png[39m[0m
+[  44% ] [90m[1m_update_scan_actions[22m | mission_herbs.png[39m[0m
+[  45% ] [90m[1m_update_scan_actions[22m | mission_herbs_v070.png[39m[0m
+[  45% ] [90m[1m_update_scan_actions[22m | mission_herbs_v090.png[39m[0m
+[  45% ] [90m[1m_update_scan_actions[22m | mission_lighthouse.png[39m[0m
+[  45% ] [90m[1m_update_scan_actions[22m | mission_market.png[39m[0m
+[  45% ] [90m[1m_update_scan_actions[22m | mission_peak.png[39m[0m
+[  45% ] [90m[1m_update_scan_actions[22m | mountain.png[39m[0m
+[  45% ] [90m[1m_update_scan_actions[22m | mountain_alt.png[39m[0m
+[  45% ] [90m[1m_update_scan_actions[22m | mountain_vista.png[39m[0m
+[  46% ] [90m[1m_update_scan_actions[22m | npc_dialogue.png[39m[0m
+[  46% ] [90m[1m_update_scan_actions[22m | npc_village.png[39m[0m
+[  46% ] [90m[1m_update_scan_actions[22m | pause_city.png[39m[0m
+[  46% ] [90m[1m_update_scan_actions[22m | pedestrians.png[39m[0m
+[  46% ] [90m[1m_update_scan_actions[22m | probe_material.png[39m[0m
+[  46% ] [90m[1m_update_scan_actions[22m | probe_quads.png[39m[0m
+[  46% ] [90m[1m_update_scan_actions[22m | probe_road_eye.png[39m[0m
+[  46% ] [90m[1m_update_scan_actions[22m | probe_road_top.png[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | probe_winding.png[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | shadow_city.png[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | sky_probe.png[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | topdown_city.png[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | topdown_map.png[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | u3w2_foam_close.png[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | u3w2_foam_red.png[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | u3w2_foam_steep.png[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | u3w2_iso_meadow.png[39m[0m
+[  48% ] [90m[1m_update_scan_actions[22m | u3w2_iso_texq_high.png[39m[0m
+[  48% ] [90m[1m_update_scan_actions[22m | u3w2_iso_texq_low.png[39m[0m
+[  48% ] [90m[1m_update_scan_actions[22m | u3w2_iso_texq_med.png[39m[0m
+[  48% ] [90m[1m_update_scan_actions[22m | u3w2_iso_updateonly.png[39m[0m
+[  48% ] [90m[1m_update_scan_actions[22m | u3w2_meadow_topdown.png[39m[0m
+[  48% ] [90m[1m_update_scan_actions[22m | u3w2_min_meadow.png[39m[0m
+[  48% ] [90m[1m_update_scan_actions[22m | u4_bridge_drive2.png[39m[0m
+[  48% ] [90m[1m_update_scan_actions[22m | u4_bridge_drive.png[39m[0m
+[  49% ] [90m[1m_update_scan_actions[22m | u4_goblin_door_open.png[39m[0m
+[  49% ] [90m[1m_update_scan_actions[22m | u4_goblin_driving.png[39m[0m
+[  49% ] [90m[1m_update_scan_actions[22m | u4_goblin_interior.png[39m[0m
+[  49% ] [90m[1m_update_scan_actions[22m | u4_goblin_parked.png[39m[0m
+[  49% ] [90m[1m_update_scan_actions[22m | u4_jeep_driving.png[39m[0m
+[  49% ] [90m[1m_update_scan_actions[22m | u4_jeep_interior.png[39m[0m
+[  49% ] [90m[1m_update_scan_actions[22m | u4_jeep_parked.png[39m[0m
+[  49% ] [90m[1m_update_scan_actions[22m | u4_porsche_driving.png[39m[0m
+[  50% ] [90m[1m_update_scan_actions[22m | u4_porsche_interior.png[39m[0m
+[  50% ] [90m[1m_update_scan_actions[22m | u4_porsche_parked.png[39m[0m
+[  50% ] [90m[1m_update_scan_actions[22m | u4_roma_driving.png[39m[0m
+[  50% ] [90m[1m_update_scan_actions[22m | u4_roma_interior.png[39m[0m
+[  50% ] [90m[1m_update_scan_actions[22m | u4_roma_parked.png[39m[0m
+[  50% ] [90m[1m_update_scan_actions[22m | v060_cityyards.png[39m[0m
+[  50% ] [90m[1m_update_scan_actions[22m | v060_coast2.png[39m[0m
+[  50% ] [90m[1m_update_scan_actions[22m | v060_coast.png[39m[0m
+[  51% ] [90m[1m_update_scan_actions[22m | v060_final_aerial_city.png[39m[0m
+[  51% ] [90m[1m_update_scan_actions[22m | v060_final_bridge.png[39m[0m
+[  51% ] [90m[1m_update_scan_actions[22m | v060_final_city_core.png[39m[0m
+[  51% ] [90m[1m_update_scan_actions[22m | v060_final_city_spawn.png[39m[0m
+[  51% ] [90m[1m_update_scan_actions[22m | v060_final_coast.png[39m[0m
+[  51% ] [90m[1m_update_scan_actions[22m | v060_final_field_meadow.png[39m[0m
+[  51% ] [90m[1m_update_scan_actions[22m | v060_final_herbs.png[39m[0m
+[  51% ] [90m[1m_update_scan_actions[22m | v060_final_home.png[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | v060_final_jungle.png[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | v060_final_jungle_slab.png[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | v060_final_low_city_spawn.png[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | v060_final_low_field_meadow.png[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | v060_final_low_jungle.png[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | v060_final_meadow_flowers.png[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | v060_final_mission_delivery.png[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | v060_final_mission_herbs.png[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | v060_final_mission_lighthouse.png[39m[0m
+[  53% ] [90m[1m_update_scan_actions[22m | v060_final_mission_market.png[39m[0m
+[  53% ] [90m[1m_update_scan_actions[22m | v060_final_mission_peak.png[39m[0m
+[  53% ] [90m[1m_update_scan_actions[22m | v060_final_mountain.png[39m[0m
+[  53% ] [90m[1m_update_scan_actions[22m | v060_final_mountain_alt.png[39m[0m
+[  53% ] [90m[1m_update_scan_actions[22m | v060_final_mountain_vista.png[39m[0m
+[  53% ] [90m[1m_update_scan_actions[22m | v060_final_npc_dialogue.png[39m[0m
+[  53% ] [90m[1m_update_scan_actions[22m | v060_final_npc_village.png[39m[0m
+[  53% ] [90m[1m_update_scan_actions[22m | v060_final_topdown_city.png[39m[0m
+[  54% ] [90m[1m_update_scan_actions[22m | v060_final_topdown_map.png[39m[0m
+[  54% ] [90m[1m_update_scan_actions[22m | v060_final_village.png[39m[0m
+[  54% ] [90m[1m_update_scan_actions[22m | v060_final_village_market.png[39m[0m
+[  54% ] [90m[1m_update_scan_actions[22m | v060_jungle.png[39m[0m
+[  54% ] [90m[1m_update_scan_actions[22m | v060_meadow.png[39m[0m
+[  54% ] [90m[1m_update_scan_actions[22m | v060_phase2_city_spawn.png[39m[0m
+[  54% ] [90m[1m_update_scan_actions[22m | v060_phase2_field_meadow.png[39m[0m
+[  54% ] [90m[1m_update_scan_actions[22m | v060_phase2_jungle.png[39m[0m
+[  55% ] [90m[1m_update_scan_actions[22m | v060_phase2_meadow_flowers.png[39m[0m
+[  55% ] [90m[1m_update_scan_actions[22m | v060_phase2_village.png[39m[0m
+[  55% ] [90m[1m_update_scan_actions[22m | v060_phase3b_bridge.png[39m[0m
+[  55% ] [90m[1m_update_scan_actions[22m | v060_phase3b_city_spawn.png[39m[0m
+[  55% ] [90m[1m_update_scan_actions[22m | v060_phase3b_coast.png[39m[0m
+[  55% ] [90m[1m_update_scan_actions[22m | v060_phase3b_field_meadow.png[39m[0m
+[  55% ] [90m[1m_update_scan_actions[22m | v060_phase3b_jungle.png[39m[0m
+[  55% ] [90m[1m_update_scan_actions[22m | v060_phase3_aerial_city.png[39m[0m
+[  56% ] [90m[1m_update_scan_actions[22m | v060_phase3_bridge.png[39m[0m
+[  56% ] [90m[1m_update_scan_actions[22m | v060_phase3_city_core.png[39m[0m
+[  56% ] [90m[1m_update_scan_actions[22m | v060_phase3_city_spawn.png[39m[0m
+[  56% ] [90m[1m_update_scan_actions[22m | v060_phase3_coast.png[39m[0m
+[  56% ] [90m[1m_update_scan_actions[22m | v060_phase3_field_meadow.png[39m[0m
+[  56% ] [90m[1m_update_scan_actions[22m | v060_phase3_herbs.png[39m[0m
+[  56% ] [90m[1m_update_scan_actions[22m | v060_phase3_home.png[39m[0m
+[  56% ] [90m[1m_update_scan_actions[22m | v060_phase3_jungle.png[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | v060_phase3_jungle_slab.png[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | v060_phase3_meadow_flowers.png[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | v060_phase3_mission_delivery.png[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | v060_phase3_mission_herbs.png[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | v060_phase3_mission_lighthouse.png[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | v060_phase3_mission_market.png[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | v060_phase3_mission_peak.png[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | v060_phase3_mountain.png[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | v060_phase3_mountain_alt.png[39m[0m
+[  58% ] [90m[1m_update_scan_actions[22m | v060_phase3_mountain_vista.png[39m[0m
+[  58% ] [90m[1m_update_scan_actions[22m | v060_phase3_npc_dialogue.png[39m[0m
+[  58% ] [90m[1m_update_scan_actions[22m | v060_phase3_npc_village.png[39m[0m
+[  58% ] [90m[1m_update_scan_actions[22m | v060_phase3_topdown_city.png[39m[0m
+[  58% ] [90m[1m_update_scan_actions[22m | v060_phase3_topdown_map.png[39m[0m
+[  58% ] [90m[1m_update_scan_actions[22m | v060_phase3_village.png[39m[0m
+[  58% ] [90m[1m_update_scan_actions[22m | v060_phase3_village_market.png[39m[0m
+[  58% ] [90m[1m_update_scan_actions[22m | v060_phase4_banner.png[39m[0m
+[  59% ] [90m[1m_update_scan_actions[22m | v060_phase4_color_gold.png[39m[0m
+[  59% ] [90m[1m_update_scan_actions[22m | v060_phase4_color_green.png[39m[0m
+[  59% ] [90m[1m_update_scan_actions[22m | v060_phase4_color_white.png[39m[0m
+[  59% ] [90m[1m_update_scan_actions[22m | v060_phase4_fx_accept.png[39m[0m
+[  59% ] [90m[1m_update_scan_actions[22m | v060_phase4_fx_complete_delivery.png[39m[0m
+[  59% ] [90m[1m_update_scan_actions[22m | v060_phase4_fx_herb_plus1.png[39m[0m
+[  59% ] [90m[1m_update_scan_actions[22m | v060_phase4_fx_lighthouse_complete.png[39m[0m
+[  59% ] [90m[1m_update_scan_actions[22m | v060_phase4_fx_low_quality.png[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | v060_phase4_fx_market_complete.png[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | v060_phase4_fx_market_stall.png[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | v060_phase4_fx_peak_complete.png[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | v060_phase4_fx_progress_parcel.png[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | v060_phase4_iso_accept.png[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | v060_phase4_iso_complete.png[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | v060_phase4_iso_complete_late.png[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | v060_phase4_iso_progress.png[39m[0m
+[  61% ] [90m[1m_update_scan_actions[22m | v060_phase5_dialogue.png[39m[0m
+[  61% ] [90m[1m_update_scan_actions[22m | v060_phase5_home.png[39m[0m
+[  61% ] [90m[1m_update_scan_actions[22m | v060_phase5_hud_city.png[39m[0m
+[  61% ] [90m[1m_update_scan_actions[22m | v060_phase5_hud_coast.png[39m[0m
+[  61% ] [90m[1m_update_scan_actions[22m | v060_phase5_hud_jungle.png[39m[0m
+[  61% ] [90m[1m_update_scan_actions[22m | v060_phase5_hud_peak.png[39m[0m
+[  61% ] [90m[1m_update_scan_actions[22m | v060_phase5_hud_village.png[39m[0m
+[  61% ] [90m[1m_update_scan_actions[22m | v060_phase5_loading.png[39m[0m
+[  62% ] [90m[1m_update_scan_actions[22m | v060_phase5_minimap_city.png[39m[0m
+[  62% ] [90m[1m_update_scan_actions[22m | v060_phase5_minimap_full.png[39m[0m
+[  62% ] [90m[1m_update_scan_actions[22m | v060_phase6_aerial_city.png[39m[0m
+[  62% ] [90m[1m_update_scan_actions[22m | v060_phase6_bridge.png[39m[0m
+[  62% ] [90m[1m_update_scan_actions[22m | v060_phase6_city_core.png[39m[0m
+[  62% ] [90m[1m_update_scan_actions[22m | v060_phase6_city_spawn.png[39m[0m
+[  62% ] [90m[1m_update_scan_actions[22m | v060_phase6_coast.png[39m[0m
+[  62% ] [90m[1m_update_scan_actions[22m | v060_phase6_field_meadow.png[39m[0m
+[  63% ] [90m[1m_update_scan_actions[22m | v060_phase6_herbs.png[39m[0m
+[  63% ] [90m[1m_update_scan_actions[22m | v060_phase6_home.png[39m[0m
+[  63% ] [90m[1m_update_scan_actions[22m | v060_phase6_jungle.png[39m[0m
+[  63% ] [90m[1m_update_scan_actions[22m | v060_phase6_jungle_slab.png[39m[0m
+[  63% ] [90m[1m_update_scan_actions[22m | v060_phase6_low_city_spawn.png[39m[0m
+[  63% ] [90m[1m_update_scan_actions[22m | v060_phase6_low_field_meadow.png[39m[0m
+[  63% ] [90m[1m_update_scan_actions[22m | v060_phase6_low_jungle.png[39m[0m
+[  63% ] [90m[1m_update_scan_actions[22m | v060_phase6_meadow_flowers.png[39m[0m
+[  63% ] [90m[1m_update_scan_actions[22m | v060_phase6_mission_delivery.png[39m[0m
+[  64% ] [90m[1m_update_scan_actions[22m | v060_phase6_mission_herbs.png[39m[0m
+[  64% ] [90m[1m_update_scan_actions[22m | v060_phase6_mission_lighthouse.png[39m[0m
+[  64% ] [90m[1m_update_scan_actions[22m | v060_phase6_mission_market.png[39m[0m
+[  64% ] [90m[1m_update_scan_actions[22m | v060_phase6_mission_peak.png[39m[0m
+[  64% ] [90m[1m_update_scan_actions[22m | v060_phase6_mountain.png[39m[0m
+[  64% ] [90m[1m_update_scan_actions[22m | v060_phase6_mountain_alt.png[39m[0m
+[  64% ] [90m[1m_update_scan_actions[22m | v060_phase6_mountain_vista.png[39m[0m
+[  64% ] [90m[1m_update_scan_actions[22m | v060_phase6_npc_dialogue.png[39m[0m
+[  65% ] [90m[1m_update_scan_actions[22m | v060_phase6_npc_village.png[39m[0m
+[  65% ] [90m[1m_update_scan_actions[22m | v060_phase6_topdown_city.png[39m[0m
+[  65% ] [90m[1m_update_scan_actions[22m | v060_phase6_topdown_map.png[39m[0m
+[  65% ] [90m[1m_update_scan_actions[22m | v060_phase6_village.png[39m[0m
+[  65% ] [90m[1m_update_scan_actions[22m | v060_phase6_village_market.png[39m[0m
+[  65% ] [90m[1m_update_scan_actions[22m | v060_temple.png[39m[0m
+[  65% ] [90m[1m_update_scan_actions[22m | v060_village.png[39m[0m
+[  65% ] [90m[1m_update_scan_actions[22m | v070_city_core.png[39m[0m
+[  66% ] [90m[1m_update_scan_actions[22m | v070_city_spawn.png[39m[0m
+[  66% ] [90m[1m_update_scan_actions[22m | v070_coast.png[39m[0m
+[  66% ] [90m[1m_update_scan_actions[22m | v070_field_meadow.png[39m[0m
+[  66% ] [90m[1m_update_scan_actions[22m | v070_final_aerial_city.png[39m[0m
+[  66% ] [90m[1m_update_scan_actions[22m | v070_final_bridge.png[39m[0m
+[  66% ] [90m[1m_update_scan_actions[22m | v070_final_city_core.png[39m[0m
+[  66% ] [90m[1m_update_scan_actions[22m | v070_final_city_spawn.png[39m[0m
+[  66% ] [90m[1m_update_scan_actions[22m | v070_final_coast.png[39m[0m
+[  67% ] [90m[1m_update_scan_actions[22m | v070_final_field_meadow.png[39m[0m
+[  67% ] [90m[1m_update_scan_actions[22m | v070_final_herbs.png[39m[0m
+[  67% ] [90m[1m_update_scan_actions[22m | v070_final_home.png[39m[0m
+[  67% ] [90m[1m_update_scan_actions[22m | v070_final_jungle.png[39m[0m
+[  67% ] [90m[1m_update_scan_actions[22m | v070_final_jungle_slab.png[39m[0m
+[  67% ] [90m[1m_update_scan_actions[22m | v070_final_low_city_spawn.png[39m[0m
+[  67% ] [90m[1m_update_scan_actions[22m | v070_final_low_field_meadow.png[39m[0m
+[  67% ] [90m[1m_update_scan_actions[22m | v070_final_low_jungle.png[39m[0m
+[  68% ] [90m[1m_update_scan_actions[22m | v070_final_meadow_20m.png[39m[0m
+[  68% ] [90m[1m_update_scan_actions[22m | v070_final_meadow_flowers.png[39m[0m
+[  68% ] [90m[1m_update_scan_actions[22m | v070_final_mission_board_open.png[39m[0m
+[  68% ] [90m[1m_update_scan_actions[22m | v070_final_mission_delivery.png[39m[0m
+[  68% ] [90m[1m_update_scan_actions[22m | v070_final_mission_herbs.png[39m[0m
+[  68% ] [90m[1m_update_scan_actions[22m | v070_final_mission_lighthouse.png[39m[0m
+[  68% ] [90m[1m_update_scan_actions[22m | v070_final_mission_market.png[39m[0m
+[  68% ] [90m[1m_update_scan_actions[22m | v070_final_mission_peak.png[39m[0m
+[  68% ] [90m[1m_update_scan_actions[22m | v070_final_mountain.png[39m[0m
+[  69% ] [90m[1m_update_scan_actions[22m | v070_final_mountain_alt.png[39m[0m
+[  69% ] [90m[1m_update_scan_actions[22m | v070_final_mountain_vista.png[39m[0m
+[  69% ] [90m[1m_update_scan_actions[22m | v070_final_npc_dialogue.png[39m[0m
+[  69% ] [90m[1m_update_scan_actions[22m | v070_final_npc_village.png[39m[0m
+[  69% ] [90m[1m_update_scan_actions[22m | v070_final_pause_city.png[39m[0m
+[  69% ] [90m[1m_update_scan_actions[22m | v070_final_pedestrians.png[39m[0m
+[  69% ] [90m[1m_update_scan_actions[22m | v070_final_topdown_city.png[39m[0m
+[  69% ] [90m[1m_update_scan_actions[22m | v070_final_topdown_map.png[39m[0m
+[  70% ] [90m[1m_update_scan_actions[22m | v070_final_village.png[39m[0m
+[  70% ] [90m[1m_update_scan_actions[22m | v070_final_village_market.png[39m[0m
+[  70% ] [90m[1m_update_scan_actions[22m | v070_ground_closeup.png[39m[0m
+[  70% ] [90m[1m_update_scan_actions[22m | v070_high_aerial_city.png[39m[0m
+[  70% ] [90m[1m_update_scan_actions[22m | v070_high_bridge.png[39m[0m
+[  70% ] [90m[1m_update_scan_actions[22m | v070_high_city_core.png[39m[0m
+[  70% ] [90m[1m_update_scan_actions[22m | v070_high_city_spawn.png[39m[0m
+[  70% ] [90m[1m_update_scan_actions[22m | v070_high_coast.png[39m[0m
+[  71% ] [90m[1m_update_scan_actions[22m | v070_high_field_meadow.png[39m[0m
+[  71% ] [90m[1m_update_scan_actions[22m | v070_high_herbs.png[39m[0m
+[  71% ] [90m[1m_update_scan_actions[22m | v070_high_jungle.png[39m[0m
+[  71% ] [90m[1m_update_scan_actions[22m | v070_high_jungle_slab.png[39m[0m
+[  71% ] [90m[1m_update_scan_actions[22m | v070_high_meadow_20m.png[39m[0m
+[  71% ] [90m[1m_update_scan_actions[22m | v070_high_meadow_flowers.png[39m[0m
+[  71% ] [90m[1m_update_scan_actions[22m | v070_high_mountain.png[39m[0m
+[  71% ] [90m[1m_update_scan_actions[22m | v070_high_mountain_alt.png[39m[0m
+[  72% ] [90m[1m_update_scan_actions[22m | v070_high_mountain_vista.png[39m[0m
+[  72% ] [90m[1m_update_scan_actions[22m | v070_high_npc_dialogue.png[39m[0m
+[  72% ] [90m[1m_update_scan_actions[22m | v070_high_npc_village.png[39m[0m
+[  72% ] [90m[1m_update_scan_actions[22m | v070_high_topdown_city.png[39m[0m
+[  72% ] [90m[1m_update_scan_actions[22m | v070_high_topdown_map.png[39m[0m
+[  72% ] [90m[1m_update_scan_actions[22m | v070_high_village.png[39m[0m
+[  72% ] [90m[1m_update_scan_actions[22m | v070_high_village_market.png[39m[0m
+[  72% ] [90m[1m_update_scan_actions[22m | v070_home_settings.png[39m[0m
+[  73% ] [90m[1m_update_scan_actions[22m | v070_jungle.png[39m[0m
+[  73% ] [90m[1m_update_scan_actions[22m | v070_jungle_path.png[39m[0m
+[  73% ] [90m[1m_update_scan_actions[22m | v070_pause_settings.png[39m[0m
+[  73% ] [90m[1m_update_scan_actions[22m | v070_pedestrians.png[39m[0m
+[  73% ] [90m[1m_update_scan_actions[22m | v070_shadow_city.png[39m[0m
+[  73% ] [90m[1m_update_scan_actions[22m | v070_topdown_city.png[39m[0m
+[  73% ] [90m[1m_update_scan_actions[22m | v070_turn_apple_tree_a.png[39m[0m
+[  73% ] [90m[1m_update_scan_actions[22m | v070_turn_apple_tree_b.png[39m[0m
+[  73% ] [90m[1m_update_scan_actions[22m | v070_turn_hero_fire_hydrant_a.png[39m[0m
+[  74% ] [90m[1m_update_scan_actions[22m | v070_turn_hero_fire_hydrant_b.png[39m[0m
+[  74% ] [90m[1m_update_scan_actions[22m | v070_turn_hero_flowers_pack2_a.png[39m[0m
+[  74% ] [90m[1m_update_scan_actions[22m | v070_turn_hero_flowers_pack2_b.png[39m[0m
+[  74% ] [90m[1m_update_scan_actions[22m | v070_turn_hero_flowers_pack_a.png[39m[0m
+[  74% ] [90m[1m_update_scan_actions[22m | v070_turn_hero_flowers_pack_b.png[39m[0m
+[  74% ] [90m[1m_update_scan_actions[22m | v070_turn_hero_house_2_a.png[39m[0m
+[  74% ] [90m[1m_update_scan_actions[22m | v070_turn_hero_house_2_b.png[39m[0m
+[  74% ] [90m[1m_update_scan_actions[22m | v070_turn_hero_house_forest_a.png[39m[0m
+[  75% ] [90m[1m_update_scan_actions[22m | v070_turn_hero_house_forest_b.png[39m[0m
+[  75% ] [90m[1m_update_scan_actions[22m | v070_turn_hero_house_small_a.png[39m[0m
+[  75% ] [90m[1m_update_scan_actions[22m | v070_turn_hero_house_small_b.png[39m[0m
+[  75% ] [90m[1m_update_scan_actions[22m | v070_turn_hero_house_sweet_a.png[39m[0m
+[  75% ] [90m[1m_update_scan_actions[22m | v070_turn_hero_house_sweet_b.png[39m[0m
+[  75% ] [90m[1m_update_scan_actions[22m | v070_turn_hero_street_lamp_a.png[39m[0m
+[  75% ] [90m[1m_update_scan_actions[22m | v070_turn_hero_street_lamp_b.png[39m[0m
+[  75% ] [90m[1m_update_scan_actions[22m | v070_turn_hero_traffic_light_a.png[39m[0m
+[  76% ] [90m[1m_update_scan_actions[22m | v070_turn_hero_traffic_light_b.png[39m[0m
+[  76% ] [90m[1m_update_scan_actions[22m | v070_turn_lemon_tree_a.png[39m[0m
+[  76% ] [90m[1m_update_scan_actions[22m | v070_turn_lemon_tree_b.png[39m[0m
+[  76% ] [90m[1m_update_scan_actions[22m | v070_turn_orange_tree_a.png[39m[0m
+[  76% ] [90m[1m_update_scan_actions[22m | v070_turn_orange_tree_b.png[39m[0m
+[  76% ] [90m[1m_update_scan_actions[22m | v070_turn_papaya_tree_a.png[39m[0m
+[  76% ] [90m[1m_update_scan_actions[22m | v070_turn_papaya_tree_b.png[39m[0m
+[  76% ] [90m[1m_update_scan_actions[22m | v070_village.png[39m[0m
+[  77% ] [90m[1m_update_scan_actions[22m | v070_village_market.png[39m[0m
+[  77% ] [90m[1m_update_scan_actions[22m | v070_walk_ahead.png[39m[0m
+[  77% ] [90m[1m_update_scan_actions[22m | v080_banner_after_dialogue.png[39m[0m
+[  77% ] [90m[1m_update_scan_actions[22m | v080_banner_complete.png[39m[0m
+[  77% ] [90m[1m_update_scan_actions[22m | v080_banner_dialogue.png[39m[0m
+[  77% ] [90m[1m_update_scan_actions[22m | v080_banner_long.png[39m[0m
+[  77% ] [90m[1m_update_scan_actions[22m | v080_board_open.png[39m[0m
+[  77% ] [90m[1m_update_scan_actions[22m | v080_buttons.png[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | v080_house_city_street_beauty.png[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | v080_house_village_aerial_beauty.png[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | v080_house_village_street_beauty.png[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | v080_jungle_a_beauty.png[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | v080_jungle_b_beauty.png[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | v080_jungle_c_beauty.png[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | v080_jungle_d.png[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | v080_jungle_d_beauty.png[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | v080_meadow_a_beauty.png[39m[0m
+[  79% ] [90m[1m_update_scan_actions[22m | v080_meadow_b.png[39m[0m
+[  79% ] [90m[1m_update_scan_actions[22m | v080_meadow_b_beauty.png[39m[0m
+[  79% ] [90m[1m_update_scan_actions[22m | v080_mech_banner_long.png[39m[0m
+[  79% ] [90m[1m_update_scan_actions[22m | v080_mech_hud.png[39m[0m
+[  79% ] [90m[1m_update_scan_actions[22m | v080_minimap.png[39m[0m
+[  79% ] [90m[1m_update_scan_actions[22m | v080_peak_beauty.png[39m[0m
+[  79% ] [90m[1m_update_scan_actions[22m | v080_peak_c_beauty.png[39m[0m
+[  79% ] [90m[1m_update_scan_actions[22m | v080_peak_d_beauty.png[39m[0m
+[  80% ] [90m[1m_update_scan_actions[22m | v080_peak_e.png[39m[0m
+[  80% ] [90m[1m_update_scan_actions[22m | v080_peak_e_beauty.png[39m[0m
+[  80% ] [90m[1m_update_scan_actions[22m | v080_quality_high.png[39m[0m
+[  80% ] [90m[1m_update_scan_actions[22m | v080_quality_med.png[39m[0m
+[  80% ] [90m[1m_update_scan_actions[22m | v080_town_a.png[39m[0m
+[  80% ] [90m[1m_update_scan_actions[22m | v080_town_a_beauty.png[39m[0m
+[  80% ] [90m[1m_update_scan_actions[22m | v080_town_b.png[39m[0m
+[  80% ] [90m[1m_update_scan_actions[22m | v080_town_b_beauty.png[39m[0m
+[  81% ] [90m[1m_update_scan_actions[22m | v090_final_beach_day.png[39m[0m
+[  81% ] [90m[1m_update_scan_actions[22m | v090_final_bridge_drive.png[39m[0m
+[  81% ] [90m[1m_update_scan_actions[22m | v090_final_car_driving.png[39m[0m
+[  81% ] [90m[1m_update_scan_actions[22m | v090_final_goblin_interior.png[39m[0m
+[  81% ] [90m[1m_update_scan_actions[22m | v090_final_goblin_parked.png[39m[0m
+[  81% ] [90m[1m_update_scan_actions[22m | v090_final_hud_beacon.png[39m[0m
+[  81% ] [90m[1m_update_scan_actions[22m | v090_final_jeep_interior.png[39m[0m
+[  81% ] [90m[1m_update_scan_actions[22m | v090_final_jeep_parked.png[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | v090_final_jungle.png[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | v090_final_jungle_beauty.png[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | v090_final_map_fullscreen.png[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | v090_final_meadow.png[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | v090_final_meadow_beauty.png[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | v090_final_night_flashlight.png[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | v090_final_peak.png[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | v090_final_peak_beauty.png[39m[0m
+[  83% ] [90m[1m_update_scan_actions[22m | v090_final_porsche_interior.png[39m[0m
+[  83% ] [90m[1m_update_scan_actions[22m | v090_final_porsche_parked.png[39m[0m
+[  83% ] [90m[1m_update_scan_actions[22m | v090_final_roma_interior.png[39m[0m
+[  83% ] [90m[1m_update_scan_actions[22m | v090_final_roma_parked.png[39m[0m
+[  83% ] [90m[1m_update_scan_actions[22m | v090_final_town.png[39m[0m
+[  83% ] [90m[1m_update_scan_actions[22m | v090_final_town_beauty.png[39m[0m
+[  83% ] [90m[1m_update_scan_actions[22m | v090_final_water_closeup.png[39m[0m
+[  83% ] [90m[1m_update_scan_actions[22m | v090_hud_beacon.png[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | v090_hud_minimap.png[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | v090_joystick_active.png[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | v090_jungle.png[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | v090_map_closed_nav.png[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | v090_map_fullscreen.png[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | v090_map_zoomed.png[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | v090_meadow.png[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | v090_night_flashlight.png[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | v090_peak.png[39m[0m
+[  85% ] [90m[1m_update_scan_actions[22m | v090_town.png[39m[0m
+[  85% ] [90m[1m_update_scan_actions[22m | v090_u3_beach_people_vfy.png[39m[0m
+[  85% ] [90m[1m_update_scan_actions[22m | v090_u3_beach_vfy.png[39m[0m
+[  85% ] [90m[1m_update_scan_actions[22m | v090_u3_cinematic_home.png[39m[0m
+[  85% ] [90m[1m_update_scan_actions[22m | v090_u3_cinematic_home_3d.png[39m[0m
+[  85% ] [90m[1m_update_scan_actions[22m | v090_u3_cinematic_mission.png[39m[0m
+[  85% ] [90m[1m_update_scan_actions[22m | v090_u3_cinematic_mission_vfy.png[39m[0m
+[  85% ] [90m[1m_update_scan_actions[22m | v090_u3_flashlight_button.png[39m[0m
+[  86% ] [90m[1m_update_scan_actions[22m | v090_u3_home.png[39m[0m
+[  86% ] [90m[1m_update_scan_actions[22m | v090_u3_home_vfy.png[39m[0m
+[  86% ] [90m[1m_update_scan_actions[22m | v090_u3_jungle_fixed.png[39m[0m
+[  86% ] [90m[1m_update_scan_actions[22m | v090_u3_jungle_normal_vfy.png[39m[0m
+[  86% ] [90m[1m_update_scan_actions[22m | v090_u3_jungle_topdown.png[39m[0m
+[  86% ] [90m[1m_update_scan_actions[22m | v090_u3_jungle_vfy.png[39m[0m
+[  86% ] [90m[1m_update_scan_actions[22m | v090_u3_loading.png[39m[0m
+[  86% ] [90m[1m_update_scan_actions[22m | v090_u3_loading_vfy.png[39m[0m
+[  87% ] [90m[1m_update_scan_actions[22m | v090_u3_meadow_fixed.png[39m[0m
+[  87% ] [90m[1m_update_scan_actions[22m | v090_u3_meadow_normal_vfy.png[39m[0m
+[  87% ] [90m[1m_update_scan_actions[22m | v090_u3_meadow_topdown.png[39m[0m
+[  87% ] [90m[1m_update_scan_actions[22m | v090_u3_meadow_vfy.png[39m[0m
+[  87% ] [90m[1m_update_scan_actions[22m | v090_u3_night_flashlight_vfy.png[39m[0m
+[  87% ] [90m[1m_update_scan_actions[22m | v090_u3_peak_fixed.png[39m[0m
+[  87% ] [90m[1m_update_scan_actions[22m | v090_u3_peak_normal_vfy.png[39m[0m
+[  87% ] [90m[1m_update_scan_actions[22m | v090_u3_peak_vfy.png[39m[0m
+[  88% ] [90m[1m_update_scan_actions[22m | v090_u3_texq_high_meadow.png[39m[0m
+[  88% ] [90m[1m_update_scan_actions[22m | v090_u3_texq_high_town.png[39m[0m
+[  88% ] [90m[1m_update_scan_actions[22m | v090_u3_texq_low_meadow.png[39m[0m
+[  88% ] [90m[1m_update_scan_actions[22m | v090_u3_texq_low_town.png[39m[0m
+[  88% ] [90m[1m_update_scan_actions[22m | v090_u3_texq_med_meadow.png[39m[0m
+[  88% ] [90m[1m_update_scan_actions[22m | v090_u3_texq_med_town.png[39m[0m
+[  88% ] [90m[1m_update_scan_actions[22m | v090_u3_town_aerial_fixed.png[39m[0m
+[  88% ] [90m[1m_update_scan_actions[22m | v090_u3_town_normal_vfy.png[39m[0m
+[  89% ] [90m[1m_update_scan_actions[22m | v090_u3_town_vfy.png[39m[0m
+[  89% ] [90m[1m_update_scan_actions[22m | v090_u3_water_foam.png[39m[0m
+[  89% ] [90m[1m_update_scan_actions[22m | v090_u3_water_foam_vfy.png[39m[0m
+[  89% ] [90m[1m_update_scan_actions[22m | v090_u4_beach_close.png[39m[0m
+[  89% ] [90m[1m_update_scan_actions[22m | v090_u4_board.png[39m[0m
+[  89% ] [90m[1m_update_scan_actions[22m | v090_u4_board_1280.png[39m[0m
+[  89% ] [90m[1m_update_scan_actions[22m | v090_u4_board_1920.png[39m[0m
+[  89% ] [90m[1m_update_scan_actions[22m | v090_u4_flash2_off.png[39m[0m
+[  89% ] [90m[1m_update_scan_actions[22m | v090_u4_flash2_on.png[39m[0m
+[  90% ] [90m[1m_update_scan_actions[22m | v090_u4_flash_off.png[39m[0m
+[  90% ] [90m[1m_update_scan_actions[22m | v090_u4_flash_on.png[39m[0m
+[  90% ] [90m[1m_update_scan_actions[22m | v090_u4_jungle.png[39m[0m
+[  90% ] [90m[1m_update_scan_actions[22m | v090_u4_jungle_topdown.png[39m[0m
+[  90% ] [90m[1m_update_scan_actions[22m | v090_u4_meadow.png[39m[0m
+[  90% ] [90m[1m_update_scan_actions[22m | v090_u4_minimap.png[39m[0m
+[  90% ] [90m[1m_update_scan_actions[22m | v090_u4_night_flashlight.png[39m[0m
+[  90% ] [90m[1m_update_scan_actions[22m | v090_u4_roof.png[39m[0m
+[  91% ] [90m[1m_update_scan_actions[22m | v090_u4_town.png[39m[0m
+[  91% ] [90m[1m_update_scan_actions[22m | v090_u4_water_foam.png[39m[0m
+[  91% ] [90m[1m_update_scan_actions[22m | v090_water_closeup.png[39m[0m
+[  91% ] [90m[1m_update_scan_actions[22m | v100_u1_home.png[39m[0m
+[  91% ] [90m[1m_update_scan_actions[22m | v100_u2_home_after.png[39m[0m
+[  91% ] [90m[1m_update_scan_actions[22m | v100_u2_loading_after.png[39m[0m
+[  91% ] [90m[1m_update_scan_actions[22m | village.png[39m[0m
+[  91% ] [90m[1m_update_scan_actions[22m | village_market.png[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | asphalt_color.jpg[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | asphalt_normal.jpg[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | dirt_color.jpg[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | dirt_normal.jpg[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | grass_color.jpg[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | grass_normal.jpg[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | rock_color.jpg[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | rock_normal.jpg[39m[0m
+[  93% ] [90m[1m_update_scan_actions[22m | sand_color.jpg[39m[0m
+[  93% ] [90m[1m_update_scan_actions[22m | sand_normal.jpg[39m[0m
+[  93% ] [90m[1m_update_scan_actions[22m | asphalt.png[39m[0m
+[  93% ] [90m[1m_update_scan_actions[22m | asphalt_n.png[39m[0m
+[  93% ] [90m[1m_update_scan_actions[22m | dirt.png[39m[0m
+[  93% ] [90m[1m_update_scan_actions[22m | dirt_n.png[39m[0m
+[  93% ] [90m[1m_update_scan_actions[22m | drygrass.png[39m[0m
+[  93% ] [90m[1m_update_scan_actions[22m | drygrass_n.png[39m[0m
+[  94% ] [90m[1m_update_scan_actions[22m | grass.png[39m[0m
+[  94% ] [90m[1m_update_scan_actions[22m | grass_n.png[39m[0m
+[  94% ] [90m[1m_update_scan_actions[22m | jungle.png[39m[0m
+[  94% ] [90m[1m_update_scan_actions[22m | jungle_n.png[39m[0m
+[  94% ] [90m[1m_update_scan_actions[22m | rock.png[39m[0m
+[  94% ] [90m[1m_update_scan_actions[22m | rock_n.png[39m[0m
+[  94% ] [90m[1m_update_scan_actions[22m | sand.png[39m[0m
+[  94% ] [90m[1m_update_scan_actions[22m | sand_n.png[39m[0m
+[  94% ] [90m[1m_update_scan_actions[22m | snow.png[39m[0m
+[  95% ] [90m[1m_update_scan_actions[22m | snow_n.png[39m[0m
+[  95% ] [90m[1m_update_scan_actions[22m | asphalt.png[39m[0m
+[  95% ] [90m[1m_update_scan_actions[22m | asphalt_n.png[39m[0m
+[  95% ] [90m[1m_update_scan_actions[22m | dirt.png[39m[0m
+[  95% ] [90m[1m_update_scan_actions[22m | dirt_n.png[39m[0m
+[  95% ] [90m[1m_update_scan_actions[22m | drygrass.png[39m[0m
+[  95% ] [90m[1m_update_scan_actions[22m | drygrass_n.png[39m[0m
+[  95% ] [90m[1m_update_scan_actions[22m | grass.png[39m[0m
+[  96% ] [90m[1m_update_scan_actions[22m | grass_n.png[39m[0m
+[  96% ] [90m[1m_update_scan_actions[22m | jungle.png[39m[0m
+[  96% ] [90m[1m_update_scan_actions[22m | jungle_n.png[39m[0m
+[  96% ] [90m[1m_update_scan_actions[22m | rock.png[39m[0m
+[  96% ] [90m[1m_update_scan_actions[22m | rock_n.png[39m[0m
+[  96% ] [90m[1m_update_scan_actions[22m | sand.png[39m[0m
+[  96% ] [90m[1m_update_scan_actions[22m | sand_n.png[39m[0m
+[  96% ] [90m[1m_update_scan_actions[22m | snow.png[39m[0m
+[  97% ] [90m[1m_update_scan_actions[22m | snow_n.png[39m[0m
+[  97% ] [90m[1m_update_scan_actions[22m | asphalt.png[39m[0m
+[  97% ] [90m[1m_update_scan_actions[22m | asphalt_n.png[39m[0m
+[  97% ] [90m[1m_update_scan_actions[22m | dirt.png[39m[0m
+[  97% ] [90m[1m_update_scan_actions[22m | dirt_n.png[39m[0m
+[  97% ] [90m[1m_update_scan_actions[22m | drygrass.png[39m[0m
+[  97% ] [90m[1m_update_scan_actions[22m | drygrass_n.png[39m[0m
+[  97% ] [90m[1m_update_scan_actions[22m | grass.png[39m[0m
+[  98% ] [90m[1m_update_scan_actions[22m | grass_n.png[39m[0m
+[  98% ] [90m[1m_update_scan_actions[22m | jungle.png[39m[0m
+[  98% ] [90m[1m_update_scan_actions[22m | jungle_n.png[39m[0m
+[  98% ] [90m[1m_update_scan_actions[22m | rock.png[39m[0m
+[  98% ] [90m[1m_update_scan_actions[22m | rock_n.png[39m[0m
+[  98% ] [90m[1m_update_scan_actions[22m | sand.png[39m[0m
+[  98% ] [90m[1m_update_scan_actions[22m | sand_n.png[39m[0m
+[  98% ] [90m[1m_update_scan_actions[22m | snow.png[39m[0m
+[  99% ] [90m[1m_update_scan_actions[22m | snow_n.png[39m[0m
+[  99% ] [90m[1m_update_scan_actions[22m | foam_mask.png[39m[0m
+[  99% ] [90m[1m_update_scan_actions[22m | map_topdown.png[39m[0m
+[  99% ] [90m[1m_update_scan_actions[22m | f000.png[39m[0m
+[  99% ] [90m[1m_update_scan_actions[22m | f001.png[39m[0m
+[  99% ] [90m[1m_update_scan_actions[22m | f002.png[39m[0m
+[  99% ] [90m[1m_update_scan_actions[22m | f003.png[39m[0m
+[92m[ DONE ][39m [1m_update_scan_actions[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importing Assets (116 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   0% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   1% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   2% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   3% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   4% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   5% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   5% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   6% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   7% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   8% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   9% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  10% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  11% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  11% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  12% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  13% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  14% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  15% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  16% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  17% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  17% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  18% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  19% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  20% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  21% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  22% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  23% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  23% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  24% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  25% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  26% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  27% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  28% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  29% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  29% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  30% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  31% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  32% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  33% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  34% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  35% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  35% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  36% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  37% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  38% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  39% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  40% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  41% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  41% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  42% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  43% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  44% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  45% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  46% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  47% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  47% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  48% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  49% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  50% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  51% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  52% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  52% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  53% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  54% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  55% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  56% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  57% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  58% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  58% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  59% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  60% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  61% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  62% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  63% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  64% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  64% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  65% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  66% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  67% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  68% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  69% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  70% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  70% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  71% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  72% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  73% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  74% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  75% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  76% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  76% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  77% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  78% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  79% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  80% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  81% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  82% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  82% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  83% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  84% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  85% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  86% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  87% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  88% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  88% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  89% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  90% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  91% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  92% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  93% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  94% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  94% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  95% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  96% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  97% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  98% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   0% ] [90m[1mreimport[22m | Executing pre-reimport operations...[39m[0m
+[   0% ] [90m[1mpreload_reimporting_scene[22m | Started Preparing scenes for reload (1 steps)[39m[0m
+[   0% ] [90m[1mpreload_reimporting_scene[22m | Analyzing scene [empty][39m[0m
+[  50% ] [90m[1mpreload_reimporting_scene[22m | Preparation done.[39m[0m
+[92m[ DONE ][39m [1mpreload_reimporting_scene[22m
+[0m
+[   0% ] [90m[1mreimport[22m | old_well_with_hanging_bucket.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[   0% ] [90m[1mreimport[22m | oak_tree.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[   1% ] [90m[1mreimport[22m | mountain_low_poly_for_distant_mountains.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[   2% ] [90m[1mreimport[22m | mosque_low_poly.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[   3% ] [90m[1mreimport[22m | medieval_house.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[   4% ] [90m[1mreimport[22m | maple_tree.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[   5% ] [90m[1mreimport[22m | mango_tree.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[   5% ] [90m[1mreimport[22m | low_poly__school_building.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[   6% ] [90m[1mreimport[22m | low_poly_wooden_cart.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[   7% ] [90m[1mreimport[22m | low_poly_waterfall_diorama.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[   8% ] [90m[1mreimport[22m | low_poly_traditional_market_stall.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: glTF: File uses different UV maps for normal and base color textures. Godot does not support this. Using base color texture's UV map only and ignoring normal texture's UV map.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:3123)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[   9% ] [90m[1mreimport[22m | low_poly_stone_cave.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  10% ] [90m[1mreimport[22m | low_poly_night_city_building_skyline.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  11% ] [90m[1mreimport[22m | low_poly_-_soviet__apartment_building_8k.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  11% ] [90m[1mreimport[22m | log_cabin.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  12% ] [90m[1mreimport[22m | lemon_tree.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  13% ] [90m[1mreimport[22m | jungle_tree.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  14% ] [90m[1mreimport[22m | house_single.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  15% ] [90m[1mreimport[22m | house_pack_8.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  16% ] [90m[1mreimport[22m | houses_free.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  17% ] [90m[1mreimport[22m | hero_traffic_sign.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  17% ] [90m[1mreimport[22m | hero_traffic_light.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  18% ] [90m[1mreimport[22m | hero_street_lamp.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  19% ] [90m[1mreimport[22m | hero_house_sweet.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  20% ] [90m[1mreimport[22m | hero_house_small.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  21% ] [90m[1mreimport[22m | hero_house_forest.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  22% ] [90m[1mreimport[22m | hero_house_5.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  23% ] [90m[1mreimport[22m | hero_house_4.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  23% ] [90m[1mreimport[22m | hero_house_3.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  24% ] [90m[1mreimport[22m | Tunnel.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  25% ] [90m[1mreimport[22m | RockC.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  26% ] [90m[1mreimport[22m | RockB.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  27% ] [90m[1mreimport[22m | RockA.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  28% ] [90m[1mreimport[22m | windmill.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  29% ] [90m[1mreimport[22m | willow_tree.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  29% ] [90m[1mreimport[22m | tuft_of_grass.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  30% ] [90m[1mreimport[22m | tropical_palm_tree.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  31% ] [90m[1mreimport[22m | tree_unknown.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  32% ] [90m[1mreimport[22m | the_lighthouse.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  33% ] [90m[1mreimport[22m | stylized_rowboat__wooden_dock.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  34% ] [90m[1mreimport[22m | stylized_grass_tuft.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  35% ] [90m[1mreimport[22m | stylized_flowers_dandelions.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  35% ] [90m[1mreimport[22m | stylized_bush.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  36% ] [90m[1mreimport[22m | street_lights.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  37% ] [90m[1mreimport[22m | stone_pack.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  38% ] [90m[1mreimport[22m | stone_lantern.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  39% ] [90m[1mreimport[22m | spring_lungwort.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  40% ] [90m[1mreimport[22m | simple_low_poly_village_buildings.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  41% ] [90m[1mreimport[22m | sakura_tree.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  41% ] [90m[1mreimport[22m | rocks_lowpoly.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  42% ] [90m[1mreimport[22m | pine_tree_v090.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  43% ] [90m[1mreimport[22m | pine_tree.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  44% ] [90m[1mreimport[22m | pine_small.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  45% ] [90m[1mreimport[22m | park_bench.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  46% ] [90m[1mreimport[22m | papaya_tree.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: glTF: File uses different UV maps for specular/glossiness and diffuse textures. Godot does not support this. Using diffuse texture's UV map only and ignoring specular/glossiness texture's UV map.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:3037)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  47% ] [90m[1mreimport[22m | palm_tree_v090.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  47% ] [90m[1mreimport[22m | palm_trees.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  48% ] [90m[1mreimport[22m | orange_tree.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  49% ] [90m[1mreimport[22m | barn.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  50% ] [90m[1mreimport[22m | banyan_tree.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  51% ] [90m[1mreimport[22m | banana_tree_low_poly.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: glTF: File uses different UV maps for normal and base color textures. Godot does not support this. Using base color texture's UV map only and ignoring normal texture's UV map.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:3123)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  52% ] [90m[1mreimport[22m | banana_plant.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  52% ] [90m[1mreimport[22m | bamboo_bush.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  53% ] [90m[1mreimport[22m | aztec_temple.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  54% ] [90m[1mreimport[22m | autumn_house.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  55% ] [90m[1mreimport[22m | asian_shop_pack_free_gameready.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: glTF: File uses different UV maps for normal and base color textures. Godot does not support this. Using base color texture's UV map only and ignoring normal texture's UV map.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:3123)
+WARNING: glTF: File uses different UV maps for normal and base color textures. Godot does not support this. Using base color texture's UV map only and ignoring normal texture's UV map.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:3123)
+WARNING: glTF: File uses different UV maps for normal and base color textures. Godot does not support this. Using base color texture's UV map only and ignoring normal texture's UV map.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:3123)
+WARNING: glTF: File uses different UV maps for normal and base color textures. Godot does not support this. Using base color texture's UV map only and ignoring normal texture's UV map.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:3123)
+WARNING: glTF: File uses different UV maps for metallic/roughness and base color textures. Godot does not support this. Using base color texture's UV map only and ignoring metallic/roughness texture's UV map.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:3106)
+WARNING: glTF: File uses different UV maps for normal and base color textures. Godot does not support this. Using base color texture's UV map only and ignoring normal texture's UV map.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:3123)
+WARNING: glTF: File uses different UV maps for metallic/roughness and base color textures. Godot does not support this. Using base color texture's UV map only and ignoring metallic/roughness texture's UV map.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:3106)
+WARNING: glTF: File uses different UV maps for normal and base color textures. Godot does not support this. Using base color texture's UV map only and ignoring normal texture's UV map.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:3123)
+WARNING: glTF: File uses different UV maps for metallic/roughness and base color textures. Godot does not support this. Using base color texture's UV map only and ignoring metallic/roughness texture's UV map.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:3106)
+WARNING: glTF: File uses different UV maps for metallic/roughness and base color textures. Godot does not support this. Using base color texture's UV map only and ignoring metallic/roughness texture's UV map.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:3106)
+WARNING: glTF: File uses different UV maps for normal and base color textures. Godot does not support this. Using base color texture's UV map only and ignoring normal texture's UV map.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:3123)
+WARNING: glTF: File uses different UV maps for normal and base color textures. Godot does not support this. Using base color texture's UV map only and ignoring normal texture's UV map.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:3123)
+WARNING: glTF: File uses different UV maps for metallic/roughness and base color textures. Godot does not support this. Using base color texture's UV map only and ignoring metallic/roughness texture's UV map.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:3106)
+WARNING: glTF: File uses different UV maps for normal and base color textures. Godot does not support this. Using base color texture's UV map only and ignoring normal texture's UV map.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:3123)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  56% ] [90m[1mreimport[22m | woman_walking.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  57% ] [90m[1mreimport[22m | volleyball_player.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  58% ] [90m[1mreimport[22m | the_noble_craftsman.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  58% ] [90m[1mreimport[22m | the_adventurer.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  59% ] [90m[1mreimport[22m | simple_low-poly_woman_villager.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  60% ] [90m[1mreimport[22m | old_village_granny.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  61% ] [90m[1mreimport[22m | man_sitting.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  62% ] [90m[1mreimport[22m | male_character_ps1.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  63% ] [90m[1mreimport[22m | low_poly_queenskings_guard_fixed.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  64% ] [90m[1mreimport[22m | low_poly_queenskings_guard.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  64% ] [90m[1mreimport[22m | low_poly_farmer_man.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  65% ] [90m[1mreimport[22m | low_poly_african_girl.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  66% ] [90m[1mreimport[22m | low-poly_cartoon_boy_character.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  67% ] [90m[1mreimport[22m | hiker.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  68% ] [90m[1mreimport[22m | fisherman_low_poly.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  69% ] [90m[1mreimport[22m | desi_villager.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  70% ] [90m[1mreimport[22m | child_base_model.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  70% ] [90m[1mreimport[22m | roma.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  71% ] [90m[1mreimport[22m | porsche.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  72% ] [90m[1mreimport[22m | jeep.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  73% ] [90m[1mreimport[22m | goblin_fixed.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  74% ] [90m[1mreimport[22m | hero_house_2.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  75% ] [90m[1mreimport[22m | hero_house_1.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  76% ] [90m[1mreimport[22m | hero_flowers_pack.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  76% ] [90m[1mreimport[22m | hero_flowers_pack2.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  77% ] [90m[1mreimport[22m | hero_fire_hydrant.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  78% ] [90m[1mreimport[22m | handpainted_pine_tree.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  79% ] [90m[1mreimport[22m | grass_patches.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  80% ] [90m[1mreimport[22m | grass_pack_15.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  81% ] [90m[1mreimport[22m | grass_pack_9_vars.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  82% ] [90m[1mreimport[22m | grass_pack_4pcs.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  82% ] [90m[1mreimport[22m | free_pack_-_stylized_hay_bale.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  83% ] [90m[1mreimport[22m | fountain.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  84% ] [90m[1mreimport[22m | flower_single.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  85% ] [90m[1mreimport[22m | flowers_daisies.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  86% ] [90m[1mreimport[22m | flowers_bunch.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  87% ] [90m[1mreimport[22m | fern_grass_02.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  88% ] [90m[1mreimport[22m | fence_pack_-_low_poly_game_ready.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  88% ] [90m[1mreimport[22m | farmhouse.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  89% ] [90m[1mreimport[22m | cypress_tree.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  90% ] [90m[1mreimport[22m | coconut_tree.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  91% ] [90m[1mreimport[22m | cliff.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  92% ] [90m[1mreimport[22m | city_buildings.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: glTF: File uses different UV maps for metallic/roughness and base color textures. Godot does not support this. Using base color texture's UV map only and ignoring metallic/roughness texture's UV map.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:3106)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  93% ] [90m[1mreimport[22m | cherry_blossom_tree.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  94% ] [90m[1mreimport[22m | bush_simple.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  94% ] [90m[1mreimport[22m | bush_buxus.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  95% ] [90m[1mreimport[22m | bridge.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  96% ] [90m[1mreimport[22m | boat.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  97% ] [90m[1mreimport[22m | birch_tree.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+WARNING: Material uses a specular and glossiness workflow. Textures will be converted to roughness and metallic workflow, which may not be 100% accurate.
+     at: _parse_materials (modules/gltf/gltf_document.cpp:2981)
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  98% ] [90m[1mreimport[22m | big_old_tree.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  99% ] [90m[1mreimport[22m | Finalizing Asset Import...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importing Assets (116 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Executing post-reimport operations...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Started Loading editor (5 steps)[39m[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Loading editor layout...[39m[0m
+[  16% ] [90m[1mloading_editor_layout[22m | Loading docks...[39m[0m
+[92m[ DONE ][39m [1mloading_editor_layout[22m
+[0m

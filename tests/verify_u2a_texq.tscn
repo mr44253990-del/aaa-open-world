@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://aaa_vrfy_u2a_texq"]
+
+[ext_resource type="Script" path="res://tests/verify_u2a_texq.gd" id="1"]
+
+[node name="VerifyU2aTexq" type="Node"]
+script = ExtResource("1")

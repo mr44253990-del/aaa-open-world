@@ -1,0 +1,107 @@
+U2A: VERIFY started (v1.0.0 Update 2 Part A, Medium, one uninterrupted run)
+U2A: compression done-file present:
+U2A:   W2>  v1.0.0 Update 2 — PART A (compression: fresh-cache reimport) — done-file
+U2A:   W2>  Worker: Part A (textures/imports/.godot only). No model, sound, mission or feature deleted.
+U2A:   W2>  - Backup: ~/workspace/aaa-open-world-backup-v100u1/ — 2,328 files, 761,531,259 bytes, diff-clean vs live project before any deletion.
+U2A:   W2>  - Loose duplicate textures deleted: 517 files + 517 .import files, 258,531,200 bytes (246.55 MiB). SHA-256-verified byte-identical to textures embedded in the GLBs; 0 code references (2 hits were comments in scripts/props.gd only). Kept: assets/canopy_leaf.png (the 1 unique loose image, 15,771 bytes).
+U2A:   W2>  - GLB embedded textures re-encoded: 52 GLBs changed, 97 images PNG -> JPEG q85 (opaque baseColor/emissive/diffuse only). Normal maps (100), metallicRoughness/occlusion/specular data (101), alpha textures (117), already-JPEG (93) untouched. Saved 58,263,794 bytes (55.56 MiB). WebP tested and REJECTED: Godot 4.7.2 glTF importer cannot decode WebP in GLB (TEXTURES_MISSING on bush_simple test).
+U2A:   W2>  - Fresh-cache reimport: .godot/ deleted; full reimport in 2 passes (pass 1 killed at 700 s timeout at 85%, pass 2 exit 0). Zero ERROR lines in both import logs. Godot RE-EXTRACTED the 517 textures as loose files next to the GLBs (518 loose images now incl. canopy_leaf) — they are regenerable import artifacts, not source. The .scn files re-link to the re-extracted files.
+U2A:   W2>  - VRAM restore: re-extracted textures came back at compress/mode=0; re-applied mode=2 (ETC2/ASTC) to all 517 texture .import files + reimport (exit 0, 517 .etc2.ctex + 517 .s3tc.ctex regenerated).
+U2A:   W2>  - GLB probes after fresh import: banana_plant 5/5, asian_shop 41/41, fence_pack 112/112, stone_pack 28/28, log_cabin 8/8, hiker 7/7 — all TEXTURES_OK, 0 null albedo textures.
+U2A:   W2>  - Measurement zip: see TEST_REPORT.md v1.0.0 Update 2 Part A section.
+U2A:   W2>
+U2A: shot  v100_u2a_home  err= 0  size= (1920, 1080)
+U2A: PASS  screenshot saved v100_u2a_home err=0 size=(1920, 1080)
+U2A: world built in  32 s
+U2A: viewport= (1280.0, 720.0)  day_night= true  defs= 300  cars= 4
+U2A: PASS  300 mission defs got=300
+U2A: PASS  day/night node exists
+U2A: PASS  4 cars spawned n=4
+U2A: PASS  start hour is morning (10:00) hour=10.0026666666667
+U2A: PASS  Med bound terrain albedo width == 256 w=256
+U2A: PASS  start: mission 0 is Welcome
+U2A: PASS  orig 0 welcome (talk Rahim)
+U2A: PASS  orig 1 delivery parcel picked up
+U2A: PASS  orig 1 delivery (Karim->Jamal)
+U2A: PASS  orig 2 herbs 5/5
+U2A: PASS  orig 3 peak NOT done at 40 m (radius 25)
+U2A: PASS  orig 3 peak
+U2A: PASS  orig 4 lighthouse
+U2A: PASS  orig 5 market stall step
+U2A: PASS  orig 5 market done, gen 06 active
+U2A: original 6 done, gold= 0
+U2A: elapsed after orig6:  250 s
+U2A: PASS  night mission played AT NIGHT (21:00 is night) hour=21.00796542 nf=1.0
+U2A: PASS  night mission 115 completed while night hour=21.0214914066667
+U2A: back to day after night mission, hour= 10.00811696
+U2A: PASS  night mission played AT NIGHT (21:00 is night) hour=21.00768266 nf=1.0
+U2A: PASS  night mission 140 completed while night hour=21.0213467133333
+U2A: back to day after night mission, hour= 10.0076697866667
+U2A: PASS  found 2 uncompleted Mountain/night found=2
+U2A: PASS  jump-play new 101 Shell Hunt: West Beach (beach, Coast) gold=75
+U2A: PASS  jump-play new 106 Beachcombing at Sandy Beach (beach, Coast) gold=110
+U2A: PASS  found 2 uncompleted Coast/beach found=2
+U2A: PASS  jump-play new 102 Chain: Rahim → Amina → Arif (chain, City) gold=170
+U2A: PASS  jump-play new 127 Chain: Karim → Amina → Arif (chain, City) gold=230
+U2A: PASS  found 2 uncompleted City/chain found=2
+U2A: PASS  jump-play new 108 Help Dadi: find the lost basket (2 stops) (help2, Village) gold=275
+U2A: PASS  jump-play new 133 Help Dadi: fetch fresh water (2 stops) (help2, Village) gold=320
+U2A: PASS  found 2 uncompleted Village/help2 found=2
+U2A: PASS  jump-play new 114 Collect 5 Herbs in the Jungle (collect2, Jungle) gold=360
+U2A: PASS  jump-play new 139 Collect 5 Herbs in the Jungle (collect2, Jungle) gold=400
+U2A: PASS  found 2 uncompleted Jungle/collect2 found=2
+U2A: elapsed after new templates:  1120 s
+U2A: jumped to 20:00, is_night= true  nf= 1.0  hour= 20.008
+U2A: PASS  night state via set_time jump (20:00 = night) hour=20.008
+U2A: PASS  beach empties at night (root hidden) visible=false
+U2A: PASS  night is dark (night_factor high) nf=1.0
+U2A: PASS  flashlight toggles on (energy > 0) on=true
+U2A: jumped to 07:00, is_night= false  hour= 7.00787788666667
+U2A: PASS  night->day via jump (07:00 = day) hour=7.00787788666667
+U2A: PASS  beach people back at dawn (root visible) visible=true
+U2A: back to day, hour= 10.0
+U2A: elapsed after missions+night:  1192 s
+U2A: === car  goblin  ===
+U2A: PASS  goblin enter active=true
+U2A: PASS  goblin engine_started (sound wired) pitch=0.85
+U2A: PASS  goblin drive_forward speed=48.3 m/s (174 km/h) dist=115.4 m
+U2A: PASS  goblin top_speed_near speed=48.3 top=62.0
+U2A: PASS  goblin wheel_spin spin_delta=-309.6 rad dist=115.4
+U2A: PASS  goblin engine_pitch_rises idle=0.85 now=1.76
+U2A: PASS  goblin road_no_sink dy range -0.03..-0.03
+U2A: PASS  goblin steer_left dyaw=0.45 rad
+U2A: PASS  goblin steer_right dyaw=-0.28 rad
+U2A: PASS  goblin brake_to_zero speed=0.29 m/s
+U2A: PASS  goblin reverse speed=-7.46 m/s gear=R
+U2A: PASS  goblin horn_on
+U2A: PASS  goblin horn_off
+U2A: PASS  goblin exit driving=false
+U2A: === car  jeep  ===
+U2A: PASS  jeep enter active=true
+U2A: PASS  jeep engine_started (sound wired) pitch=0.80
+U2A: PASS  jeep drive_forward speed=35.9 m/s (129 km/h) dist=105.5 m
+U2A: PASS  jeep top_speed_near speed=35.9 top=36.0
+U2A: PASS  jeep wheel_spin spin_delta=-209.8 rad dist=105.5
+U2A: PASS  jeep engine_pitch_rises idle=0.80 now=2.00
+U2A: PASS  jeep road_no_sink dy range -0.03..-0.02
+U2A: PASS  jeep steer_left dyaw=0.75 rad
+U2A: PASS  jeep steer_right dyaw=-0.56 rad
+U2A: PASS  jeep brake_to_zero speed=0.14 m/s
+U2A: PASS  jeep reverse speed=-7.56 m/s gear=R
+U2A: PASS  jeep horn_on
+U2A: PASS  jeep horn_off
+U2A: PASS  jeep exit driving=false
+U2A: elapsed after cars:  2461 s
+U2A: PASS  all OGG sounds load loaded=22 bad=[]
+U2A: sounds loaded OK= 22  bad= []
+U2A: shot  compare_v100_u2a_town  err= 0  size= (1920, 1080)
+U2A: PASS  screenshot saved compare_v100_u2a_town err=0 size=(1920, 1080)
+U2A: shot  compare_v100_u2a_meadow  err= 0  size= (1920, 1080)
+U2A: PASS  screenshot saved compare_v100_u2a_meadow err=0 size=(1920, 1080)
+U2A: shot  compare_v100_u2a_peak  err= 0  size= (1920, 1080)
+U2A: PASS  screenshot saved compare_v100_u2a_peak err=0 size=(1920, 1080)
+U2A: shot  compare_v100_u2a_jungle  err= 0  size= (1920, 1080)
+U2A: PASS  screenshot saved compare_v100_u2a_jungle err=0 size=(1920, 1080)
+U2A: compare shots done, HUD restored
+U2A: SUMMARY pass=72 fail=0 gold=400 active_idx=140 wall=2666 s
+U2A: DONE fails=  0

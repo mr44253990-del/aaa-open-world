@@ -1,0 +1,7 @@
+TEXQ: level= 1  ( med )
+TEXQ: world built in  94 s
+TEXQ: bound albedo width= 256  want= 256  normal_present= true
+TEXQ: RESULT width_ok= true  normal_ok= true
+TEXQ: shot  v090_u3_texq_med_meadow  err= 0
+TEXQ: shot  v090_u3_texq_med_town  err= 0
+TEXQ: DONE level= 1

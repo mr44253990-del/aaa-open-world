@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://aaa_vrfy_u3_beach"]
+
+[ext_resource type="Script" path="res://tests/verify_u3_beach.gd" id="1"]
+
+[node name="VerifyU3Beach" type="Node"]
+script = ExtResource("1")

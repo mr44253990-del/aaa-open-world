@@ -1,0 +1,24 @@
+U2BV: VERIFY started (visual fixes)
+U2BV: world built in  88 s
+U2BV: PASS  activities node built
+U2BV: pier spot ground h= 0.467041015625  bobber ground h= -0.4423828125
+U2BV: PASS  pier spot is over water (ground < 0.5) h=0.467041015625
+U2BV: PASS  bobber is over water (ground < 0) h=-0.4423828125
+U2BV: after ramp walk pos= (-1760.015, 1.994425, 2898.885)
+U2BV: PASS  player mounts the pier (on ramp/deck, y > 1.8) y=1.994424700737
+U2BV: PASS  player advanced onto the pier (z > 2895) z=2898.88452148438
+U2BV: PASS  fishing cast at new spot -> waiting
+U2BV: PASS  fishing bite at new spot
+U2BV: PASS  fishing catch at new spot caught=1
+U2BV: shot  v100_u2b_fishing  err= 0  size= (1920, 1080)
+U2BV: PASS  screenshot saved v100_u2b_fishing
+U2BV: shot  v100_u2b_bazaar  err= 0  size= (1920, 1080)
+U2BV: PASS  screenshot saved v100_u2b_bazaar
+U2BV: shot  v100_u2b_playground  err= 0  size= (1920, 1080)
+U2BV: PASS  screenshot saved v100_u2b_playground
+U2BV: PASS  viewpoint photo retaken photos=1
+U2BV: PASS  viewpoint photo file saved
+U2BV: shot  v100_u2b_viewpoint  err= 0  size= (1920, 1080)
+U2BV: PASS  screenshot saved v100_u2b_viewpoint
+U2BV: SUMMARY pass=14 fail=0
+U2BV: DONE fails=  0

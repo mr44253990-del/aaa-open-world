@@ -1,0 +1,32 @@
+U1V2: COMPLETION RUN started (v1.0.0 Update 1, Medium) — jeep + sounds + shots
+U1V2: world built in  45 s
+U1V2: PASS  4 cars spawned n=4
+U1V2: PASS  Med bound terrain albedo width == 256 w=256
+U1V2: === car  jeep  ===
+U1V2: PASS  jeep enter active=true
+U1V2: PASS  jeep engine_started (sound wired) pitch=0.76
+U1V2: PASS  jeep drive_forward speed=36.1 m/s (130 km/h) dist=104.3 m
+U1V2: PASS  jeep top_speed_near speed=36.1 top=36.0
+U1V2: PASS  jeep wheel_spin spin_delta=-207.4 rad dist=104.3
+U1V2: PASS  jeep engine_pitch_rises idle=0.76 now=2.00
+U1V2: PASS  jeep road_no_sink dy range -0.03..-0.02
+U1V2: PASS  jeep steer_left dyaw=0.75 rad
+U1V2: PASS  jeep steer_right dyaw=-0.56 rad
+U1V2: PASS  jeep brake_to_zero speed=-0.02 m/s
+U1V2: PASS  jeep reverse speed=-7.86 m/s gear=R
+U1V2: PASS  jeep horn_on
+U1V2: PASS  jeep horn_off
+U1V2: PASS  jeep exit driving=false
+U1V2: PASS  all OGG sounds load loaded=22 bad=[]
+U1V2: sounds loaded OK= 22  bad= []
+U1V2: shot  compare_v100_u1_town  err= 0  size= (1920, 1080)
+U1V2: PASS  screenshot saved compare_v100_u1_town err=0 size=(1920, 1080)
+U1V2: shot  compare_v100_u1_meadow  err= 0  size= (1920, 1080)
+U1V2: PASS  screenshot saved compare_v100_u1_meadow err=0 size=(1920, 1080)
+U1V2: shot  compare_v100_u1_peak  err= 0  size= (1920, 1080)
+U1V2: PASS  screenshot saved compare_v100_u1_peak err=0 size=(1920, 1080)
+U1V2: shot  compare_v100_u1_jungle  err= 0  size= (1920, 1080)
+U1V2: PASS  screenshot saved compare_v100_u1_jungle err=0 size=(1920, 1080)
+U1V2: compare shots done, HUD restored
+U1V2: SUMMARY pass=21 fail=0 wall=993 s
+U1V2: DONE fails=  0

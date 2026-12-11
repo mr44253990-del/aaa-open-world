@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://b3u3trail001"]
+
+[ext_resource type="Script" path="res://tests/probe_u3_trail.gd" id="1"]
+
+[node name="ProbeU3Trail" type="Node"]
+script = ExtResource("1")

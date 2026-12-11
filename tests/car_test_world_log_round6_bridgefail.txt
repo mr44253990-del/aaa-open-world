@@ -1,0 +1,182 @@
+WORLDTEST: start  2026-12-10T17:13:39
+WORLDTEST: [ world ]  setup   PASS   car_manager exists
+WORLDTEST: build waited  92  s, built= true
+WORLDTEST: [ world ]  built   PASS
+WORLDTEST: touch buttons visible at start= true
+WORLDTEST: [ world ]  player_controls_on   PASS
+WORLDTEST: [ world ]  cars_spawned_4   PASS   n=4
+WORLDTEST: [ world ]  garage_pick_parks_prime   PASS   porsche at (3.600145, 11.71148, 1047.996)
+WORLDTEST: [ goblin ]  parked_grounded   PASS   y=11.58 ground=11.62
+WORLDTEST: [ roma ]  parked_grounded   PASS   y=11.61 ground=11.63
+WORLDTEST: [ porsche ]  parked_grounded   PASS   y=11.71 ground=11.72
+WORLDTEST: [ jeep ]  parked_grounded   PASS   y=11.85 ground=11.87
+WORLDTEST: bridge river_x=-1712.5 place_y=-2.61 deck_ends=16.89 deck_centre=6.29 bankE=11.41 bankW=7.29 bed=-3.61
+WORLDTEST: ===  goblin  ===
+WORLDTEST: shot  res://screenshots/u4_goblin_parked.png  err= 0  size= (1280, 720)
+WORLDTEST: [ goblin ]  enter   PASS   active=true
+WORLDTEST: [ goblin ]  engine_started   PASS   pitch=0.75
+WORLDTEST: [ goblin ]  touch_ui_hidden   PASS   walk buttons hidden while driving
+WORLDTEST: [ goblin ]  drive_forward   PASS   speed=48.5 m/s (175 km/h) dist=116.9 m
+WORLDTEST: [ goblin ]  top_speed_near   PASS   speed=48.5 top=62.0
+WORLDTEST: [ goblin ]  wheel_spin   PASS   spin_delta=-313.8 rad dist=116.9
+WORLDTEST: [ goblin ]  engine_pitch_rises   PASS   idle=0.75 now=1.76
+WORLDTEST: [ goblin ]  road_no_sink   PASS   dy range -0.03..0.02 (car y minus terrain)
+WORLDTEST: shot  res://screenshots/u4_goblin_driving.png  err= 0  size= (1280, 720)
+WORLDTEST: shot  res://screenshots/u4_goblin_interior.png  err= 0  size= (1280, 720)
+WORLDTEST: [ goblin ]  steer_left   PASS   dyaw=0.84 rad
+WORLDTEST: [ goblin ]  steer_visual   PASS   steer_angle=0.26
+WORLDTEST: [ goblin ]  steer_right   PASS   dyaw=-0.97 rad
+WORLDTEST: [ goblin ]  brake_to_zero   PASS   speed=0.28 m/s
+WORLDTEST: [ goblin ]  reverse   PASS   speed=-8.04 m/s gear=R
+WORLDTEST: [ goblin ]  handbrake   PASS   before=13.7 after=0.3
+WORLDTEST: [ goblin ]  door_open   PASS   angle=1.15
+WORLDTEST: shot  res://screenshots/u4_goblin_door_open.png  err= 0  size= (1280, 720)
+WORLDTEST: [ goblin ]  door_close   PASS   angle=0.00
+WORLDTEST: [ goblin ]  camera_chase   PASS   mode=chase
+WORLDTEST: [ goblin ]  camera_hood   PASS   mode=hood
+WORLDTEST: [ goblin ]  camera_interior   PASS   mode=interior
+WORLDTEST: [ goblin ]  camera_orbit   PASS   mode=orbit
+WORLDTEST: [ goblin ]  horn_on   PASS
+WORLDTEST: [ goblin ]  horn_off   PASS
+WORLDTEST: [ goblin ]  exit   PASS   driving=false
+WORLDTEST: [ goblin ]  touch_ui_restored   PASS   baseline=true
+WORLDTEST: ===  roma  ===
+WORLDTEST: shot  res://screenshots/u4_roma_parked.png  err= 0  size= (1280, 720)
+WORLDTEST: [ roma ]  enter   PASS   active=true
+WORLDTEST: [ roma ]  engine_started   PASS   pitch=0.91
+WORLDTEST: [ roma ]  touch_ui_hidden   PASS   walk buttons hidden while driving
+WORLDTEST: [ roma ]  drive_forward   PASS   speed=42.6 m/s (153 km/h) dist=102.6 m
+WORLDTEST: [ roma ]  top_speed_near   PASS   speed=42.6 top=55.0
+WORLDTEST: [ roma ]  wheel_spin   PASS   spin_delta=291.2 rad dist=102.6
+WORLDTEST: [ roma ]  engine_pitch_rises   PASS   idle=0.91 now=1.75
+WORLDTEST: [ roma ]  road_no_sink   PASS   dy range -0.01..-0.01 (car y minus terrain)
+WORLDTEST: shot  res://screenshots/u4_roma_driving.png  err= 0  size= (1280, 720)
+WORLDTEST: shot  res://screenshots/u4_roma_interior.png  err= 0  size= (1280, 720)
+WORLDTEST: [ roma ]  steer_left   PASS   dyaw=0.92 rad
+WORLDTEST: [ roma ]  steer_visual   PASS   steer_angle=0.27
+WORLDTEST: [ roma ]  steer_right   PASS   dyaw=-0.93 rad
+WORLDTEST: [ roma ]  brake_to_zero   PASS   speed=-0.41 m/s
+WORLDTEST: [ roma ]  reverse   PASS   speed=-7.99 m/s gear=R
+WORLDTEST: [ roma ]  handbrake   PASS   before=11.3 after=0.3
+WORLDTEST: [ roma ]  door_open   PASS   angle=1.15
+WORLDTEST: [ roma ]  door_close   PASS   angle=0.00
+WORLDTEST: [ roma ]  camera_chase   PASS   mode=chase
+WORLDTEST: [ roma ]  camera_hood   PASS   mode=hood
+WORLDTEST: [ roma ]  camera_interior   PASS   mode=interior
+WORLDTEST: [ roma ]  camera_orbit   PASS   mode=orbit
+WORLDTEST: [ roma ]  horn_on   PASS
+WORLDTEST: [ roma ]  horn_off   PASS
+WORLDTEST: [ roma ]  exit   PASS   driving=false
+WORLDTEST: [ roma ]  touch_ui_restored   PASS   baseline=true
+WORLDTEST: ===  porsche  ===
+WORLDTEST: shot  res://screenshots/u4_porsche_parked.png  err= 0  size= (1280, 720)
+WORLDTEST: [ porsche ]  enter   PASS   active=true
+WORLDTEST: [ porsche ]  engine_started   PASS   pitch=0.87
+WORLDTEST: [ porsche ]  touch_ui_hidden   PASS   walk buttons hidden while driving
+WORLDTEST: [ porsche ]  drive_forward   PASS   speed=40.0 m/s (144 km/h) dist=96.6 m
+WORLDTEST: [ porsche ]  top_speed_near   PASS   speed=40.0 top=52.0
+WORLDTEST: [ porsche ]  wheel_spin   PASS   spin_delta=217.9 rad dist=96.6
+WORLDTEST: [ porsche ]  engine_pitch_rises   PASS   idle=0.87 now=1.74
+WORLDTEST: [ porsche ]  road_no_sink   PASS   dy range -0.01..-0.01 (car y minus terrain)
+WORLDTEST: shot  res://screenshots/u4_porsche_driving.png  err= 0  size= (1280, 720)
+WORLDTEST: shot  res://screenshots/u4_porsche_interior.png  err= 0  size= (1280, 720)
+WORLDTEST: [ porsche ]  steer_left   PASS   dyaw=0.99 rad
+WORLDTEST: [ porsche ]  steer_visual   PASS   steer_angle=0.28
+WORLDTEST: [ porsche ]  steer_right   PASS   dyaw=-1.00 rad
+WORLDTEST: [ porsche ]  brake_to_zero   PASS   speed=-0.47 m/s
+WORLDTEST: [ porsche ]  reverse   PASS   speed=-8.10 m/s gear=R
+WORLDTEST: [ porsche ]  handbrake   PASS   before=10.2 after=0.2
+WORLDTEST: [ porsche ]  door_open   PASS   angle=1.15
+WORLDTEST: [ porsche ]  door_close   PASS   angle=0.00
+WORLDTEST: [ porsche ]  camera_chase   PASS   mode=chase
+WORLDTEST: [ porsche ]  camera_hood   PASS   mode=hood
+WORLDTEST: [ porsche ]  camera_interior   PASS   mode=interior
+WORLDTEST: [ porsche ]  camera_orbit   PASS   mode=orbit
+WORLDTEST: [ porsche ]  horn_on   PASS
+WORLDTEST: [ porsche ]  horn_off   PASS
+WORLDTEST: [ porsche ]  exit   PASS   driving=false
+WORLDTEST: [ porsche ]  touch_ui_restored   PASS   baseline=true
+WORLDTEST: ===  jeep  ===
+WORLDTEST: shot  res://screenshots/u4_jeep_parked.png  err= 0  size= (1280, 720)
+WORLDTEST: [ jeep ]  enter   PASS   active=true
+WORLDTEST: [ jeep ]  engine_started   PASS   pitch=0.78
+WORLDTEST: [ jeep ]  touch_ui_hidden   PASS   walk buttons hidden while driving
+WORLDTEST: [ jeep ]  drive_forward   PASS   speed=28.9 m/s (104 km/h) dist=67.2 m
+WORLDTEST: [ jeep ]  top_speed_near   PASS   speed=28.9 top=36.0
+WORLDTEST: [ jeep ]  wheel_spin   PASS   spin_delta=-133.1 rad dist=67.2
+WORLDTEST: [ jeep ]  engine_pitch_rises   PASS   idle=0.78 now=1.78
+WORLDTEST: [ jeep ]  road_no_sink   PASS   dy range -0.04..-0.01 (car y minus terrain)
+WORLDTEST: shot  res://screenshots/u4_jeep_driving.png  err= 0  size= (1280, 720)
+WORLDTEST: shot  res://screenshots/u4_jeep_interior.png  err= 0  size= (1280, 720)
+WORLDTEST: [ jeep ]  steer_left   PASS   dyaw=0.97 rad
+WORLDTEST: [ jeep ]  steer_visual   PASS   steer_angle=0.36
+WORLDTEST: [ jeep ]  steer_right   PASS   dyaw=-0.83 rad
+WORLDTEST: [ jeep ]  brake_to_zero   PASS   speed=-0.00 m/s
+WORLDTEST: [ jeep ]  reverse   PASS   speed=-8.07 m/s gear=R
+WORLDTEST: [ jeep ]  handbrake   PASS   before=6.8 after=0.0
+WORLDTEST: [ jeep ]  door_open   PASS   angle=1.15
+WORLDTEST: [ jeep ]  door_close   PASS   angle=0.00
+WORLDTEST: [ jeep ]  camera_chase   PASS   mode=chase
+WORLDTEST: [ jeep ]  camera_hood   PASS   mode=hood
+WORLDTEST: [ jeep ]  camera_interior   PASS   mode=interior
+WORLDTEST: [ jeep ]  camera_orbit   PASS   mode=orbit
+WORLDTEST: [ jeep ]  horn_on   PASS
+WORLDTEST: [ jeep ]  horn_off   PASS
+WORLDTEST: [ jeep ]  exit   PASS   driving=false
+WORLDTEST: [ jeep ]  touch_ui_restored   PASS   baseline=true
+WORLDTEST: === bridge (jeep) ===
+WORLDTEST: [ jeep ]  bridge_enter   PASS
+WORLDTEST: bridge start pos=(-1582.485, 11.31283, 1199.998) yaw=-1.57 vel=(-0.079098, -0.201608, -0.000835) angvel=(0.084217, -0.000629, 0.195869) gear=D steer=0.00 driving=true
+WORLDTEST: bridge t=0.00s x=-1582.6 y=11.31 z=1200.00 yaw=-1.57 speed=1.7 dy=0.00 steer=0.00 gear=D
+WORLDTEST: bridge t=0.25s x=-1583.4 y=11.30 z=1200.00 yaw=-1.57 speed=4.7 dy=0.00 steer=0.00 gear=D
+WORLDTEST: bridge t=0.50s x=-1585.0 y=11.28 z=1200.00 yaw=-1.57 speed=7.5 dy=0.00 steer=0.00 gear=D
+WORLDTEST: bridge t=0.75s x=-1587.2 y=11.25 z=1200.01 yaw=-1.57 speed=10.0 dy=0.00 steer=0.00 gear=D
+WORLDTEST: bridge t=1.00s x=-1590.0 y=11.22 z=1200.02 yaw=-1.56 speed=12.3 dy=0.00 steer=0.00 gear=D
+WORLDTEST: bridge t=1.25s x=-1593.4 y=11.18 z=1200.05 yaw=-1.56 speed=14.4 dy=0.00 steer=0.00 gear=D
+WORLDTEST: bridge t=1.50s x=-1597.3 y=11.16 z=1200.09 yaw=-1.56 speed=16.4 dy=0.00 steer=0.00 gear=D
+WORLDTEST: bridge t=1.75s x=-1601.6 y=11.25 z=1200.15 yaw=-1.56 speed=18.1 dy=0.00 steer=0.00 gear=D
+WORLDTEST: bridge t=2.00s x=-1606.4 y=11.50 z=1200.22 yaw=-1.56 speed=20.1 dy=0.00 steer=0.00 gear=D
+WORLDTEST: bridge t=2.25s x=-1611.6 y=11.99 z=1200.27 yaw=-1.56 speed=21.3 dy=0.00 steer=0.00 gear=D
+WORLDTEST: bridge t=2.50s x=-1617.0 y=12.68 z=1200.30 yaw=-1.56 speed=22.9 dy=0.00 steer=0.00 gear=D
+WORLDTEST: bridge t=2.75s x=-1622.9 y=13.55 z=1200.34 yaw=-1.56 speed=24.0 dy=0.00 steer=0.00 gear=D
+WORLDTEST: bridge t=3.00s x=-1628.9 y=14.50 z=1200.38 yaw=-1.56 speed=24.8 dy=0.00 steer=0.00 gear=D
+WORLDTEST: bridge t=3.25s x=-1635.2 y=15.44 z=1200.50 yaw=-1.54 speed=25.7 dy=0.00 steer=0.00 gear=D
+WORLDTEST: bridge t=3.50s x=-1641.7 y=16.22 z=1200.69 yaw=-1.54 speed=26.4 dy=0.00 steer=0.00 gear=D
+WORLDTEST: bridge t=3.75s x=-1648.3 y=16.74 z=1200.90 yaw=-1.54 speed=26.6 dy=0.44 steer=0.00 gear=D
+WORLDTEST: bridge t=4.00s x=-1654.6 y=17.01 z=1201.09 yaw=-1.56 speed=24.7 dy=0.27 steer=0.00 gear=D
+WORLDTEST: bridge t=4.25s x=-1660.6 y=16.74 z=1201.28 yaw=-1.60 speed=23.9 dy=1.63 steer=0.00 gear=D
+WORLDTEST: bridge t=4.50s x=-1666.4 y=15.89 z=1201.45 yaw=-1.65 speed=23.4 dy=2.35 steer=0.00 gear=D
+WORLDTEST: bridge t=4.75s x=-1672.0 y=14.47 z=1201.63 yaw=-1.71 speed=23.1 dy=2.02 steer=0.00 gear=D
+WORLDTEST: bridge t=5.00s x=-1677.4 y=12.53 z=1201.78 yaw=-1.83 speed=23.2 dy=1.08 steer=0.00 gear=D
+WORLDTEST: bridge t=5.25s x=-1682.3 y=11.20 z=1201.46 yaw=-1.97 speed=20.2 dy=0.79 steer=0.00 gear=D
+WORLDTEST: bridge t=5.50s x=-1687.1 y=9.49 z=1201.04 yaw=-2.20 speed=18.3 dy=0.22 steer=0.00 gear=D
+WORLDTEST: bridge t=5.75s x=-1690.5 y=8.47 z=1199.55 yaw=-2.39 speed=14.6 dy=0.03 steer=0.00 gear=D
+WORLDTEST: bridge t=6.00s x=-1693.2 y=8.01 z=1197.03 yaw=-2.59 speed=14.2 dy=0.15 steer=0.00 gear=D
+WORLDTEST: bridge t=6.25s x=-1695.0 y=7.50 z=1194.29 yaw=-2.68 speed=13.4 dy=-0.20 steer=0.00 gear=D
+WORLDTEST: bridge t=6.50s x=-1696.8 y=6.53 z=1191.61 yaw=-2.72 speed=13.6 dy=-1.03 steer=0.00 gear=D
+WORLDTEST: bridge t=6.75s x=-1698.4 y=5.01 z=1189.03 yaw=-2.72 speed=14.1 dy=-2.42 steer=0.00 gear=D
+WORLDTEST: bridge t=7.00s x=-1700.0 y=2.95 z=1186.53 yaw=-2.70 speed=15.0 dy=-4.35 steer=0.00 gear=D
+WORLDTEST: bridge t=7.25s x=-1701.6 y=0.37 z=1184.11 yaw=-2.66 speed=16.1 dy=-6.80 steer=0.00 gear=D
+WORLDTEST: bridge t=7.50s x=-1703.0 y=-2.07 z=1182.20 yaw=-2.74 speed=5.0 dy=-9.12 steer=0.00 gear=D
+WORLDTEST: bridge t=7.75s x=-1704.1 y=-2.28 z=1181.84 yaw=2.94 speed=5.0 dy=-9.25 steer=0.00 gear=D
+WORLDTEST: bridge t=8.00s x=-1705.1 y=-2.98 z=1181.50 yaw=2.70 speed=6.0 dy=-9.87 steer=0.00 gear=D
+WORLDTEST: bridge t=8.25s x=-1705.2 y=-3.25 z=1181.09 yaw=2.79 speed=2.4 dy=-10.13 steer=0.00 gear=D
+WORLDTEST: bridge t=8.50s x=-1704.9 y=-3.50 z=1180.34 yaw=2.64 speed=4.3 dy=-10.41 steer=0.00 gear=D
+WORLDTEST: bridge t=8.75s x=-1704.2 y=-3.59 z=1179.22 yaw=2.56 speed=6.7 dy=-10.56 steer=0.00 gear=D
+WORLDTEST: bridge t=9.00s x=-1703.1 y=-3.57 z=1177.73 yaw=2.46 speed=7.7 dy=-10.62 steer=0.00 gear=D
+WORLDTEST: bridge t=9.25s x=-1701.6 y=-3.57 z=1176.07 yaw=2.35 speed=10.2 dy=-10.74 steer=0.00 gear=D
+WORLDTEST: bridge t=9.50s x=-1699.5 y=-3.56 z=1174.13 yaw=2.29 speed=12.4 dy=-10.90 steer=0.00 gear=D
+WORLDTEST: bridge t=9.75s x=-1696.9 y=-3.55 z=1171.95 yaw=2.26 speed=14.5 dy=-11.10 steer=0.00 gear=D
+WORLDTEST: bridge t=10.00s x=-1693.9 y=-3.53 z=1169.51 yaw=2.24 speed=16.4 dy=-11.32 steer=0.00 gear=D
+WORLDTEST: bridge t=10.25s x=-1690.4 y=-3.45 z=1166.74 yaw=2.27 speed=18.8 dy=-11.92 steer=0.00 gear=D
+WORLDTEST: bridge t=10.50s x=-1686.7 y=-3.00 z=1163.56 yaw=2.31 speed=20.4 dy=-12.37 steer=0.00 gear=D
+WORLDTEST: bridge t=10.75s x=-1682.8 y=-2.07 z=1160.04 yaw=2.35 speed=22.0 dy=-12.36 steer=0.00 gear=D
+WORLDTEST: bridge t=11.00s x=-1678.9 y=-0.76 z=1156.19 yaw=2.38 speed=22.9 dy=-11.92 steer=0.00 gear=D
+WORLDTEST: bridge t=11.25s x=-1675.1 y=0.81 z=1152.09 yaw=2.41 speed=23.9 dy=-11.06 steer=0.00 gear=D
+WORLDTEST: bridge t=11.50s x=-1671.2 y=2.52 z=1147.75 yaw=2.44 speed=24.4 dy=-10.07 steer=0.00 gear=D
+WORLDTEST: bridge t=11.75s x=-1667.4 y=4.25 z=1143.21 yaw=2.44 speed=25.0 dy=-9.05 steer=0.00 gear=D
+WORLDTEST: [ jeep ]  bridge_crossed   FAIL   min_x=-1705.2 (west deck end -1770.9)
+WORLDTEST: [ jeep ]  bridge_on_deck   FAIL   dy vs deck profile -12.37..2.35 (cosine surface; brief crest air <= ~3.7)
+WORLDTEST: [ jeep ]  bridge_never_in_river   FAIL   lowest y above riverbed 0.02 m
+WORLDTEST: SUMMARY pass= 106  fail= 3  wall= 683  s
+WORLDTEST: DONE

@@ -1,0 +1,8 @@
+FRESHCHECK: started, project: /home/hatch/workspace/aaa-open-world-freshcheck/aaa-open-world/
+FRESHCHECK: main.tscn loads OK
+FRESHCHECK: boot world children=0 built=false menu_visible=true
+FRESHCHECK: world built in 220 s
+FRESHCHECK: player at (0.0, -3075.184, 0.0) camera current=true
+FRESHCHECK: shot freshcheck_world err=0 size=(1920, 1080)
+FRESHCHECK: world centre mean RGB sum=0.61
+FRESHCHECK: PASS distribution complete — boot light, staged load worked, world built and renders

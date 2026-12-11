@@ -1,0 +1,10 @@
+town: baseline (1920, 1080) new (1920, 1080)
+town: mean_abs_diff=4.23 (0-255) changed_frac=0.029 magenta_px=0/518400 (0.000%) black_frac=0.0001
+meadow: baseline (1920, 1080) new (1920, 1080)
+meadow: mean_abs_diff=28.10 (0-255) changed_frac=0.278 magenta_px=1/518400 (0.000%) black_frac=0.0022
+peak: baseline (1920, 1080) new (1920, 1080)
+peak: mean_abs_diff=3.12 (0-255) changed_frac=0.003 magenta_px=0/518400 (0.000%) black_frac=0.0004
+jungle: baseline (1920, 1080) new (1920, 1080)
+jungle: mean_abs_diff=1.74 (0-255) changed_frac=0.014 magenta_px=0/518400 (0.000%) black_frac=0.0011
+home: baseline (1920, 1080) new (1920, 1080)
+home: mean_abs_diff=58.37 (0-255) changed_frac=0.712 magenta_px=0/518400 (0.000%) black_frac=0.0190

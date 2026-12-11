@@ -1,0 +1,9 @@
+PHONE-C2: probe started
+PHONE-C2: visible_rect=(1605.0, 720.0) vp.size=(2408, 1080) window=(2408, 1080)
+PHONE-C2: Resume rect=[P: (620.0, 107.0), S: (356.0, 42.0)]
+PHONE-C2: canvas centre=(798.0, 128.0)
+PHONE-C2: hover at canvas centre (798.0, 128.0) -> CenterContainer '<null>' rect=[P: (0.0, 0.0), S: (1605.0, 720.0)]
+PHONE-C2: hover at canvas x1.5 (1197.0, 192.0) -> Button 'Resume' rect=[P: (620.0, 107.0), S: (356.0, 42.0)]
+PHONE-C2: hover at origin x1.5 + half-size x1.5 (1197.0, 192.0) -> Button 'Resume' rect=[P: (620.0, 107.0), S: (356.0, 42.0)]
+PHONE-C2: hover at top-left corner (50.0, 50.0) -> CenterContainer '<null>' rect=[P: (0.0, 0.0), S: (1605.0, 720.0)]
+PHONE-C2: DONE

@@ -1,0 +1,22 @@
+TRAIL: probe started (from= 0  to= 99999 )
+TRAIL: loaded  693  centreline samples
+TRAIL: terrain regions= 16  range= (-8.1875, 620.0)
+TRAIL: worst 10 m grade =  16.3 % at sample  399   (-897.0, 0.0, -2548.0)
+TRAIL: PASS  max centreline grade <= 20% worst=16.3%
+TRAIL: walk [ bottom ] start_sample= 10  covered= 45.0  m in  31  s wall, end_y= 21.1  ground= 21.1
+TRAIL: PASS  walk segment [bottom] >= 45 m without stalling covered=45.0 m
+TRAIL: walk [ middle ] start_sample= 346  covered= 45.0  m in  33  s wall, end_y= 244.7  ground= 244.7
+TRAIL: PASS  walk segment [middle] >= 45 m without stalling covered=45.0 m
+TRAIL: walk [ summit approach ] start_sample= 678  covered= 45.0  m in  36  s wall, end_y= 562.5  ground= 562.5
+TRAIL: PASS  walk segment [summit approach] >= 45 m without stalling covered=45.0 m
+TRAIL: teleport progress sample  0 / 692  pass= 1  fail= 0  fps~ 13.0
+TRAIL: teleport progress sample  100 / 692  pass= 51  fail= 0  fps~ 13.0
+TRAIL: teleport progress sample  200 / 692  pass= 101  fail= 0  fps~ 13.0
+TRAIL: teleport progress sample  300 / 692  pass= 151  fail= 0  fps~ 12.9
+TRAIL: teleport progress sample  400 / 692  pass= 201  fail= 0  fps~ 12.9
+TRAIL: teleport progress sample  500 / 692  pass= 251  fail= 0  fps~ 12.9
+TRAIL: teleport progress sample  600 / 692  pass= 301  fail= 0  fps~ 12.9
+TRAIL: teleport sweep pass= 347  fail= 0  worst_dy= 0.0  m
+TRAIL: PASS  teleport sweep: all sampled points grounded pass=347 fail=0
+TRAIL: SUMMARY pass= 5  fail= 0   PASS  wall_s= 135  frames= 1739
+TRAIL: DONE

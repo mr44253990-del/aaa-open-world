@@ -1,0 +1,58 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.5 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 20.1.2, 256 bits)
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+ERROR: Condition "status < 0" is true. Returning: ERR_CANT_OPEN
+   at: init_output_device (drivers/alsa/audio_driver_alsa.cpp:97)
+WARNING: All audio drivers failed, falling back to the dummy driver.
+     at: initialize (servers/audio/audio_server.cpp:258)
+
+ERROR: Resource file not found: res:// (expected type: unknown)
+   at: _load (core/io/resource_loader.cpp:325)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://tests/probe_u2_heights.gd:18)
+ERROR: Error loading resource: ''.
+   at: load (core/core_bind.cpp:82)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://tests/probe_u2_heights.gd:18)
+WARNING: instance_reset_physics_interpolation() is deprecated.
+     at: _instance_reset_physics_interpolation_bind_compat_104269 (servers/rendering/rendering_server.compat.inc:62)
+     GDScript backtrace (most recent call first):
+         [0] _ready (res://tests/probe_u2_heights.gd:18)
+ERROR: Terrain3D#6256:_grab_camera:155: Cannot find the active camera. Set it manually with Terrain3D.set_camera(). Stopping _physics_process()
+   at: push_error (core/variant/variant_utility.cpp:1023)
+U2H: terrain regions=16 range=(-8.1875, 620.0)
+U2H: --- pier line x=-1760 (sea level 0) ---
+U2H: pier (-1760,2800) h=2.46 DRY
+U2H: pier (-1760,2850) h=1.98 DRY
+U2H: pier (-1760,2900) h=1.73 DRY
+U2H: pier (-1760,2950) h=0.51 DRY
+U2H: pier (-1760,3000) h=-0.08 SEA
+U2H: pier (-1760,3050) h=1.10 DRY
+U2H: pier (-1760,3100) h=-1.51 SEA
+U2H: pier (-1760,3150) h=-3.92 SEA
+U2H: pier (-1760,3200) h=-5.01 SEA
+U2H: pier (-1760,3250) h=-4.86 SEA
+U2H: pier (-1760,3300) h=-5.86 SEA
+U2H: --- peak ridge x=500 ---
+U2H: ridge (500,-3400) h=569.5 IN-CLOUDS
+U2H: ridge (500,-3300) h=327.2 BELOW-CLOUDS
+U2H: ridge (500,-3200) h=158.9 BELOW-CLOUDS
+U2H: ridge (500,-3100) h=166.6 BELOW-CLOUDS
+U2H: ridge (500,-3000) h=176.4 BELOW-CLOUDS
+U2H: ridge (500,-2900) h=179.0 BELOW-CLOUDS
+U2H: ridge (500,-2800) h=190.4 BELOW-CLOUDS
+U2H: ridge (500,-2700) h=175.4 BELOW-CLOUDS
+U2H: ridge (500,-2600) h=156.1 BELOW-CLOUDS
+U2H: --- peak ridge x=300 and x=700 at z=-3100 ---
+U2H: ridge (300,-3100) h=370.0
+U2H: ridge (700,-3100) h=507.8
+U2H: DONE

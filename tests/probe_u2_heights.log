@@ -1,0 +1,59 @@
+U2H: terrain regions=16 range=(-8.1875, 620.0)
+U2H: --- pier line x=-1760 (sea level 0) ---
+U2H: pier (-1760,2800) h=2.46 DRY
+U2H: pier (-1760,2850) h=1.98 DRY
+U2H: pier (-1760,2900) h=1.73 DRY
+U2H: pier (-1760,2950) h=0.51 DRY
+U2H: pier (-1760,3000) h=-0.08 SEA
+U2H: pier (-1760,3050) h=1.10 DRY
+U2H: pier (-1760,3100) h=-1.51 SEA
+U2H: pier (-1760,3150) h=-3.92 SEA
+U2H: pier (-1760,3200) h=-5.01 SEA
+U2H: pier (-1760,3250) h=-4.86 SEA
+U2H: pier (-1760,3300) h=-5.86 SEA
+U2H: --- peak ridge x=500 ---
+U2H: ridge (500,-3400) h=569.5 IN-CLOUDS
+U2H: ridge (500,-3300) h=327.2 BELOW-CLOUDS
+U2H: ridge (500,-3200) h=158.9 BELOW-CLOUDS
+U2H: ridge (500,-3100) h=166.6 BELOW-CLOUDS
+U2H: ridge (500,-3000) h=176.4 BELOW-CLOUDS
+U2H: ridge (500,-2900) h=179.0 BELOW-CLOUDS
+U2H: ridge (500,-2800) h=190.4 BELOW-CLOUDS
+U2H: ridge (500,-2700) h=175.4 BELOW-CLOUDS
+U2H: ridge (500,-2600) h=156.1 BELOW-CLOUDS
+U2H: --- peak ridge x=300 and x=700 at z=-3100 ---
+U2H: ridge (300,-3100) h=370.0
+U2H: ridge (700,-3100) h=507.8
+U2H: --- summit fine grid x=500, z=-3420..-3260 ---
+U2H: summit (500,-3420) h=620.0
+U2H: summit (500,-3400) h=569.5
+U2H: summit (500,-3380) h=492.0
+U2H: summit (500,-3360) h=441.2
+U2H: summit (500,-3340) h=420.5
+U2H: summit (500,-3320) h=356.2
+U2H: summit (500,-3300) h=327.2
+U2H: summit (500,-3280) h=316.8
+U2H: summit (500,-3260) h=272.0
+U2H: --- summit cross-section z=-3360/-3380, x=460..540 ---
+U2H: summit (460,-3360) h=410.2
+U2H: summit (480,-3360) h=435.5
+U2H: summit (500,-3360) h=441.2
+U2H: summit (520,-3360) h=435.0
+U2H: summit (540,-3360) h=435.2
+U2H: summit (460,-3380) h=472.8
+U2H: summit (480,-3380) h=495.2
+U2H: summit (500,-3380) h=492.0
+U2H: summit (520,-3380) h=496.5
+U2H: summit (540,-3380) h=507.8
+U2H: --- north edge x=500, z=-3420..-3600 ---
+U2H: north (500,-3420) h=620.0
+U2H: north (500,-3440) h=607.5
+U2H: north (500,-3460) h=547.5
+U2H: north (500,-3480) h=486.0
+U2H: north (500,-3500) h=456.75
+U2H: north (500,-3520) h=427.5
+U2H: north (500,-3540) h=380.5
+U2H: north (500,-3560) h=355.5
+U2H: north (500,-3580) h=365.25
+U2H: north (500,-3600) h=406.5
+U2H: DONE

@@ -1,0 +1,14 @@
+PROBE: started
+PROBE: world built in  61 s
+PROBE: chunks loaded= 9  props templates= 67
+PROBE: spawned  bridge
+PROBE: streaming updated  bridge
+PROBE: waited  bridge
+PROBE: shot saved  res://screenshots/v060_phase3b_bridge.png
+PROBE: bridge (-1650.0, 10.41445, 1240.0) 10.4140625
+PROBE: spawned  jungle
+PROBE: streaming updated  jungle
+PROBE: waited  jungle
+PROBE: shot saved  res://screenshots/v060_phase3b_jungle.png
+PROBE: jungle (-2420.0, 33.06625, -1340.0) 28.90625
+PROBE: DONE

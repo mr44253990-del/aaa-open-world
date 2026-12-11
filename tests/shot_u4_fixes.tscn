@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://u4fixes_shots"]
+
+[ext_resource type="Script" path="res://tests/shot_u4_fixes.gd" id="1"]
+
+[node name="ShotU4Fixes" type="Node"]
+script = ExtResource("1")

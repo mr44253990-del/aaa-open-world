@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://aaa_measure_glbs"]
+
+[ext_resource type="Script" path="res://tests/measure_glbs.gd" id="1"]
+
+[node name="MeasureGlbs" type="Node"]
+script = ExtResource("1")

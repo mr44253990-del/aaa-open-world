@@ -1,0 +1,73 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.5 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 20.1.2, 256 bits)
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+ERROR: Condition "status < 0" is true. Returning: ERR_CANT_OPEN
+   at: init_output_device (drivers/alsa/audio_driver_alsa.cpp:97)
+WARNING: All audio drivers failed, falling back to the dummy driver.
+     at: initialize (servers/audio/audio_server.cpp:258)
+
+U3HOME: probe started
+U3HOME: [ PASS ]  pic button play is TextureButton
+U3HOME: [ PASS ]  pic button play has artwork   tex=(res://assets/ui/btn_play_btn.png):<CompressedTexture2D#-9223372004776737260>
+U3HOME: [ PASS ]  pic button settings is TextureButton
+U3HOME: [ PASS ]  pic button settings has artwork   tex=(res://assets/ui/btn_settings_btn.png):<CompressedTexture2D#-9223372004357306849>
+U3HOME: [ PASS ]  pic button garage is TextureButton
+U3HOME: [ PASS ]  pic button garage has artwork   tex=(res://assets/ui/btn_garage_btn.png):<CompressedTexture2D#-9223372004072094176>
+U3HOME: [ PASS ]  pic button missions is TextureButton
+U3HOME: [ PASS ]  pic button missions has artwork   tex=(res://assets/ui/btn_missions_btn.png):<CompressedTexture2D#-9223372003786881501>
+U3HOME: sizes play= (560.0, 280.0)  row= (176.0, 88.0)
+U3HOME: [ PASS ]  PLAY art is 2:1   (1120.0, 560.0)
+HOME: panel=menu
+U3HOME: [ PASS ]  menu visible, continue hidden
+U3HOME: [ PASS ]  PLAY emits play_requested(false)   [false]
+HOME: panel=menu
+U3HOME: [ PASS ]  continue visible with save
+U3HOME: [ PASS ]  CONTINUE emits play_requested(true)   [false, true]
+HOME: panel=settings
+U3HOME: [ PASS ]  SETTINGS opens settings panel
+U3HOME: [ PASS ]  settings has quality option
+U3HOME: [ PASS ]  quality pick stored   quality=0
+U3HOME: [ PASS ]  settings Back button found
+HOME: panel=menu
+U3HOME: [ PASS ]  Back returns to menu
+HOME: panel=garage
+U3HOME: [ PASS ]  GARAGE opens garage panel
+U3HOME: [ PASS ]  garage lists 4 cars   4
+U3HOME: [ PASS ]  garage pick persists across runs   V12 Goblin Supercar / ✓ Selected
+U3HOME: [ PASS ]  first garage button is Select   Select
+U3HOME: [ PASS ]  Select picks V12 Goblin Supercar   V12 Goblin Supercar
+U3HOME: [ PASS ]  garage label updates   Selected: V12 Goblin Supercar
+U3HOME: [ PASS ]  garage.cfg written
+HOME: panel=menu
+U3HOME: [ PASS ]  garage Back returns to menu
+HOME: panel=missions
+U3HOME: [ PASS ]  MISSIONS opens missions panel
+U3HOME: [ PASS ]  missions panel lists 6 story missions   found=6
+HOME: panel=menu
+U3HOME: [ PASS ]  missions Back returns to menu
+U3HOME: [ PASS ]  loading bar 0.62   0.62
+U3HOME: [ PASS ]  loading percent 62%   62%
+U3HOME: [ PASS ]  loading status text   Growing vegetation...
+U3HOME: [ PASS ]  spinner animates   ◒ -> ◓
+U3HOME: shot  res://screenshots/v090_u3_loading.png  err= 0  size= (1920, 1080)
+U3HOME: [ PASS ]  screenshot v090_u3_loading   (1920, 1080)
+HOME: panel=menu
+U3HOME: [ PASS ]  cine backdrop is a real beauty shot   (1920.0, 1080.0)
+U3HOME: [ PASS ]  cine backdrop drifts (zoom grows)   (1.112812, 1.112812) -> (1.172521, 1.172521)
+HOME: cine backdrop -> res://screenshots/v090_jungle_beauty.png
+U3HOME: [ PASS ]  cine crossfade started   fade=0.11871083333333
+U3HOME: [ PASS ]  cine crossfade completes to next shot   front=1 shot=1
+U3HOME: shot  res://screenshots/v090_u3_home.png  err= 0  size= (1920, 1080)
+U3HOME: [ PASS ]  screenshot v090_u3_home   (1920, 1080)
+U3HOME: shot  res://screenshots/v090_u3_cinematic_home.png  err= 0  size= (1920, 1080)
+U3HOME: [ PASS ]  screenshot v090_u3_cinematic_home   (1920, 1080)
+U3HOME: SUMMARY pass= 40  fail= 0

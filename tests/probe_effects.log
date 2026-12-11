@@ -1,0 +1,26 @@
+FXPROBE: started
+FXPROBE: world built in  60 s
+FXPROBE: effects node=true quality=2 burst=true confetti=true ring=true sounds=["accept", "progress", "complete"]
+FXPROBE: welcome  PASS  active_idx= 1
+FXPROBE: shot saved  res://screenshots/v060_phase4_fx_accept.png
+FXPROBE: shot saved  res://screenshots/v060_phase4_fx_progress_parcel.png
+FXPROBE: parcel= true  progress= 1
+FXPROBE: shot saved  res://screenshots/v060_phase4_fx_complete_delivery.png
+FXPROBE: delivery  PASS  active_idx= 2
+FXPROBE: herbs_collected= 1 /5
+FXPROBE: shot saved  res://screenshots/v060_phase4_fx_herb_plus1.png
+FXPROBE: herbs  PASS  collected= 5  active_idx= 3
+FXPROBE: shot saved  res://screenshots/v060_phase4_fx_peak_complete.png
+FXPROBE: peak  PASS  active_idx= 4
+FXPROBE: shot saved  res://screenshots/v060_phase4_fx_lighthouse_complete.png
+FXPROBE: lighthouse  PASS  active_idx= 5
+FXPROBE: stall_done= true
+FXPROBE: shot saved  res://screenshots/v060_phase4_fx_market_stall.png
+FXPROBE: shot saved  res://screenshots/v060_phase4_fx_market_complete.png
+FXPROBE: market  PASS  active_idx= 6  all_done= true
+FXPROBE: Low quality effects.quality= 0  scale= 0.35
+FXPROBE: Low burst amount= 21  (High was 60) confetti emitting= true
+FXPROBE: shot saved  res://screenshots/v060_phase4_fx_low_quality.png
+FXPROBE: restored High, effects.quality= 2
+FXPROBE: all missions done= true
+FXPROBE: DONE

@@ -1,0 +1,27 @@
+PHONE-A: probe started (window=(1605.0, 720.0))
+PHONE-A: LOADTIME load material.tres ms=1 (60 bytes)
+PHONE-A: LOADTIME load terrain3d_00_00.res ms=71 (1.8 MB binary)
+PHONE-A: LOADTIME load assets.tres ms=305 (106664457 bytes ASCII)
+PHONE-A: [PASS] assets.tres loads ms=305
+PHONE-A: [PASS] material.tres loads ms=1
+PHONE-A: [PASS] region .res loads ms=71
+PHONE-A: RATIO assets/material=305.0
+PHONE-A: LOADTIME load main.tscn ms=174 instantiate+2frames ms=1489
+PHONE-A: [PASS] home visible 
+PHONE-A: [PASS] world not built yet 
+PHONE-A: [PASS] HUD process_mode ALWAYS mode=3 (3=ALWAYS, 0=INHERIT)
+PHONE-A: [PASS] Main process_mode INHERIT (world stays pausable) mode=0
+PHONE-A: [PASS] World process_mode INHERIT mode=0
+PHONE-A: [PASS] settings card has X button 
+PHONE-A: [PASS] settings card visible 
+PHONE-A: [PASS] settings X closes to menu 
+PHONE-A: [PASS] pause panel has X button 
+PHONE-A: [PASS] home slider min 0.7 min=0.7
+PHONE-A: [PASS] pause slider min 0.7 min=0.7
+PHONE-A: [PASS] save clamp floor 0.7 RES_FLOOR=0.7
+PHONE-A: [PASS] booster floor 0.75 BOOSTER_MIN_SCALE=0.75
+PHONE-A: [PASS] Low preset scale 0.75 LOW_PRESET_SCALE=0.75
+PHONE-A: [PASS] home res_scale default clamp res_scale=0.7
+PHONE-A: shot res://screenshots/phone_a_home.png err=0 size=(2408, 1080)
+PHONE-A: shot res://screenshots/phone_a_settings.png err=0 size=(2408, 1080)
+PHONE-A: DONE passes=18 fails=0

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://aaa_probe_gmesh"]
+
+[ext_resource type="Script" path="res://tests/probe_guard_meshes.gd" id="1"]
+
+[node name="ProbeGuardMeshes" type="Node"]
+script = ExtResource("1")

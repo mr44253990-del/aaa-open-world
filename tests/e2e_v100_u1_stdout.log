@@ -1,0 +1,992 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.5 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 20.1.2, 256 bits)
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+ERROR: Condition "status < 0" is true. Returning: ERR_CANT_OPEN
+   at: init_output_device (drivers/alsa/audio_driver_alsa.cpp:97)
+WARNING: All audio drivers failed, falling back to the dummy driver.
+     at: initialize (servers/audio/audio_server.cpp:258)
+
+U1V: VERIFY started (v1.0.0 Update 1, Medium, one uninterrupted run)
+U1V: compression done-file present:
+U1V:   W2>  DONE 103.7 MB saved on disk
+U1V:   W2>
+SOUND: ready tracks=["click", "footsteps_grass", "footsteps_road", "music", "mission_complete"] missing=["birds", "wind", "river", "city", "crickets", "forest", "waves_calm", "waves_rough", "drone"] music_muted=false
+ERROR: Another resource is loaded from path 'res://terrain/map_topdown.png' (possible cyclic resource inclusion).
+   at: set_path (core/io/resource.cpp:104)
+   GDScript backtrace (most recent call first):
+       [0] _build (res://scripts/hud.gd:354)
+       [1] bind (res://scripts/hud.gd:132)
+       [2] _ready (res://scripts/main.gd:46)
+       [3] _ready (res://tests/e2e_v100_u1.gd:173)
+HOME: panel=menu
+FULLSCREEN_MAP: minimap hooked (/root/E2EU1/Main/HUD/@VBoxContainer@169/@Control@171/MinimapRect)
+U1V: shot  v100_u1_home  err= 0  size= (1920, 1080)
+U1V: PASS  screenshot saved v100_u1_home err=0 size=(1920, 1080)
+HOME: cinematic_3d=false
+WARNING: Terrain3DTextureAsset#6336:set_albedo_texture:79: Texture 'grass' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:114)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#6336:set_normal_texture:100: Texture 'grass_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:114)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#6847:set_albedo_texture:79: Texture 'dirt' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:114)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#6847:set_normal_texture:100: Texture 'dirt_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:114)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#7328:set_albedo_texture:79: Texture 'sand' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:114)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#7328:set_normal_texture:100: Texture 'sand_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:114)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#7873:set_albedo_texture:79: Texture 'rock' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:114)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#7873:set_normal_texture:100: Texture 'rock_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:114)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#8386:set_albedo_texture:79: Texture 'snow' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:114)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#8386:set_normal_texture:100: Texture 'snow_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:114)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#8899:set_albedo_texture:79: Texture 'asphalt' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:114)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#8899:set_normal_texture:100: Texture 'asphalt_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:114)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#9412:set_albedo_texture:79: Texture 'jungle' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:114)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#9412:set_normal_texture:100: Texture 'jungle_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:114)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#9925:set_albedo_texture:79: Texture 'drygrass' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:114)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#9925:set_normal_texture:100: Texture 'drygrass_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:114)
+         [1] build (res://scripts/world.gd:62)
+TEXQ: applied level=Med edge=256 slots=8 terrain_bytes=4194304 total_bytes=4980736
+WARNING: Terrain3DTextureAsset#7619:set_albedo_texture:79: Texture 'grass' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:127)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#7619:set_normal_texture:100: Texture 'grass_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:127)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#8130:set_albedo_texture:79: Texture 'dirt' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:127)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#8130:set_normal_texture:100: Texture 'dirt_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:127)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#8600:set_albedo_texture:79: Texture 'sand' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:127)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#8600:set_normal_texture:100: Texture 'sand_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:127)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#9156:set_albedo_texture:79: Texture 'rock' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:127)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#9156:set_normal_texture:100: Texture 'rock_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:127)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#9669:set_albedo_texture:79: Texture 'snow' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:127)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#9669:set_normal_texture:100: Texture 'snow_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:127)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#0182:set_albedo_texture:79: Texture 'asphalt' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:127)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#0182:set_normal_texture:100: Texture 'asphalt_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:127)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#0695:set_albedo_texture:79: Texture 'jungle' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:127)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#0695:set_normal_texture:100: Texture 'jungle_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:127)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#1208:set_albedo_texture:79: Texture 'drygrass' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:127)
+         [1] build (res://scripts/world.gd:62)
+WARNING: Terrain3DTextureAsset#1208:set_normal_texture:100: Texture 'drygrass_n' has no mipmaps. Change on the Import panel if desired.
+     at: push_warning (core/variant/variant_utility.cpp:1033)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:127)
+         [1] build (res://scripts/world.gd:62)
+WARNING: instance_reset_physics_interpolation() is deprecated.
+     at: _instance_reset_physics_interpolation_bind_compat_104269 (servers/rendering/rendering_server.compat.inc:62)
+     GDScript backtrace (most recent call first):
+         [0] _build_terrain (res://scripts/world.gd:127)
+         [1] build (res://scripts/world.gd:62)
+WORLD: terrain regions=16 range=(-8.1875, 620.0)
+WORLD: sky+water built (clouds=18, moon billboard, water shader with scrolling normals)
+PROPS: autumn_house.glb -> 1 template(s), tris=7761
+PROPS: simple_low_poly_village_buildings.glb -> 3 template(s), tris=36052
+PROPS: low_poly_-_soviet__apartment_building_8k.glb -> 1 template(s), tris=10392
+PROPS: low_poly_night_city_building_skyline.glb -> 1 template(s), tris=6076
+PROPS: asian_shop_pack_free_gameready.glb -> 1 template(s), tris=38870
+PROPS: low_poly__school_building.glb -> 1 template(s), tris=4284
+PROPS: mosque_low_poly.glb -> 1 template(s), tris=7610
+PROPS: bridge.glb -> 1 template(s), tris=9934
+PROPS: stylized_rowboat__wooden_dock.glb -> 1 template(s), tris=22170
+PROPS: boat.glb -> 1 template(s), tris=939
+PROPS: fountain.glb -> 1 template(s), tris=2984
+PROPS: low_poly_waterfall_diorama.glb -> 1 template(s), tris=8280
+PROPS: the_lighthouse.glb -> 1 template(s), tris=13300
+PROPS: mountain_low_poly_for_distant_mountains.glb -> 1 template(s), tris=5000
+PROPS: cliff.glb -> 1 template(s), tris=5746
+PROPS: low_poly_stone_cave.glb -> 1 template(s), tris=4994
+PROPS: handpainted_pine_tree.glb -> 1 template(s), tris=219
+PROPS: palm_trees.glb -> 4 template(s), tris=2857
+PROPS: free_pack_-_stylized_hay_bale.glb -> 1 template(s), tris=4362
+PROPS: banana_tree_low_poly.glb -> 1 template(s), tris=9300
+PROPS: bamboo_bush.glb -> 1 template(s), tris=1098
+PROPS: jungle_tree.glb -> 1 template(s), tris=13724
+PROPS: stylized_bush.glb -> 1 template(s), tris=988
+PROPS: fern_grass_02.glb -> 1 template(s), tris=2128
+PROPS: old_well_with_hanging_bucket.glb -> 1 template(s), tris=7286
+PROPS: low_poly_wooden_cart.glb -> 1 template(s), tris=16520
+PROPS: fence_pack_-_low_poly_game_ready.glb -> 72 template(s), tris=13384
+PROPS: low_poly_traditional_market_stall.glb -> 1 template(s), tris=8373
+PROPS: birch_tree.glb -> 1 template(s), tris=2352
+PROPS: cypress_tree.glb -> 1 template(s), tris=1765
+PROPS: oak_tree.glb -> 1 template(s), tris=936
+PROPS: sakura_tree.glb -> 1 template(s), tris=7007
+PROPS: maple_tree.glb -> 1 template(s), tris=12533
+PROPS: tree_unknown.glb -> 1 template(s), tris=3201
+PROPS: pine_small.glb -> 1 template(s), tris=708
+PROPS: pine_tree.glb -> 1 template(s), tris=334
+PROPS: grass_pack_9_vars.glb -> 1 template(s), tris=92
+PROPS: grass_pack_4pcs.glb -> 4 template(s), tris=130
+PROPS: grass_patches.glb -> 1 template(s), tris=1910
+PROPS: flowers_daisies.glb -> 1 template(s), tris=176
+PROPS: flowers_bunch.glb -> 1 template(s), tris=1681
+PROPS: flower_single.glb -> 1 template(s), tris=896
+PROPS: houses_free.glb -> 6 template(s), tris=11206
+PROPS: house_single.glb -> 1 template(s), tris=796
+PROPS: house_pack_8.glb -> 20 template(s), tris=68575
+PROPS: city_buildings.glb -> 1 template(s), tris=7150
+PROPS: bush_simple.glb -> 1 template(s), tris=176
+PROPS: bush_buxus.glb -> 1 template(s), tris=1080
+PROPS: rocks_lowpoly.glb -> 1 template(s), tris=650
+PROPS: street_lights.glb -> 8 template(s), tris=10931
+PROPS: tuft_of_grass.glb -> 1 template(s), tris=28688
+PROPS: stylized_grass_tuft.glb -> 1 template(s), tris=224
+PROPS: spring_lungwort.glb -> 1 template(s), tris=35096
+PROPS: stylized_flowers_dandelions.glb -> 1 template(s), tris=1816
+PROPS: coconut_tree.glb -> 1 template(s), tris=1412
+PROPS: mango_tree.glb -> 1 template(s), tris=1476
+PROPS: medieval_house.glb -> 1 template(s), tris=693
+PROPS: farmhouse.glb -> 1 template(s), tris=2479
+PROPS: log_cabin.glb -> 1 template(s), tris=8776
+PROPS: barn.glb -> 1 template(s), tris=253
+PROPS: windmill.glb -> 1 template(s), tris=704
+PROPS: stone_lantern.glb -> 1 template(s), tris=3140
+PROPS: park_bench.glb -> 1 template(s), tris=4796
+PROPS: grass_pack_15.glb -> 1 template(s), tris=513
+PROPS: big_old_tree.glb -> 1 template(s), tris=31532
+PROPS: aztec_temple.glb -> 1 template(s), tris=24416
+PROPS: stone_pack.glb -> 20 template(s), tris=46704
+PROPS: hero_house_1.glb -> 1 template(s), tris=4742
+PROPS: hero_house_2.glb -> 1 template(s), tris=1979
+PROPS: hero_house_3.glb -> 1 template(s), tris=4278
+PROPS: hero_house_4.glb -> 1 template(s), tris=4503
+PROPS: hero_house_5.glb -> 1 template(s), tris=4690
+PROPS: hero_house_sweet.glb -> 1 template(s), tris=3700
+PROPS: hero_house_small.glb -> 1 template(s), tris=2012
+PROPS: apple_tree.glb -> 1 template(s), tris=2532
+PROPS: orange_tree.glb -> 1 template(s), tris=508
+PROPS: lemon_tree.glb -> 1 template(s), tris=14275
+PROPS: papaya_tree.glb -> 1 template(s), tris=7975
+PROPS: hero_flowers_pack.glb -> 1 template(s), tris=7200
+PROPS: hero_flowers_pack2.glb -> 1 template(s), tris=216
+PROPS: hero_street_lamp.glb -> 1 template(s), tris=852
+PROPS: hero_traffic_light.glb -> 1 template(s), tris=4128
+PROPS: hero_fire_hydrant.glb -> 1 template(s), tris=13812
+PROPS: palm_tree_v090.glb -> 1 template(s), tris=571
+PROPS: tropical_palm_tree.glb -> 1 template(s), tris=3460
+PROPS: willow_tree.glb -> 1 template(s), tris=6258
+PROPS: banana_plant.glb -> 1 template(s), tris=4342
+PROPS: pine_tree_v090.glb -> 1 template(s), tris=2173
+PROPS: cherry_blossom_tree.glb -> 1 template(s), tris=7920
+PROPS: city street frontage + lamps placed
+PROPS: city blocks houses=2447 glb_houses=594 street_trees=862
+PROPS: pines=240 palms=72
+PROPS: stylized_bush.glb instances=90
+PROPS: jungle_tree.glb instances=30
+PROPS: banana_tree_low_poly.glb instances=42
+PROPS: bamboo_bush.glb instances=192
+PROPS: fern_grass_02.glb instances=240
+PROPS: oak_tree.glb instances=156
+PROPS: birch_tree.glb instances=36
+PROPS: maple_tree.glb instances=7
+PROPS: palm_trees.glb instances=1
+PROPS: cluster palm_trees.glb instances=7
+PROPS: bush_simple.glb instances=450
+PROPS: bush_buxus.glb instances=150
+PROPS: cluster jungle_tree.glb instances=10
+PROPS: cluster banana_tree_low_poly.glb instances=15
+PROPS: cluster bamboo_bush.glb instances=27
+PROPS: cluster oak_tree.glb instances=17
+PROPS: cluster fern_grass_02.glb instances=60
+PROPS: cluster mango_tree.glb instances=7
+PROPS: cluster coconut_tree.glb instances=5
+PROPS: cluster jungle_tree.glb instances=2
+PROPS: cluster banana_tree_low_poly.glb instances=4
+PROPS: cluster bamboo_bush.glb instances=33
+PROPS: cluster fern_grass_02.glb instances=33
+PROPS: cluster oak_tree.glb instances=33
+PROPS: cluster mango_tree.glb instances=6
+PROPS: cluster bush_simple.glb instances=66
+PROPS: cluster coconut_tree.glb instances=5
+PROPS: cluster bush_buxus.glb instances=24
+PROPS: cluster fern_grass_02.glb instances=18
+PROPS: cluster bush_simple.glb instances=30
+PROPS: cluster bamboo_bush.glb instances=9
+PROPS: jungle village houses=8 path segments=4
+PROPS: cluster oak_tree.glb instances=4
+PROPS: cluster maple_tree.glb instances=1
+PROPS: cluster birch_tree.glb instances=2
+PROPS: cluster sakura_tree.glb instances=2
+PROPS: pine_tree.glb instances=210
+PROPS: pine_small.glb instances=90
+PROPS: cypress_tree.glb instances=30
+PROPS: rocks_lowpoly.glb instances=5
+PROPS: cluster pine_tree.glb instances=48
+PROPS: cluster pine_small.glb instances=24
+PROPS: cluster cypress_tree.glb instances=12
+PROPS: cluster pine_tree.glb instances=36
+PROPS: cluster pine_small.glb instances=12
+PROPS: cluster cypress_tree.glb instances=6
+PROPS: cluster rocks_lowpoly.glb instances=21
+PROPS: oak_tree.glb instances=54
+PROPS: birch_tree.glb instances=30
+PROPS: cypress_tree.glb instances=18
+PROPS: sakura_tree.glb instances=6
+PROPS: houses_free.glb instances=24
+PROPS: house_pack_8.glb instances=12
+PROPS: city_buildings.glb instances=9
+PROPS: city street GLB trees oak=144 cypress=88 palm=78
+PROPS: oak_tree.glb instances=54
+PROPS: birch_tree.glb instances=12
+PROPS: maple_tree.glb instances=4
+PROPS: tree_unknown.glb instances=12
+PROPS: oak_tree.glb instances=18
+PROPS: house_single.glb instances=21
+PROPS: cluster house_single.glb instances=14
+PROPS: cluster houses_free.glb instances=6
+PROPS: cluster house_single.glb instances=5
+PROPS: cluster houses_free.glb instances=2
+PROPS: cluster mango_tree.glb instances=10
+PROPS: cluster oak_tree.glb instances=7
+PROPS: cluster birch_tree.glb instances=4
+PROPS: cluster banana_tree_low_poly.glb instances=2
+PROPS: cluster coconut_tree.glb instances=4
+PROPS: grass_pack_9_vars.glb instances=1080
+PROPS: grass_pack_4pcs.glb instances=600
+PROPS: grass_patches.glb instances=24
+PROPS: flowers_daisies.glb instances=300
+PROPS: flowers_bunch.glb instances=36
+PROPS: flower_single.glb instances=36
+PROPS: rocks_lowpoly.glb instances=8
+PROPS: bush_simple.glb instances=2
+PROPS: rocks_lowpoly.glb instances=48
+PROPS: bush_simple.glb instances=19
+PROPS: cluster rocks_lowpoly.glb instances=5
+PROPS: cluster bush_simple.glb instances=5
+PROPS: cluster rocks_lowpoly.glb instances=5
+PROPS: cluster bush_simple.glb instances=5
+PROPS: cluster rocks_lowpoly.glb instances=5
+PROPS: cluster bush_simple.glb instances=5
+PROPS: cluster rocks_lowpoly.glb instances=5
+PROPS: cluster bush_simple.glb instances=5
+PROPS: cluster rocks_lowpoly.glb instances=5
+PROPS: cluster bush_simple.glb instances=5
+PROPS: cluster rocks_lowpoly.glb instances=6
+PROPS: cluster bush_simple.glb instances=6
+PROPS: street_lights instances=71
+PROPS: canopy layer instances=8799 tris=52794
+PROPS: medieval_house.glb instances=5
+PROPS: farmhouse.glb instances=4
+PROPS: log_cabin.glb instances=2
+PROPS: barn.glb instances=4
+PROPS: cluster medieval_house.glb instances=4
+PROPS: cluster farmhouse.glb instances=4
+PROPS: cluster log_cabin.glb instances=2
+PROPS: cluster barn.glb instances=3
+PROPS: cluster flowers_daisies.glb instances=300
+PROPS: cluster stylized_flowers_dandelions.glb instances=48
+PROPS: cluster flowers_bunch.glb instances=24
+PROPS: cluster stylized_grass_tuft.glb instances=480
+PROPS: cluster grass_pack_15.glb instances=90
+PROPS: cluster grass_pack_9_vars.glb instances=600
+PROPS: cluster flowers_daisies.glb instances=180
+PROPS: cluster stylized_flowers_dandelions.glb instances=24
+PROPS: cluster stylized_grass_tuft.glb instances=240
+PROPS: cluster grass_pack_9_vars.glb instances=300
+PROPS: cluster flowers_daisies.glb instances=180
+PROPS: cluster stylized_flowers_dandelions.glb instances=24
+PROPS: cluster stylized_grass_tuft.glb instances=240
+PROPS: cluster grass_pack_9_vars.glb instances=180
+PROPS: cluster flowers_daisies.glb instances=120
+PROPS: cluster stylized_grass_tuft.glb instances=180
+PROPS: cluster grass_pack_9_vars.glb instances=240
+PROPS: cluster oak_tree.glb instances=5
+PROPS: v060 meadow clusters placed
+PROPS: coconut_tree.glb instances=5
+PROPS: coconut_tree.glb instances=2
+PROPS: cluster coconut_tree.glb instances=7
+PROPS: cluster coconut_tree.glb instances=5
+PROPS: cluster coconut_tree.glb instances=5
+PROPS: mango_tree.glb instances=15
+PROPS: mango_tree.glb instances=9
+PROPS: mango_tree.glb instances=6
+PROPS: cluster big_old_tree.glb instances=1
+PROPS: stylized_grass_tuft.glb instances=600
+PROPS: grass_pack_15.glb instances=210
+PROPS: stylized_flowers_dandelions.glb instances=120
+PROPS: mixed stone_pack.glb instances=7 templates_used=16
+PROPS: mixed stone_pack.glb instances=7 templates_used=16
+PROPS: v060 placed
+PROPS: apple_tree.glb instances=15
+PROPS: orange_tree.glb instances=24
+PROPS: apple_tree.glb instances=12
+PROPS: orange_tree.glb instances=15
+PROPS: apple_tree.glb instances=6
+PROPS: orange_tree.glb instances=9
+PROPS: cluster papaya_tree.glb instances=4
+PROPS: cluster papaya_tree.glb instances=2
+PROPS: cluster papaya_tree.glb instances=2
+PROPS: cluster hero_flowers_pack2.glb instances=240
+PROPS: cluster hero_flowers_pack2.glb instances=120
+PROPS: hero_flowers_pack2.glb instances=180
+PROPS: v070 hero placed
+PROPS: cluster banana_plant.glb instances=15
+PROPS: cluster banana_plant.glb instances=9
+PROPS: banana_plant.glb instances=24
+PROPS: cluster tropical_palm_tree.glb instances=7
+PROPS: tropical_palm_tree.glb instances=5
+PROPS: cluster willow_tree.glb instances=2
+PROPS: cluster willow_tree.glb instances=2
+PROPS: cluster willow_tree.glb instances=2
+PROPS: cluster willow_tree.glb instances=2
+PROPS: cluster willow_tree.glb instances=2
+PROPS: cluster willow_tree.glb instances=4
+PROPS: palm_tree_v090.glb instances=17
+PROPS: palm_tree_v090.glb instances=3
+PROPS: cluster palm_tree_v090.glb instances=7
+PROPS: pine_tree_v090.glb instances=90
+PROPS: cluster pine_tree_v090.glb instances=24
+PROPS: pine_tree_v090.glb instances=12
+PROPS: cluster banana_plant.glb instances=5
+PROPS: cluster banana_plant.glb instances=4
+PROPS: v090 trees placed
+PROPS: v090 dirt roads placed
+PROPS: roof gables=44
+STREAM: chunks=9 +9 -0 player_chunk=(4, 4) ahead=(0, 0) r=1
+NPC: model low_poly_queenskings_guard_fixed.glb raw_h=19.54 scale=0.09 centre=(0.214011, -15.02503, -0.050947)
+NPC: Rahim (City Guard, low_poly_queenskings_guard_fixed.glb) at (10.0, 11.625, 1020.0) zone=City
+NPC: model the_noble_craftsman.glb raw_h=54.12 scale=0.03 centre=(-3.105649, -0.000413, 7.709169)
+NPC: Karim (Shopkeeper, the_noble_craftsman.glb) at (300.0, 11.77344, 1520.0) zone=City
+NPC: model simple_low-poly_woman_villager.glb raw_h=395.45 scale=0.0 centre=(0.0, 2.499842, 3.612171)
+NPC: Amina (Village Woman, simple_low-poly_woman_villager.glb) at (2880.0, 18.03125, 1180.0) zone=Village
+NPC: model desi_villager.glb raw_h=3.48 scale=0.52 centre=(0.11663, 0.001868, 0.072067)
+NPC: Sakib (Village Man, desi_villager.glb) at (2600.0, 17.0, 800.0) zone=Village
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=0.98 centre=(0.005119, 0.001098, -0.016232)
+NPC: Jamal (Farmer, low_poly_farmer_man.glb) at (2700.0, 28.10938, 500.0) zone=Village
+NPC: model fisherman_low_poly.glb raw_h=4.9 scale=0.37 centre=(0.120997, 0.004402, 0.261503)
+NPC: Rafiq (Fisherman, fisherman_low_poly.glb) at (-1800.0, 1.668945, 2850.0) zone=Coast
+NPC: model hiker.glb raw_h=182.03 scale=0.01 centre=(-0.242929, 0.0, 3.625519)
+NPC: Tenzing (Mountaineer, hiker.glb) at (0.0, 55.96875, -1750.0) zone=Mountain
+NPC: model the_adventurer.glb raw_h=212.01 scale=0.01 centre=(-265.3098, -185.7605, 7.091654)
+NPC: Arif (Jungle Explorer, the_adventurer.glb) at (-2500.0, 24.26562, -1000.0) zone=Jungle
+NPC: low-poly_cartoon_boy_character.glb degenerate h=0.03531722351909 — resetting 0.01 ancestor scale
+NPC: reset scale on 1ac3e80c427a4bbcb7c8d4b554ba62da_fbx
+NPC: model low-poly_cartoon_boy_character.glb raw_h=3.53 scale=0.35 centre=(-0.003667, 4.385011, -0.060342)
+NPC: Rafi (Village Child, low-poly_cartoon_boy_character.glb) at (2750.0, 20.25, 900.0) zone=Village
+NPC: model old_village_granny.glb raw_h=3.07 scale=0.52 centre=(-0.028318, -3.162714, -0.004436)
+NPC: Dadi (Village Elder, old_village_granny.glb) at (2930.0, 17.01562, 1240.0) zone=Village
+NPC: model desi_villager.glb raw_h=3.48 scale=0.49 centre=(0.11663, 0.001868, 0.072067)
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=0.97 centre=(0.005119, 0.001098, -0.016232)
+NPC: model desi_villager.glb raw_h=3.48 scale=0.49 centre=(0.11663, 0.001868, 0.072067)
+NPC: low-poly_cartoon_boy_character.glb degenerate h=0.03531722351909 — resetting 0.01 ancestor scale
+NPC: reset scale on 1ac3e80c427a4bbcb7c8d4b554ba62da_fbx
+NPC: model low-poly_cartoon_boy_character.glb raw_h=3.53 scale=0.34 centre=(-0.003667, 4.385011, -0.060342)
+NPC: low-poly_cartoon_boy_character.glb degenerate h=0.03531722351909 — resetting 0.01 ancestor scale
+NPC: reset scale on 1ac3e80c427a4bbcb7c8d4b554ba62da_fbx
+NPC: model low-poly_cartoon_boy_character.glb raw_h=3.53 scale=0.34 centre=(-0.003667, 4.385011, -0.060342)
+NPC: model desi_villager.glb raw_h=3.48 scale=0.51 centre=(0.11663, 0.001868, 0.072067)
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=0.95 centre=(0.005119, 0.001098, -0.016232)
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=1.0 centre=(0.005119, 0.001098, -0.016232)
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=0.98 centre=(0.005119, 0.001098, -0.016232)
+NPC: model desi_villager.glb raw_h=3.48 scale=0.5 centre=(0.11663, 0.001868, 0.072067)
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=0.9 centre=(0.005119, 0.001098, -0.016232)
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=0.99 centre=(0.005119, 0.001098, -0.016232)
+NPC: model desi_villager.glb raw_h=3.48 scale=0.5 centre=(0.11663, 0.001868, 0.072067)
+NPC: model desi_villager.glb raw_h=3.48 scale=0.49 centre=(0.11663, 0.001868, 0.072067)
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=0.94 centre=(0.005119, 0.001098, -0.016232)
+NPC: low-poly_cartoon_boy_character.glb degenerate h=0.03531722351909 — resetting 0.01 ancestor scale
+NPC: reset scale on 1ac3e80c427a4bbcb7c8d4b554ba62da_fbx
+NPC: model low-poly_cartoon_boy_character.glb raw_h=3.53 scale=0.33 centre=(-0.003667, 4.385011, -0.060342)
+NPC: model low_poly_farmer_man.glb raw_h=1.84 scale=0.91 centre=(0.005119, 0.001098, -0.016232)
+NPC: low-poly_cartoon_boy_character.glb degenerate h=0.03531722351909 — resetting 0.01 ancestor scale
+NPC: reset scale on 1ac3e80c427a4bbcb7c8d4b554ba62da_fbx
+NPC: model low-poly_cartoon_boy_character.glb raw_h=3.53 scale=0.35 centre=(-0.003667, 4.385011, -0.060342)
+NPC: low-poly_cartoon_boy_character.glb degenerate h=0.03531722351909 — resetting 0.01 ancestor scale
+NPC: reset scale on 1ac3e80c427a4bbcb7c8d4b554ba62da_fbx
+NPC: model low-poly_cartoon_boy_character.glb raw_h=3.53 scale=0.35 centre=(-0.003667, 4.385011, -0.060342)
+NPC: model desi_villager.glb raw_h=3.48 scale=0.49 centre=(0.11663, 0.001868, 0.072067)
+NPC: pedestrians spawned=20
+NPC: model woman_walking.glb raw_h=1735.89 scale=0.0 centre=(-0.000061, -867.9454, 851.9656)
+NPC: beach Maya (Beach Walker, woman_walking.glb) at (-1802.799, 0.828606, 2706.065)
+NPC: model male_character_ps1.glb raw_h=32.02 scale=0.06 centre=(0.0, -18.57607, -95.54282)
+NPC: beach Arman (Beach Stroller, male_character_ps1.glb) at (-1680.0, 3.365234, 2920.0)
+NPC: model low_poly_african_girl.glb raw_h=2.5 scale=0.66 centre=(0.0, -1.211156, -0.019261)
+NPC: beach Nusrat (Beach Girl, low_poly_african_girl.glb) at (-1830.0, 1.178711, 2850.0)
+NPC: model child_base_model.glb raw_h=4.43 scale=0.28 centre=(0.0, -0.003897, -0.117736)
+NPC: beach Tanvir (Beach Boy, child_base_model.glb) at (-1650.0, 5.324219, 2820.0)
+NPC: model man_sitting.glb raw_h=3.53 scale=0.51 centre=(0.000966, 0.0, 0.086237)
+NPC: beach Kalam (Beach Sitter, man_sitting.glb) at (-1836.0, 1.06543, 2800.8)
+NPC: model volleyball_player.glb raw_h=1168.67 scale=0.0 centre=(0.000011, -831.2816, 22.76271)
+NPC: model volleyball_player.glb raw_h=1168.67 scale=0.0 centre=(0.000011, -831.2816, 22.76271)
+NPC: volleyball court at (-1750.0, 2.173828, 2880.0)
+NPC: beach people spawned=7
+MISSIONS: herbs placed=5
+BOARD: ready, open button at top-left, panel centred 720.0x640.0
+EFFECTS: mission chimes = REAL recording (mission_complete.ogg) for accept/progress/complete
+EFFECTS: ready, quality=1
+EFFECTS: accept burst at (10.0, 11.625, 1020.0)
+SOUND: ducking --10.0 dB for chime
+MISSIONS: 300 missions ready (6 original + 94 generated + 200 new), active=Welcome to the City
+WORLD: quality=Medium density=0.6
+WORLD: texture_quality=Med tex_bytes=4980736
+DAYNIGHT: setup time=10:00 night=false clouds=true moon=true water_mat=true
+CARS: parked V12 Goblin at (3.6, 11.73875, 1048.0) ground=11.71875
+CARS: parked Ferrari Roma at (3.6, 11.63563, 1024.0) ground=11.6156253814697
+CARS: parked Porsche 911 at (-3.6, 11.645, 1036.0) ground=11.625
+CARS: parked Off-Road Jeep at (-3.6, 11.88563, 1060.0) ground=11.8656253814697
+CARS: bridge deck built river_x=-1712.5 place_y=-2.61 deck_ends=16.89 deck_centre=6.29 banks E=11.41 W=7.29 riverbed=-3.61 boxes E=20 W=25 (smoothed)
+CARS: manager ready, garage pick=goblin
+STREAM: chunks=9 +3 -3 player_chunk=(4, 5) ahead=(0, 0) r=1
+WORLD: quality=Medium density=0.6
+WORLD: texture_quality=Low tex_bytes=720896
+WORLD: quality=Medium density=0.6
+WORLD: fps_booster=false
+U1V: world built in  56 s
+WORLD: quality=Medium density=0.6
+WORLD: texture_quality=Low tex_bytes=720896
+NPC: pedestrians=14 (target 14)
+WORLD: quality=Medium density=0.6
+WORLD: fps_booster=false
+HUD: graphics quality=Med res_scale=1.0 booster=false dynamic=false textures=Low viewport_scale=1.0
+U1V: viewport= (1280.0, 720.0)  day_night= true  defs= 300  cars= 4
+SOUND: crossfade -> 'city' (2.5s)
+SOUND: zone=City night=false primary=city layer=
+NPC: lowered guard shoulder Shoulder.l_17
+NPC: lowered guard shoulder Shoulder.r_29
+NPC: lowered shoulder mixamorig_LeftShoulder_010 on NPC_Tenzing
+NPC: lowered shoulder mixamorig_RightShoulder_034 on NPC_Tenzing
+NPC: Dadi playing anim ArmatureAction_001
+U1V: PASS  300 mission defs got=300
+U1V: PASS  day/night node exists
+U1V: PASS  4 cars spawned n=4
+U1V: PASS  start hour is morning (10:00) hour=10.0026532333333
+U1V: PASS  Med bound terrain albedo width == 256 w=256
+U1V: PASS  start: mission 0 is Welcome
+EFFECTS: beacon beam tamed 40m -> 8m (missions.gd owns the beacon; runtime tame only)
+SOUND: ducking --10.0 dB for chime
+EFFECTS: complete burst at (10.0, 13.385, 1018.0) confetti=true
+CINE: mission sweep start target=(10.0, 15.625, 1018.0) dur=3.0
+SOUND: ducking --10.0 dB for chime
+MISSIONS: completed welcome (1/300) gold=0
+EFFECTS: accept burst at (300.0, 11.77344, 1520.0)
+SOUND: ducking --10.0 dB for chime
+U1V: PASS  orig 0 welcome (talk Rahim)
+SOUND: ducking --10.0 dB for chime
+EFFECTS: progress puff 'Parcel +1' at (300.0, 11.77344, 1520.0)
+SOUND: ducking --10.0 dB for chime
+U1V: PASS  orig 1 delivery parcel picked up
+STREAM: chunks=9 +7 -7 player_chunk=(6, 4) ahead=(0, 0) r=1
+SOUND: unloaded track 'city' (not needed in this zone)
+SOUND: crossfade -> 'forest' (2.5s)
+SOUND: zone=Village night=false primary=forest layer=birds
+SOUND: ducking --10.0 dB for chime
+EFFECTS: complete burst at (2700.0, 30.03208, 490.0) confetti=true
+SOUND: ducking --10.0 dB for chime
+MISSIONS: completed delivery (2/300) gold=0
+EFFECTS: accept burst at (-2700.0, 34.0625, -1200.0)
+SOUND: ducking --10.0 dB for chime
+U1V: PASS  orig 1 delivery (Karim->Jamal)
+STREAM: chunks=9 +9 -9 player_chunk=(1, 2) ahead=(0, 0) r=1
+SOUND: zone=Jungle night=false primary=forest layer=birds
+EFFECTS: progress puff 'Herb +1  1/5' at (-2700.0, 34.0625, -1200.0)
+SOUND: ducking --10.0 dB for chime
+EFFECTS: progress puff 'Herb +1  2/5' at (-2400.0, 15.66406, -1400.0)
+SOUND: ducking --10.0 dB for chime
+EFFECTS: progress puff 'Herb +1  3/5' at (-2100.0, 27.64062, -1100.0)
+SOUND: ducking --10.0 dB for chime
+SOUND: crossfade done, now playing 'forest'
+EFFECTS: progress puff 'Herb +1  4/5' at (-2900.0, 38.5625, -1500.0)
+SOUND: ducking --10.0 dB for chime
+STREAM: chunks=9 +3 -3 player_chunk=(2, 2) ahead=(0, 0) r=1
+EFFECTS: progress puff 'Herb +1  5/5' at (-1900.0, 24.0625, -1500.0)
+SOUND: ducking --10.0 dB for chime
+EFFECTS: complete burst at (-1900.0, 26.0625, -1506.0) confetti=true
+SOUND: ducking --10.0 dB for chime
+MISSIONS: completed herbs (3/300) gold=0
+EFFECTS: accept burst at (500.0, 569.5, -3400.0)
+SOUND: ducking --10.0 dB for chime
+CINE: stopped, player camera restored
+U1V: PASS  orig 2 herbs 5/5
+STREAM: chunks=6 +5 -8 player_chunk=(4, 0) ahead=(0, 0) r=1
+SOUND: unloaded track 'forest' (not needed in this zone)
+SOUND: unloaded track 'birds' (not needed in this zone)
+SOUND: crossfade -> 'wind' (2.5s)
+SOUND: zone=Mountain night=false primary=wind layer=
+SOUND: crossfade done, now playing 'wind'
+U1V: PASS  orig 3 peak NOT done at 40 m (radius 25)
+STREAM: chunks=3 +0 -3 player_chunk=(4, 0) ahead=(0, -1) r=1
+EFFECTS: complete burst at (499.9904, 571.5, -3394.0) confetti=true
+CINE: mission sweep start target=(499.9904, 550.5, -3394.0) dur=3.0
+SOUND: ducking --10.0 dB for chime
+MISSIONS: completed peak (4/300) gold=0
+EFFECTS: accept burst at (-1750.0, 0.758301, 2950.0)
+SOUND: ducking --10.0 dB for chime
+U1V: PASS  orig 3 peak
+STREAM: chunks=9 +9 -3 player_chunk=(2, 6) ahead=(0, -1) r=1
+SOUND: unloaded track 'wind' (not needed in this zone)
+SOUND: crossfade -> 'waves_calm' (2.5s)
+SOUND: zone=Coast night=false primary=waves_calm layer=
+EFFECTS: complete burst at (-1750.0, 2.758301, 2944.0) confetti=true
+SOUND: ducking --10.0 dB for chime
+MISSIONS: completed lighthouse (5/300) gold=0
+EFFECTS: accept burst at (2860.0, 18.46875, 1140.0)
+SOUND: ducking --10.0 dB for chime
+U1V: PASS  orig 4 lighthouse
+STREAM: chunks=9 +9 -9 player_chunk=(6, 5) ahead=(0, -1) r=1
+SOUND: unloaded track 'waves_calm' (not needed in this zone)
+SOUND: crossfade -> 'forest' (2.5s)
+SOUND: zone=Village night=false primary=forest layer=birds
+EFFECTS: progress puff 'Stall +1  1/2' at (2860.0, 18.46875, 1140.0)
+SOUND: ducking --10.0 dB for chime
+U1V: PASS  orig 5 market stall step
+STREAM: chunks=6 +4 -7 player_chunk=(6, 5) ahead=(1, 1) r=1
+EFFECTS: complete burst at (2900.0, 20.14062, 1200.0) confetti=true
+SOUND: ducking --10.0 dB for chime
+MISSIONS: completed market (6/300) gold=0
+EFFECTS: accept burst at (10.0, 11.625, 1020.0)
+SOUND: ducking --10.0 dB for chime
+U1V: PASS  orig 5 market done, gen 06 active
+U1V: original 6 done, gold= 0
+U1V: elapsed after orig6:  292 s
+SOUND: unloaded track 'forest' (not needed in this zone)
+SOUND: unloaded track 'birds' (not needed in this zone)
+SOUND: crossfade -> 'crickets' (2.5s)
+SOUND: zone=Village night=true primary=crickets layer=
+NPC: time_of_day hour=21.0 night=true
+DAYNIGHT: night fell at 21:00 danger in 67.0s
+U1V: PASS  night mission played AT NIGHT (21:00 is night) hour=21.0078727866667 nf=1.0
+EFFECTS: accept burst at (-1000.0, 544.0, -2800.0)
+SOUND: ducking --10.0 dB for chime
+SOUND: crossfade done, now playing 'crickets'
+STREAM: chunks=9 +9 -6 player_chunk=(3, 1) ahead=(1, 1) r=1
+SOUND: unloaded track 'crickets' (not needed in this zone)
+SOUND: crossfade -> 'wind' (2.5s)
+SOUND: zone=Mountain night=true primary=wind layer=
+EFFECTS: complete burst at (-1000.0, 546.0, -2806.0) confetti=true
+SOUND: ducking --10.0 dB for chime
+MISSIONS: completed gen_115 (116/300) gold=20
+MISSIONS: gen collectibles placed=4 for gen_116
+EFFECTS: accept burst at (-1786.0, 1.608398, 2810.0)
+SOUND: ducking --10.0 dB for chime
+HOME: cine backdrop -> res://assets/ui/backdrop_jungle.png
+U1V: PASS  night mission 115 completed while night hour=21.0215079866667
+SOUND: unloaded track 'drone' (not needed in this zone)
+SOUND: zone=Mountain night=false primary=wind layer=
+NPC: time_of_day hour=10.0 night=false
+NPC: night stalkers cleared
+SOUND: night danger drone OFF
+DAYNIGHT: danger cleared
+DAYNIGHT: dawn at 10:00
+SOUND: crossfade done, now playing 'wind'
+CINE: stopped, player camera restored
+U1V: back to day after night mission, hour= 10.0076981333333
+STREAM: chunks=9 +7 -7 player_chunk=(2, 1) ahead=(0, 0) r=1
+SOUND: zone=Mountain night=true primary=wind layer=
+NPC: time_of_day hour=21.0 night=true
+DAYNIGHT: night fell at 21:00 danger in 92.0s
+SOUND: crossfade done, now playing 'wind'
+U1V: PASS  night mission played AT NIGHT (21:00 is night) hour=21.00800102 nf=1.0
+EFFECTS: accept burst at (1500.0, 531.0, -3000.0)
+CINE: mission sweep start target=(1500.0, 535.0, -3000.0) dur=3.0
+SOUND: ducking --10.0 dB for chime
+STREAM: chunks=9 +9 -9 player_chunk=(5, 1) ahead=(0, 0) r=1
+EFFECTS: complete burst at (1500.0, 533.0, -3006.0) confetti=true
+SOUND: ducking --10.0 dB for chime
+MISSIONS: completed gen_140 (141/300) gold=40
+MISSIONS: gen collectibles placed=4 for gen_141
+EFFECTS: accept burst at (-1636.0, 3.445312, 2960.0)
+SOUND: ducking --10.0 dB for chime
+SOUND: crossfade done, now playing 'wind'
+U1V: PASS  night mission 140 completed while night hour=21.0216659133333
+SOUND: unloaded track 'drone' (not needed in this zone)
+SOUND: zone=Mountain night=false primary=wind layer=
+NPC: time_of_day hour=10.0 night=false
+NPC: night stalkers cleared
+SOUND: night danger drone OFF
+DAYNIGHT: danger cleared
+DAYNIGHT: dawn at 10:00
+U1V: back to day after night mission, hour= 10.00766742
+U1V: PASS  found 2 uncompleted Mountain/night found=2
+MISSIONS: gen collectibles placed=4 for gen_101
+EFFECTS: accept burst at (-1636.0, 3.445312, 2960.0)
+SOUND: ducking --10.0 dB for chime
+SOUND: crossfade done, now playing 'wind'
+STREAM: chunks=9 +9 -9 player_chunk=(2, 6) ahead=(0, 0) r=1
+SOUND: unloaded track 'wind' (not needed in this zone)
+SOUND: crossfade -> 'waves_calm' (2.5s)
+SOUND: zone=Coast night=false primary=waves_calm layer=
+EFFECTS: progress puff '+1  1/4' at (-1636.0, 3.445312, 2960.0)
+SOUND: ducking --10.0 dB for chime
+EFFECTS: progress puff '+1  2/4' at (-1666.0, 3.113281, 2958.0)
+SOUND: ducking --10.0 dB for chime
+EFFECTS: progress puff '+1  3/4' at (-1642.0, 3.992188, 2932.0)
+SOUND: ducking --10.0 dB for chime
+EFFECTS: progress puff '+1  4/4' at (-1656.0, 3.199219, 2966.0)
+SOUND: ducking --10.0 dB for chime
+EFFECTS: complete burst at (-1656.0, 5.199219, 2960.0) confetti=true
+SOUND: ducking --10.0 dB for chime
+MISSIONS: completed gen_101 (102/300) gold=75
+EFFECTS: accept burst at (10.0, 11.625, 1020.0)
+SOUND: ducking --10.0 dB for chime
+U1V: PASS  jump-play new 101 Shell Hunt: West Beach (beach, Coast) gold=75
+MISSIONS: gen collectibles placed=4 for gen_106
+EFFECTS: accept burst at (-1786.0, 1.608398, 2810.0)
+SOUND: ducking --10.0 dB for chime
+CINE: stopped, player camera restored
+EFFECTS: progress puff '+1  1/4' at (-1786.0, 1.608398, 2810.0)
+SOUND: ducking --10.0 dB for chime
+STREAM: chunks=9 +3 -3 player_chunk=(2, 6) ahead=(-1, 0) r=1
+STREAM: chunks=9 +3 -3 player_chunk=(2, 6) ahead=(0, 0) r=1
+EFFECTS: progress puff '+1  2/4' at (-1816.0, 1.546875, 2808.0)
+SOUND: ducking --10.0 dB for chime
+SOUND: crossfade done, now playing 'waves_calm'
+STREAM: chunks=9 +5 -5 player_chunk=(2, 6) ahead=(1, -1) r=1
+STREAM: chunks=9 +5 -5 player_chunk=(2, 6) ahead=(0, 0) r=1
+EFFECTS: progress puff '+1  3/4' at (-1792.0, 1.950195, 2782.0)
+SOUND: ducking --10.0 dB for chime
+STREAM: chunks=6 +0 -3 player_chunk=(2, 6) ahead=(0, 1) r=1
+EFFECTS: progress puff '+1  4/4' at (-1806.0, 1.486328, 2816.0)
+SOUND: ducking --10.0 dB for chime
+EFFECTS: complete burst at (-1806.0, 3.486328, 2810.0) confetti=true
+CINE: mission sweep start target=(-1806.0, 5.576172, 2810.0) dur=3.0
+SOUND: ducking --10.0 dB for chime
+MISSIONS: completed gen_106 (107/300) gold=110
+EFFECTS: accept burst at (2600.0, 17.0, 800.0)
+SOUND: ducking --10.0 dB for chime
+U1V: PASS  jump-play new 106 Beachcombing at Sandy Beach (beach, Coast) gold=110
+U1V: PASS  found 2 uncompleted Coast/beach found=2
+EFFECTS: accept burst at (10.0, 11.625, 1020.0)
+SOUND: ducking --10.0 dB for chime
+STREAM: chunks=9 +7 -4 player_chunk=(4, 5) ahead=(0, 1) r=1
+SOUND: unloaded track 'waves_calm' (not needed in this zone)
+SOUND: crossfade -> 'city' (2.5s)
+SOUND: zone=City night=false primary=city layer=
+SOUND: ducking --10.0 dB for chime
+EFFECTS: progress puff 'Parcel +1  1/3' at (10.0, 11.625, 1020.0)
+SOUND: ducking --10.0 dB for chime
+STREAM: chunks=9 +6 -6 player_chunk=(6, 5) ahead=(0, 1) r=1
+SOUND: unloaded track 'city' (not needed in this zone)
+SOUND: crossfade -> 'forest' (2.5s)
+SOUND: zone=Village night=false primary=forest layer=birds
+SOUND: ducking --10.0 dB for chime
+EFFECTS: progress puff 'Parcel +1  2/3' at (2880.0, 18.03125, 1180.0)
+SOUND: ducking --10.0 dB for chime
+STREAM: chunks=9 +9 -9 player_chunk=(1, 3) ahead=(0, 1) r=1
+SOUND: zone=Jungle night=false primary=forest layer=birds
+SOUND: ducking --10.0 dB for chime
+EFFECTS: complete burst at (-2498.0, 26.23521, -1006.0) confetti=true
+SOUND: ducking --10.0 dB for chime
+MISSIONS: completed gen_102 (103/300) gold=170
+EFFECTS: accept burst at (300.0, 11.77344, 1520.0)
+SOUND: ducking --10.0 dB for chime
+U1V: PASS  jump-play new 102 Chain: Rahim → Amina → Arif (chain, City) gold=170
+EFFECTS: accept burst at (300.0, 11.77344, 1520.0)
+SOUND: ducking --10.0 dB for chime
+STREAM: chunks=9 +9 -9 player_chunk=(4, 5) ahead=(0, 1) r=1
+SOUND: unloaded track 'forest' (not needed in this zone)
+SOUND: unloaded track 'birds' (not needed in this zone)
+SOUND: crossfade -> 'city' (2.5s)
+SOUND: zone=City night=false primary=city layer=
+SOUND: ducking --10.0 dB for chime
+EFFECTS: progress puff 'Parcel +1  1/3' at (300.0, 11.77344, 1520.0)
+SOUND: ducking --10.0 dB for chime
+STREAM: chunks=9 +6 -6 player_chunk=(6, 5) ahead=(0, 1) r=1
+SOUND: unloaded track 'city' (not needed in this zone)
+SOUND: crossfade -> 'forest' (2.5s)
+SOUND: zone=Village night=false primary=forest layer=birds
+SOUND: ducking --10.0 dB for chime
+EFFECTS: progress puff 'Parcel +1  2/3' at (2880.0, 18.03125, 1180.0)
+SOUND: ducking --10.0 dB for chime
+STREAM: chunks=9 +9 -9 player_chunk=(1, 3) ahead=(0, 1) r=1
+SOUND: zone=Jungle night=false primary=forest layer=birds
+CINE: stopped, player camera restored
+SOUND: ducking --10.0 dB for chime
+EFFECTS: complete burst at (-2498.0, 26.23521, -1006.0) confetti=true
+CINE: mission sweep start target=(-2498.0, 31.04688, -1006.0) dur=3.0
+SOUND: ducking --10.0 dB for chime
+MISSIONS: completed gen_127 (128/300) gold=230
+EFFECTS: accept burst at (10.0, 11.625, 1020.0)
+SOUND: ducking --10.0 dB for chime
+SOUND: crossfade done, now playing 'forest'
+U1V: PASS  jump-play new 127 Chain: Karim → Amina → Arif (chain, City) gold=230
+U1V: PASS  found 2 uncompleted City/chain found=2
+EFFECTS: accept burst at (2930.0, 17.01562, 1240.0)
+SOUND: ducking --10.0 dB for chime
+SOUND: crossfade done, now playing 'forest'
+STREAM: chunks=9 +9 -9 player_chunk=(6, 5) ahead=(0, 1) r=1
+SOUND: zone=Village night=false primary=forest layer=birds
+SOUND: ducking --10.0 dB for chime
+EFFECTS: progress puff 'Step +1  1/2' at (2930.0, 17.01562, 1240.0)
+SOUND: ducking --10.0 dB for chime
+HOME: cine backdrop -> res://assets/ui/backdrop_meadow.png
+STREAM: chunks=9 +3 -3 player_chunk=(6, 5) ahead=(0, 0) r=1
+EFFECTS: progress puff 'Stop +1  2/3' at (2900.0, 18.10938, 1200.0)
+SOUND: ducking --10.0 dB for chime
+STREAM: chunks=9 +3 -3 player_chunk=(6, 4) ahead=(0, 0) r=1
+EFFECTS: complete burst at (2750.0, 22.25, 894.0) confetti=true
+SOUND: ducking --10.0 dB for chime
+MISSIONS: completed gen_108 (109/300) gold=275
+MISSIONS: gen collectibles placed=5 for gen_109
+EFFECTS: accept burst at (2714.0, 27.78125, 510.0)
+SOUND: ducking --10.0 dB for chime
+SOUND: crossfade done, now playing 'forest'
+U1V: PASS  jump-play new 108 Help Dadi: find the lost basket (2 stops) (help2, Village) gold=275
+EFFECTS: accept burst at (2930.0, 17.01562, 1240.0)
+SOUND: ducking --10.0 dB for chime
+SOUND: crossfade done, now playing 'forest'
+STREAM: chunks=9 +3 -3 player_chunk=(6, 5) ahead=(0, 0) r=1
+SOUND: ducking --10.0 dB for chime
+EFFECTS: progress puff 'Step +1  1/2' at (2930.0, 17.01562, 1240.0)
+SOUND: ducking --10.0 dB for chime
+STREAM: chunks=9 +3 -3 player_chunk=(6, 4) ahead=(0, 0) r=1
+EFFECTS: progress puff 'Stop +1  2/3' at (2750.0, 20.25, 900.0)
+SOUND: ducking --10.0 dB for chime
+STREAM: chunks=9 +3 -3 player_chunk=(6, 5) ahead=(0, 0) r=1
+EFFECTS: complete burst at (2900.0, 20.10938, 1194.0) confetti=true
+SOUND: ducking --10.0 dB for chime
+MISSIONS: completed gen_133 (134/300) gold=320
+MISSIONS: gen collectibles placed=5 for gen_134
+EFFECTS: accept burst at (2714.0, 27.78125, 510.0)
+SOUND: ducking --10.0 dB for chime
+CINE: stopped, player camera restored
+U1V: PASS  jump-play new 133 Help Dadi: fetch fresh water (2 stops) (help2, Village) gold=320
+U1V: PASS  found 2 uncompleted Village/help2 found=2
+MISSIONS: gen collectibles placed=5 for gen_114
+EFFECTS: accept burst at (-2486.0, 20.125, -990.0)
+CINE: mission sweep start target=(-2486.0, 24.125, -990.0) dur=3.0
+SOUND: ducking --10.0 dB for chime
+STREAM: chunks=9 +9 -9 player_chunk=(1, 3) ahead=(0, 0) r=1
+SOUND: zone=Jungle night=false primary=forest layer=birds
+EFFECTS: progress puff '+1  1/5' at (-2486.0, 20.125, -990.0)
+SOUND: ducking --10.0 dB for chime
+EFFECTS: progress puff '+1  2/5' at (-2516.0, 19.125, -992.0)
+SOUND: ducking --10.0 dB for chime
+STREAM: chunks=9 +3 -3 player_chunk=(1, 2) ahead=(0, 0) r=1
+EFFECTS: progress puff '+1  3/5' at (-2492.0, 29.73438, -1018.0)
+SOUND: ducking --10.0 dB for chime
+STREAM: chunks=9 +3 -3 player_chunk=(1, 3) ahead=(0, 0) r=1
+EFFECTS: progress puff '+1  4/5' at (-2506.0, 15.40625, -984.0)
+SOUND: ducking --10.0 dB for chime
+STREAM: chunks=9 +3 -3 player_chunk=(1, 2) ahead=(0, 0) r=1
+EFFECTS: progress puff '+1  5/5' at (-2482.0, 24.23438, -1008.0)
+SOUND: ducking --10.0 dB for chime
+EFFECTS: complete burst at (-2482.0, 26.23438, -1014.0) confetti=true
+SOUND: ducking --10.0 dB for chime
+MISSIONS: completed gen_114 (115/300) gold=360
+EFFECTS: accept burst at (-1000.0, 544.0, -2800.0)
+SOUND: ducking --10.0 dB for chime
+U1V: PASS  jump-play new 114 Collect 5 Herbs in the Jungle (collect2, Jungle) gold=360
+MISSIONS: gen collectibles placed=5 for gen_139
+EFFECTS: accept burst at (-2486.0, 20.125, -990.0)
+SOUND: ducking --10.0 dB for chime
+EFFECTS: progress puff '+1  1/5' at (-2482.0, 24.23438, -1008.0)
+SOUND: ducking --10.0 dB for chime
+STREAM: chunks=9 +3 -3 player_chunk=(1, 3) ahead=(0, 0) r=1
+EFFECTS: progress puff '+1  2/5' at (-2486.0, 20.125, -990.0)
+SOUND: ducking --10.0 dB for chime
+EFFECTS: progress puff '+1  3/5' at (-2516.0, 19.125, -992.0)
+SOUND: ducking --10.0 dB for chime
+CINE: stopped, player camera restored
+STREAM: chunks=9 +3 -3 player_chunk=(1, 2) ahead=(0, 0) r=1
+EFFECTS: progress puff '+1  4/5' at (-2492.0, 29.73438, -1018.0)
+SOUND: ducking --10.0 dB for chime
+STREAM: chunks=9 +3 -3 player_chunk=(1, 3) ahead=(0, 0) r=1
+EFFECTS: progress puff '+1  5/5' at (-2506.0, 15.40625, -984.0)
+SOUND: ducking --10.0 dB for chime
+EFFECTS: complete burst at (-2506.0, 17.40625, -990.0) confetti=true
+CINE: mission sweep start target=(-2506.0, 22.75, -990.0) dur=3.0
+SOUND: ducking --10.0 dB for chime
+MISSIONS: completed gen_139 (140/300) gold=400
+EFFECTS: accept burst at (1500.0, 531.0, -3000.0)
+SOUND: ducking --10.0 dB for chime
+U1V: PASS  jump-play new 139 Collect 5 Herbs in the Jungle (collect2, Jungle) gold=400
+U1V: PASS  found 2 uncompleted Jungle/collect2 found=2
+U1V: elapsed after new templates:  1166 s
+SOUND: unloaded track 'birds' (not needed in this zone)
+SOUND: zone=Jungle night=true primary=forest layer=crickets
+NPC: time_of_day hour=20.0 night=true
+DAYNIGHT: night fell at 20:00 danger in 56.0s
+U1V: jumped to 20:00, is_night= true  nf= 1.0  hour= 20.0082393333333
+U1V: PASS  night state via set_time jump (20:00 = night) hour=20.0082393333333
+U1V: PASS  beach empties at night (root hidden) visible=false
+U1V: PASS  night is dark (night_factor high) nf=1.0
+PLAYER: flashlight ON
+U1V: PASS  flashlight toggles on (energy > 0) on=true
+PLAYER: flashlight OFF
+SOUND: unloaded track 'crickets' (not needed in this zone)
+SOUND: unloaded track 'drone' (not needed in this zone)
+SOUND: zone=Jungle night=false primary=forest layer=birds
+NPC: time_of_day hour=7.0 night=false
+NPC: night stalkers cleared
+SOUND: night danger drone OFF
+DAYNIGHT: danger cleared
+DAYNIGHT: dawn at 07:00
+SOUND: duck released
+U1V: jumped to 07:00, is_night= false  hour= 7.00785968
+U1V: PASS  night->day via jump (07:00 = day) hour=7.00785968
+U1V: PASS  beach people back at dawn (root visible) visible=true
+U1V: back to day, hour= 10.0
+U1V: elapsed after missions+night:  1238 s
+U1V: === car  goblin  ===
+SOUND: unloaded track 'forest' (not needed in this zone)
+SOUND: unloaded track 'birds' (not needed in this zone)
+SOUND: crossfade -> 'city' (2.5s)
+SOUND: zone=City night=false primary=city layer=
+STREAM: chunks=9 +9 -9 player_chunk=(4, 5) ahead=(0, 0) r=1
+CARS: entered goblin
+U1V: PASS  goblin enter active=true
+U1V: PASS  goblin engine_started (sound wired) pitch=0.85
+STREAM: chunks=9 +3 -3 player_chunk=(4, 4) ahead=(0, 0) r=1
+CINE: stopped, player camera restored
+HOME: cine backdrop -> res://assets/ui/backdrop_peak.png
+STREAM: chunks=9 +3 -3 player_chunk=(4, 4) ahead=(0, 1) r=1
+STREAM: chunks=9 +3 -3 player_chunk=(4, 4) ahead=(0, 0) r=1
+STREAM: chunks=9 +3 -3 player_chunk=(4, 4) ahead=(0, 1) r=1
+SOUND: crossfade done, now playing 'city'
+STREAM: chunks=9 +3 -3 player_chunk=(3, 4) ahead=(0, 1) r=1
+STREAM: chunks=9 +3 -3 player_chunk=(4, 4) ahead=(0, 1) r=1
+U1V: PASS  goblin drive_forward speed=48.3 m/s (174 km/h) dist=115.4 m
+U1V: PASS  goblin top_speed_near speed=48.3 top=62.0
+U1V: PASS  goblin wheel_spin spin_delta=-309.6 rad dist=115.4
+U1V: PASS  goblin engine_pitch_rises idle=0.85 now=1.76
+U1V: PASS  goblin road_no_sink dy range -0.03..-0.03
+STREAM: chunks=9 +3 -3 player_chunk=(4, 4) ahead=(1, 1) r=1
+STREAM: chunks=9 +3 -3 player_chunk=(4, 4) ahead=(0, 1) r=1
+STREAM: chunks=9 +3 -3 player_chunk=(4, 4) ahead=(1, 1) r=1
+U1V: PASS  goblin steer_left dyaw=0.45 rad
+U1V: PASS  goblin steer_right dyaw=-0.28 rad
+STREAM: chunks=9 +3 -3 player_chunk=(4, 4) ahead=(0, 1) r=1
+STREAM: chunks=9 +3 -3 player_chunk=(4, 4) ahead=(0, 0) r=1
+U1V: PASS  goblin brake_to_zero speed=0.29 m/s
+STREAM: chunks=9 +3 -3 player_chunk=(4, 4) ahead=(0, -1) r=1
+STREAM: chunks=9 +3 -3 player_chunk=(4, 4) ahead=(0, 0) r=1
+STREAM: chunks=9 +3 -3 player_chunk=(4, 4) ahead=(0, -1) r=1
+U1V: PASS  goblin reverse speed=-7.46 m/s gear=R
+U1V: PASS  goblin horn_on
+HOME: cine backdrop -> res://assets/ui/backdrop_beach.png
+U1V: PASS  goblin horn_off
+CARS: exited at (31.90895, 12.82102, 923.227)
+STREAM: chunks=9 +3 -3 player_chunk=(4, 4) ahead=(0, 0) r=1
+U1V: PASS  goblin exit driving=false
+U1V: === car  jeep  ===
+STREAM: chunks=9 +7 -7 player_chunk=(4, 5) ahead=(-1, 1) r=1
+STREAM: chunks=9 +3 -3 player_chunk=(4, 5) ahead=(0, 1) r=1
+STREAM: chunks=9 +5 -5 player_chunk=(3, 5) ahead=(0, 0) r=1
+CARS: entered jeep
+U1V: PASS  jeep enter active=true
+U1V: PASS  jeep engine_started (sound wired) pitch=0.80
+STREAM: chunks=9 +5 -5 player_chunk=(4, 4) ahead=(0, 0) r=1
+STREAM: chunks=9 +3 -3 player_chunk=(4, 4) ahead=(0, 1) r=1
+STREAM: chunks=9 +3 -3 player_chunk=(3, 4) ahead=(0, 1) r=1
+STREAM: chunks=9 +3 -3 player_chunk=(4, 4) ahead=(0, 1) r=1

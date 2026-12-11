@@ -1,0 +1,18 @@
+U3W1-STREAM: probe started
+U3W1-STREAM: world built in  103 s
+U3W1-STREAM: PASS  chunk (5,5) east of grid: NO asphalt (EW stub x 1000..1500 gone)
+U3W1-STREAM: PASS  chunk (2,5) west of grid: NO asphalt (EW stub x -1500..-1000 gone)
+U3W1-STREAM: PASS  chunk (4,6) north edge: road mesh exists (grid + highway connector)
+U3W1-STREAM: PASS  chunk (4,6): no road vertex past z=2410 off the x=0 connector (NS stub z 2400..2600 gone) max_z_off_axis=2406.0
+U3W1-STREAM: PASS  chunk (4,6): x=0 road still reaches the highway (z>=2590) max_z_on_axis=2600.0
+U3W1-STREAM: PASS  north edge walk out + back, no leaks, edge chunk unloads on return failed_steps=0 edge_chunk=(4, 0)
+U3W1-STREAM: PASS  south edge walk out + back, no leaks, edge chunk unloads on return failed_steps=0 edge_chunk=(4, 7)
+U3W1-STREAM: PASS  east edge walk out + back, no leaks, edge chunk unloads on return failed_steps=0 edge_chunk=(7, 5)
+U3W1-STREAM: PASS  west edge walk out + back, no leaks, edge chunk unloads on return failed_steps=0 edge_chunk=(0, 5)
+U3W1-STREAM: PASS  SE corner walk out + back, no leaks, edge chunk unloads on return failed_steps=0 edge_chunk=(7, 7)
+U3W1-STREAM: PASS  SW corner walk out + back, no leaks, edge chunk unloads on return failed_steps=0 edge_chunk=(0, 7)
+U3W1-STREAM: PASS  NE corner walk out + back, no leaks, edge chunk unloads on return failed_steps=0 edge_chunk=(7, 0)
+U3W1-STREAM: PASS  NW corner walk out + back, no leaks, edge chunk unloads on return failed_steps=0 edge_chunk=(0, 0)
+U3W1-STREAM: totals pred_loads= 112  behind_unloads= 104
+U3W1-STREAM: SUMMARY pass= 13  fail= 0   PASS
+U3W1-STREAM: DONE
