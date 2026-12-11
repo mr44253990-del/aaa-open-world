@@ -34,11 +34,6 @@ jobs:
           unzip -q "Godot_v${GODOT_VERSION}-stable_export_templates.tpz" -d /tmp/godot_templates
           cp -r /tmp/godot_templates/templates/* ~/.local/share/godot/export_templates/${GODOT_VERSION}.stable/
           ls ~/.local/share/godot/export_templates/${GODOT_VERSION}.stable/ | head
-          # Gradle build needs the Android build template inside the project
-          # (res://android/build) — generate it from the templates, do not commit it.
-          mkdir -p android/build
-          unzip -q /tmp/godot_templates/templates/android_source.zip -d android/build
-          ls android/build/ | head
           ./Godot_v${GODOT_VERSION}-stable_linux.x86_64 --version
           echo "ANDROID_HOME=$ANDROID_HOME"
           echo "ANDROID_SDK_ROOT=$ANDROID_SDK_ROOT"
@@ -68,7 +63,7 @@ jobs:
           set -e
           printf '\npackage/keystore/release="%s"\npackage/keystore/release_user="aaa-open-world"\npackage/keystore/release_password="%s"\n' "$GITHUB_WORKSPACE/release.keystore" "$KEYSTORE_PASSWORD" >> export_presets.cfg
           mkdir -p exports/android
-          ./Godot_v4.7.2-stable_linux.x86_64 --headless --path . --export-release "Android" exports/android/rakib-open-world.apk
+          ./Godot_v4.7.2-stable_linux.x86_64 --headless --path . --install-android-build-template --export-release "Android" exports/android/rakib-open-world.apk
           ls -lh exports/android/
           file exports/android/rakib-open-world.apk
 
