@@ -1,6 +1,8 @@
 # Godot
 .godot/
 *.tmp
+# Android build template (generated in CI from the export templates, not committed)
+android/
 
 # Export output
 exports/

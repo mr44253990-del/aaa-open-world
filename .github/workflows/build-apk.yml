@@ -34,6 +34,11 @@ jobs:
           unzip -q "Godot_v${GODOT_VERSION}-stable_export_templates.tpz" -d /tmp/godot_templates
           cp -r /tmp/godot_templates/templates/* ~/.local/share/godot/export_templates/${GODOT_VERSION}.stable/
           ls ~/.local/share/godot/export_templates/${GODOT_VERSION}.stable/ | head
+          # Gradle build needs the Android build template inside the project
+          # (res://android/build) — generate it from the templates, do not commit it.
+          mkdir -p android/build
+          unzip -q /tmp/godot_templates/templates/android_source.zip -d android/build
+          ls android/build/ | head
           ./Godot_v${GODOT_VERSION}-stable_linux.x86_64 --version
           echo "ANDROID_HOME=$ANDROID_HOME"
           echo "ANDROID_SDK_ROOT=$ANDROID_SDK_ROOT"
@@ -46,6 +51,15 @@ jobs:
       - name: Import project
         run: |
           ./Godot_v4.7.2-stable_linux.x86_64 --headless --import --path .
+
+      - name: Install Android SDK 36 (template needs API 36 + build-tools 36.1.0)
+        run: |
+          set -e
+          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKMANAGER" --licenses >/dev/null 2>&1 || true
+          "$SDKMANAGER" "platforms;android-36" "build-tools;36.1.0"
+          ls "$ANDROID_HOME/platforms/" | grep 36
+          ls "$ANDROID_HOME/build-tools/" | grep 36
 
       - name: Export signed release APK
         env:
